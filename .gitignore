@@ -2,6 +2,8 @@
 build/
 build_*/
 build-*/
+# A skill abaixo tem nome com prefixo "build-" e precisa ser versionada.
+!.opencode/skills/build-and-release/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
@@ -52,7 +54,9 @@ test_results_final.txt
 -scriptArgs
 
 # Saídas de scratch na raiz (não fazem parte do snapshot de revisão)
+# Exceção: o CMakeLists.txt da raiz é o arquivo de build oficial.
 /*.txt
+!/CMakeLists.txt
 /-txt
 /test_results.xml
 /test_qrect.cpp
