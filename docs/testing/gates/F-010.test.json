@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T22:37:38-03:00",
+  "feature": "F-010",
+  "test_name": "TrappingTests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-010.xml --output-on-failure -R ^TrappingTests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-010.xml",
+  "xml_sha256": "6DC514DA3D9F0ADA86A5DF790609B7F13654EEA2ACE4C4AA63333735D5102B9F",
+  "log_path": "docs/testing/gates/logs/test-F-010-20261201-223738-111.log",
+  "tests": [
+    {
+      "name": "TrappingTests",
+      "status": "passed",
+      "time": 0.064
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

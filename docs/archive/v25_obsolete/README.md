@@ -1,0 +1,1 @@
+Arquivos obsoletos e referências à v25.03.116 foram movidos para este diretório para rastreabilidade histórica, conforme Regra 5. Estes artefatos não são considerados evidência válida da versão de referência v24.03.10017.

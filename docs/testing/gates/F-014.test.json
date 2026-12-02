@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T22:37:38-03:00",
+  "feature": "F-014",
+  "test_name": "F014TrimMarksUITests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-014.xml --output-on-failure -R ^F014TrimMarksUITests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-014.xml",
+  "xml_sha256": "75348C8A15E1C6F41FA96FE56740C6F4E8D5C199E461C2489E4103394CAFC49D",
+  "log_path": "docs/testing/gates/logs/test-F-014-20261201-223738-432.log",
+  "tests": [
+    {
+      "name": "F014TrimMarksUITests",
+      "status": "passed",
+      "time": 0.045
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

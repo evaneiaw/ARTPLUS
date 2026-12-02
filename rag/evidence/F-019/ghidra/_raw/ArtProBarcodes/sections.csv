@@ -1,0 +1,9 @@
+Name,Start,End,Size,Read,Write,Execute,Type,Initialized
+Headers,180000000,1800003ff,1024,true,false,false,Default,true
+.text,180001000,180062fff,401408,true,false,true,Default,true
+.rdata,180063000,180099fff,225280,true,false,false,Default,true
+.data,18009a000,18009efff,20480,true,true,false,Default,true
+.pdata,18009f000,1800a2fff,16384,true,false,false,Default,true
+.rsrc,1800a3000,1800a3fff,4096,true,false,false,Default,true
+.reloc,1800a4000,1800a5fff,8192,true,false,false,Default,true
+tdb,ff00000000,ff0000184f,6224,true,true,false,Default,true

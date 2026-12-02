@@ -1,0 +1,21 @@
+program=DocumentPlacedArt.dll
+executablePath=/C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/DocumentPlacedArt.dll
+executableFormat=Portable Executable (PE)
+executableMD5=67bf16421d1c9fb91f872699d91700c0
+executableSHA256=610ebb5d5429baa2154ae2c941d28b5d4273c1758911cbac57e0ebdd977fe119
+language=x86:LE:64:default
+compilerSpec=windows
+imageBase=180000000
+minAddress=180000000
+maxAddress=ff0000184f
+--- memory blocks ---
+Headers start=180000000 end=1800003ff size=0x400 r=true w=false x=false init=true
+.text start=180001000 end=180016fff size=0x16000 r=true w=false x=true init=true
+.rdata start=180017000 end=180026fff size=0x10000 r=true w=false x=false init=true
+.data start=180027000 end=18002bfff size=0x5000 r=true w=true x=false init=true
+.pdata start=18002c000 end=18002dfff size=0x2000 r=true w=false x=false init=true
+.rsrc start=18002e000 end=18002efff size=0x1000 r=true w=false x=false init=true
+.reloc start=18002f000 end=18002ffff size=0x1000 r=true w=false x=false init=true
+tdb start=ff00000000 end=ff0000184f size=0x1850 r=true w=true x=false init=true
+--- function count ---
+931

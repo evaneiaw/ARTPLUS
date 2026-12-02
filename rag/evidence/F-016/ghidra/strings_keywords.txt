@@ -1,0 +1,713 @@
+# addr	keyword	value	refFunctions
+1800d0de8	VariableData_AreaText	VariableData_AreaText	1800d0ac8;
+1800d0e00	DocumentVariableData.Variable	DocumentVariableData.Variable	18000139e;180001b3e;18000621e;
+1800d1748	DocumentVariableData.Variable	DocumentVariableData.VariableFillColor	180001a5e;180001e6e;
+1800d1770	DocumentVariableData.Variable	DocumentVariableData.VariableStrokeColor	180001ace;180001ede;
+1800d1f00	VariableData_Barcode	VariableData_Barcode	1800d1dd8;
+1800d2b88	Variable Data Database	Variable Data Database	180025480;
+1800d2ee0	.ChangeTracker	DocumentVariableData.ChangeTracker	18002978a;1800d2ed0;
+1800d3318	DocumentVariableData.Variable	DocumentVariableData.VariableColorSeparationInfo	180030c7e;18002e1ea;1800d2ff8;
+1800d3fe8	Variable	Variables	1800a5d32;180034dc1;
+1800d4038	VariableRules	VariableRules	1800a11dd;1800a748a;18003565c;1800a84e5;
+1800d4110	VariableName	VariableName	180033f3b;1800a34fd;
+1800d501f	DocumentVariableData.Variable	?DocumentVariableData.VariableDataExternalFileCache	
+1800d5440	Variable	VariableData_ExternalFile	1800d5378;
+1800d67f0	Variable	Esko_VariableDataTemplate	1800d67e0;
+1800d6830	Variable	Variable Data module	18004b278;
+1800d6d88	Variable	DocumentVariableData::AllObjects	18005292a;180052a9b;1800d6d58;
+1800d6db0	Variable	DocumentVariableData::PDFPlusObjectRegenerationHUB	18005138a;1800d6d68;
+1800d7b98	Variable	VariableValue	180064804;18006cac1;
+1800d7ba8	Variable	VariableDecimalValue	180064855;18006b52a;18006c92c;
+1800d7bc0	Variable	VariableSupplementalValue	180064887;180064a85;180064ab0;18006cd42;
+1800d7be0	Variable	VariableCompositeValue	18006b33a;18006b35f;1800648b9;18006ce67;
+1800d7d00	Variable	VariableColorant	180061cb0;1800653e4;
+1800d7d18	Variable	VariableComponents	180061e8a;1800654fd;18006504d;
+1800d7ef8	Variable	Variable	1800631ae;18006320e;18006c1d9;
+1800d7f08	Variable	Esko_VariableDataColor	180066f57;180066f5e;1800655f0;1800655ff;
+1800d7fe8	Variable	Esko_VariableDataObject	1800d7b28;
+1800d8000	DocumentVariableData.Variable	DocumentVariableData.VariableSpans	18005f34a;1800d7fa8;
+1800d8028	DocumentVariableData.Variable	DocumentVariableData.VariableColor	18005eb5a;1800d7fb8;
+1800d8050	Variable	DocumentVariableData.SeparationInfo	18005f08a;1800d7fc8;
+1800d8078	Variable	DocumentVariableData.ObjectReferenceID	1800d7fd8;
+1800d9c60	Variable	Esko_VariableDataForm_	1800742cb;
+1800da278	Variable	VariableData_PlacedArt	1800d9f50;
+1800db5e8	Variable	DocumentVariableData.Template	18007c1da;1800db5d8;
+1800dbf90	Variable	DocumentVariableData.Index	18008149a;1800814a1;
+1800dbfb0	Variable	DocumentVariableData.Errors	18008172a;180081731;
+1800dbfd0	Variable	DocumentVariableData.Warnings	18008184a;180081851;
+1800de510	Variable	RuleNoVariable	1800a4ffa;
+1800de5b0	Variable	CounterVariable	1800a0c34;
+1800de9c8	Variable	Variable with active rules is not in database.	1800a75a0;
+180102890	Variable	DocumentVariableData.dll	1801018ac;
+1801028a9	Variable	??0?$ConstVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f18;
+1801028f3	Variable	??0?$ConstVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f1c;
+180102936	Variable	??0?$ConstVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f20;
+18010297f	Variable	??0?$ConstVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f24;
+1801029c1	Variable	??0?$ConstVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f28;
+180102a0f	Variable	??0?$ConstVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f2c;
+180102a56	Variable	??0?$ConstVisitor@VObject@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f30;
+180102a9e	Variable	??0?$ConstVisitor@VObject@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f34;
+180102adf	Variable	??0?$ConstVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f38;
+180102b2a	Variable	??0?$ConstVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f3c;
+180102b6e	Variable	??0?$Visitor@VAreaText@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f40;
+180102bb3	Variable	??0?$Visitor@VAreaText@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f44;
+180102bf1	Variable	??0?$Visitor@VBarcode@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f48;
+180102c35	Variable	??0?$Visitor@VBarcode@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f4c;
+180102c72	Variable	??0?$Visitor@VExternalFile@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f50;
+180102cbb	Variable	??0?$Visitor@VExternalFile@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f54;
+180102cfd	Variable	??0?$Visitor@VObject@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f58;
+180102d40	Variable	??0?$Visitor@VObject@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f5c;
+180102d7c	Variable	??0?$Visitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@QEAA@AEBV01@@Z	180101f60;
+180102dc2	Variable	??0?$Visitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@QEAA@XZ	180101f64;
+180102e01	Variable	??0AreaText@DocumentVariableData@@IEAA@AEBV01@AEAVCloneStrategy@ArtDoc@@@Z	180101f68;
+180102e4c	Variable	??0AreaText@DocumentVariableData@@QEAA@XZ	180101f6c;
+180102e76	Variable	??0Barcode@DocumentVariableData@@IEAA@AEBV01@AEAVCloneStrategy@ArtDoc@@@Z	180101f70;
+180102ec0	Variable	??0Barcode@DocumentVariableData@@QEAA@XZ	180101f74;
+180102ee9	Variable	??0ChangeTracker@DocumentVariableData@@QEAA@$$QEAU01@@Z	180101f78;
+180102f21	Variable	??0ChangeTracker@DocumentVariableData@@QEAA@XZ	180101f7c;
+180102f50	Variable	??0Database@DocumentVariableData@@QEAA@$$QEAV01@@Z	180101f80;
+180102f83	Variable	??0Database@DocumentVariableData@@QEAA@AEBVpath@filesystem@boost@@AEBV?$optional@W4CSVSeparator@DocumentVariableData@@@std@@_N@Z	180101f84;
+180103004	Variable	??0DatabaseActionError@DocumentVariableData@@QEAA@AEBV01@@Z	180101f88;
+180103040	Variable	??0DatabaseActionError@DocumentVariableData@@QEAA@W4Type@01@Vpath@filesystem@boost@@W4Severity@Error@Core@ArtSys@@@Z	180101f8c;
+1801030b5	Variable	??0DatabaseError@DocumentVariableData@@QEAA@AEBV01@@Z	180101f90;
+1801030eb	Variable	??0DatabaseError@DocumentVariableData@@QEAA@W4Type@01@Vuri@3network@boost@@W4Severity@Error@Core@ArtSys@@@Z	180101f94;
+180103157	Variable	??0ExportInterface@DocumentVariableData@@QEAA@$$QEAV01@@Z	180101f98;
+180103191	Variable	??0ExportInterface@DocumentVariableData@@QEAA@AEBV01@@Z	180101f9c;
+1801031c9	Variable	??0ExportInterface@DocumentVariableData@@QEAA@XZ	180101fa0;
+1801031fa	Variable	??0ExportWarning@DocumentVariableData@@QEAA@AEBV01@@Z	180101fa4;
+180103230	Variable	??0ExportWarning@DocumentVariableData@@QEAA@W4Type@01@@Z	180101fa8;
+180103269	Variable	??0ExternalFile@DocumentVariableData@@IEAA@AEBV01@AEAVCloneStrategy@ArtDoc@@@Z	180101fac;
+1801032b8	Variable	??0ExternalFile@DocumentVariableData@@QEAA@XZ	180101fb0;
+1801032e6	Variable	??0Object@DocumentVariableData@@IEAA@AEBV01@AEAVCloneStrategy@ArtDoc@@@Z	180101fb4;
+18010332f	Variable	??0Object@DocumentVariableData@@QEAA@XZ	180101fb8;
+180103357	Variable	??0ObjectError@DocumentVariableData@@QEAA@AEBV01@@Z	180101fbc;
+1801034c1	Variable	??0PDFVTExport@DocumentVariableData@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVpath@filesystem@boost@@@Z	180101fc4;
+18010354a	Variable	??0PlacedArt@DocumentVariableData@@IEAA@AEBV01@AEAVCloneStrategy@ArtDoc@@@Z	180101fc8;
+180103596	Variable	??0PlacedArt@DocumentVariableData@@QEAA@XZ	180101fcc;
+1801035c1	Variable	??0RecordError@DocumentVariableData@@QEAA@AEBV01@@Z	180101fd0;
+1801035f5	Variable	??0RecordError@DocumentVariableData@@QEAA@W4Type@01@_KV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@W4Severity@Error@Core@ArtSys@@@Z	180101fd4;
+1801036e8	Variable	??0RecordIndexProvider@DocumentVariableData@@QEAA@$$QEAV01@@Z	180101fd8;
+180103726	Variable	??0RecordIndexProvider@DocumentVariableData@@QEAA@AEBV01@@Z	180101fdc;
+180103762	Variable	??0RecordIndexProvider@DocumentVariableData@@QEAA@XZ	180101fe0;
+180103797	Variable	??0RecordRanges@DocumentVariableData@@QEAA@$$QEAV01@@Z	180101fe4;
+1801037ce	Variable	??0RecordRanges@DocumentVariableData@@QEAA@AEBV01@@Z	180101fe8;
+180103803	Variable	??0RecordRanges@DocumentVariableData@@QEAA@AEBV?$interval_set@_KUless@std@@V?$discrete_interval@_KUless@std@@@icl@boost@@Vallocator@2@@icl@boost@@@Z	180101fec;
+180103898	Variable	??0Template@DocumentVariableData@@QEAA@$$QEAV01@@Z	180101ff0;
+1801038cb	Variable	??0Template@DocumentVariableData@@QEAA@AEBVuri@2network@boost@@AEBV?$optional@W4CSVSeparator@DocumentVariableData@@@std@@_N@Z	180101ff4;
+180103949	Variable	??0VariableDataModule@DocumentVariableData@@QEAA@XZ	180101ff8;
+18010397d	Variable	??1?$ConstVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@MEAA@XZ	180101ffc;
+1801039c0	Variable	??1?$ConstVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@MEAA@XZ	180102000;
+180103a02	Variable	??1?$ConstVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@MEAA@XZ	180102004;
+180103a49	Variable	??1?$ConstVisitor@VObject@DocumentVariableData@@@ArtDoc@@MEAA@XZ	180102008;
+180103a8a	Variable	??1?$ConstVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@MEAA@XZ	18010200c;
+180103ace	Variable	??1?$Visitor@VAreaText@DocumentVariableData@@@ArtDoc@@MEAA@XZ	180102010;
+180103b0c	Variable	??1?$Visitor@VBarcode@DocumentVariableData@@@ArtDoc@@MEAA@XZ	180102014;
+180103b49	Variable	??1?$Visitor@VExternalFile@DocumentVariableData@@@ArtDoc@@MEAA@XZ	180102018;
+180103b8b	Variable	??1?$Visitor@VObject@DocumentVariableData@@@ArtDoc@@MEAA@XZ	18010201c;
+180103bc7	Variable	??1?$Visitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@MEAA@XZ	180102020;
+180103c06	Variable	??1AreaText@DocumentVariableData@@UEAA@XZ	180102024;
+180103c30	Variable	??1Barcode@DocumentVariableData@@UEAA@XZ	180102028;
+180103c59	Variable	??1ChangeTracker@DocumentVariableData@@QEAA@XZ	18010202c;
+180103c88	Variable	??1Database@DocumentVariableData@@QEAA@XZ	180102030;
+180103cb2	Variable	??1DatabaseActionError@DocumentVariableData@@UEAA@XZ	180102034;
+180103ce7	Variable	??1DatabaseError@DocumentVariableData@@UEAA@XZ	180102038;
+180103d16	Variable	??1ExportWarning@DocumentVariableData@@UEAA@XZ	18010203c;
+180103d45	Variable	??1ExternalFile@DocumentVariableData@@UEAA@XZ	180102040;
+180103d73	Variable	??1Object@DocumentVariableData@@UEAA@XZ	180102044;
+180103d9b	Variable	??1ObjectError@DocumentVariableData@@UEAA@XZ	180102048;
+180103dc8	Variable	??1PDFVTExport@DocumentVariableData@@QEAA@XZ	18010204c;
+180103df5	Variable	??1PlacedArt@DocumentVariableData@@UEAA@XZ	180102050;
+180103e20	Variable	??1RecordError@DocumentVariableData@@UEAA@XZ	180102054;
+180103e4d	Variable	??1RecordRanges@DocumentVariableData@@QEAA@XZ	180102058;
+180103e7b	Variable	??1Template@DocumentVariableData@@QEAA@XZ	18010205c;
+180103ea5	Variable	??1VariableDataModule@DocumentVariableData@@UEAA@XZ	180102060;
+180103ed9	Variable	??4?$ConstVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	180102064;
+180103f29	Variable	??4?$ConstVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	180102068;
+180103f78	Variable	??4?$ConstVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	18010206c;
+180103fcc	Variable	??4?$ConstVisitor@VObject@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	180102070;
+18010401a	Variable	??4?$ConstVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	180102074;
+18010406b	Variable	??4?$Visitor@VAreaText@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	180102078;
+1801040b6	Variable	??4?$Visitor@VBarcode@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	18010207c;
+180104100	Variable	??4?$Visitor@VExternalFile@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	180102080;
+18010414f	Variable	??4?$Visitor@VObject@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	180102084;
+180104198	Variable	??4?$Visitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z	180102088;
+1801041e4	Variable	??4ChangeTracker@DocumentVariableData@@QEAAAEAU01@$$QEAU01@@Z	18010208c;
+180104222	Variable	??4Database@DocumentVariableData@@QEAAAEAV01@$$QEAV01@@Z	180102090;
+18010425b	Variable	??4DatabaseActionError@DocumentVariableData@@QEAAAEAV01@AEBV01@@Z	180102094;
+18010429d	Variable	??4ExportInterface@DocumentVariableData@@QEAAAEAV01@$$QEAV01@@Z	180102098;
+1801042dd	Variable	??4ExportInterface@DocumentVariableData@@QEAAAEAV01@AEBV01@@Z	18010209c;
+18010431b	Variable	??4ExportWarning@DocumentVariableData@@QEAAAEAV01@AEBV01@@Z	1801020a0;
+180104357	Variable	??4ObjectError@DocumentVariableData@@QEAAAEAV01@AEBV01@@Z	1801020a4;
+180104391	Variable	??4RecordError@DocumentVariableData@@QEAAAEAV01@AEBV01@@Z	1801020a8;
+1801043cb	Variable	??4RecordIndexProvider@DocumentVariableData@@QEAAAEAV01@$$QEAV01@@Z	1801020ac;
+18010440f	Variable	??4RecordIndexProvider@DocumentVariableData@@QEAAAEAV01@AEBV01@@Z	1801020b0;
+180104451	Variable	??4RecordRanges@DocumentVariableData@@QEAAAEAV01@$$QEAV01@@Z	1801020b4;
+18010448e	Variable	??4RecordRanges@DocumentVariableData@@QEAAAEAV01@AEBV01@@Z	1801020b8;
+1801044c9	Variable	??4Template@DocumentVariableData@@QEAAAEAV01@$$QEAV01@@Z	1801020bc;
+180104502	Variable	??_7?$ConstVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@6B@	1801020c0;
+180104542	Variable	??_7?$ConstVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@6B@	1801020c4;
+180104581	Variable	??_7?$ConstVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@6B@	1801020c8;
+1801045c5	Variable	??_7?$ConstVisitor@VObject@DocumentVariableData@@@ArtDoc@@6B@	1801020cc;
+180104603	Variable	??_7?$ConstVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@6B@	1801020d0;
+180104644	Variable	??_7?$Visitor@VAreaText@DocumentVariableData@@@ArtDoc@@6B@	1801020d4;
+18010467f	Variable	??_7?$Visitor@VBarcode@DocumentVariableData@@@ArtDoc@@6B@	1801020d8;
+1801046b9	Variable	??_7?$Visitor@VExternalFile@DocumentVariableData@@@ArtDoc@@6B@	1801020dc;
+1801046f8	Variable	??_7?$Visitor@VObject@DocumentVariableData@@@ArtDoc@@6B@	1801020e0;
+180104731	Variable	??_7?$Visitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@6B@	1801020e4;
+18010476d	Variable	??_7AreaText@DocumentVariableData@@6B?$ListItem@VContentObject@ArtDoc@@@Detail@ArtDoc@@@	1801020e8;
+1801047c6	Variable	??_7AreaText@DocumentVariableData@@6BVisitable@ArtDoc@@@	1801020ec;
+1801047ff	Variable	??_7Barcode@DocumentVariableData@@6B?$ListItem@VContentObject@ArtDoc@@@Detail@ArtDoc@@@	1801020f0;
+180104857	Variable	??_7Barcode@DocumentVariableData@@6BVisitable@ArtDoc@@@	1801020f4;
+18010488f	Variable	??_7DatabaseActionError@DocumentVariableData@@6B@	1801020f8;
+1801048c1	Variable	??_7DatabaseError@DocumentVariableData@@6B@	1801020fc;
+1801048ed	Variable	??_7ExportInterface@DocumentVariableData@@6B@	180102100;
+18010491b	Variable	??_7ExportWarning@DocumentVariableData@@6B@	180102104;
+180104947	Variable	??_7ExternalFile@DocumentVariableData@@6B?$ListItem@VContentObject@ArtDoc@@@Detail@ArtDoc@@@	180102108;
+1801049a4	Variable	??_7ExternalFile@DocumentVariableData@@6BVisitable@ArtDoc@@@	18010210c;
+1801049e1	Variable	??_7Object@DocumentVariableData@@6B?$ListItem@VContentObject@ArtDoc@@@Detail@ArtDoc@@@	180102110;
+180104a38	Variable	??_7Object@DocumentVariableData@@6BVisitable@ArtDoc@@@	180102114;
+180104a6f	Variable	??_7ObjectError@DocumentVariableData@@6B@	180102118;
+180104a99	Variable	??_7PDFVTExport@DocumentVariableData@@6B@	18010211c;
+180104ac3	Variable	??_7PlacedArt@DocumentVariableData@@6B?$ListItem@VContentObject@ArtDoc@@@Detail@ArtDoc@@@	180102120;
+180104b1d	Variable	??_7PlacedArt@DocumentVariableData@@6BVisitable@ArtDoc@@@	180102124;
+180104b57	Variable	??_7RecordError@DocumentVariableData@@6B@	180102128;
+180104b81	Variable	??_7RecordIndexProvider@DocumentVariableData@@6B@	18010212c;
+180104bb3	Variable	??_7RecordRanges@DocumentVariableData@@6B@	180102130;
+180104bde	Variable	??_7VariableDataModule@DocumentVariableData@@6B@	180102134;
+180104c0f	Variable	??_8VariableDataModule@DocumentVariableData@@7B@	180102138;
+180104c40	Variable	??_DVariableDataModule@DocumentVariableData@@QEAAXXZ	18010213c;
+180104c75	Variable	?Accept@AreaText@DocumentVariableData@@UEAAXAEAVVisitorBase@ArtDoc@@@Z	180102140;
+180104cbc	Variable	?Accept@AreaText@DocumentVariableData@@UEBAXAEAVConstVisitorBase@ArtDoc@@@Z	180102144;
+180104d08	Variable	?Accept@Barcode@DocumentVariableData@@UEAAXAEAVVisitorBase@ArtDoc@@@Z	180102148;
+180104d4e	Variable	?Accept@Barcode@DocumentVariableData@@UEBAXAEAVConstVisitorBase@ArtDoc@@@Z	18010214c;
+180104d99	Variable	?Accept@ExternalFile@DocumentVariableData@@UEAAXAEAVVisitorBase@ArtDoc@@@Z	180102150;
+180104de4	Variable	?Accept@ExternalFile@DocumentVariableData@@UEBAXAEAVConstVisitorBase@ArtDoc@@@Z	180102154;
+180104e34	Variable	?Accept@Object@DocumentVariableData@@UEAAXAEAVVisitorBase@ArtDoc@@@Z	180102158;
+180104e79	Variable	?Accept@Object@DocumentVariableData@@UEBAXAEAVConstVisitorBase@ArtDoc@@@Z	18010215c;
+180104ec3	Variable	?Accept@PlacedArt@DocumentVariableData@@UEAAXAEAVVisitorBase@ArtDoc@@@Z	180102160;
+180104f0b	Variable	?Accept@PlacedArt@DocumentVariableData@@UEBAXAEAVConstVisitorBase@ArtDoc@@@Z	180102164;
+180104f58	Variable	?AddAreaTextCheck@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVAreaText@DocumentVariableData@@@Z@std@@AEBV?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UObjectEmptyValueCheck@2@UObjectEmptyTextLineCheck@2@UTextOversetCheck@2@@5@@Z	180102168;
+180105066	Variable	?AddBarcodeCheck@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@AEBV?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UObjectEmptyValueCheck@2@UBarcodeCheckDigitMissingCheck@2@@5@@Z	18010216c;
+180105163	Variable	?AddExternalFileCheck@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@AEBV?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UFileNotFoundCheck@2@UFileNotLoadedCheck@2@@5@@Z	180102170;
+18010525b	Variable	?AddHalftoneSet@PlacedArt@DocumentVariableData@@AEAAXAEBV?$shared_ptr@VHalftoneSet@ArtDoc@@@std@@@Z	180102174;
+1801052bf	Variable	?AddPlacedArtCheck@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVPlacedArt@DocumentVariableData@@@Z@std@@AEBV?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UFileNotFoundCheck@2@UFileNotLoadedCheck@2@@5@@Z	180102178;
+1801053b1	Variable	?AddRecord@PDFVTExport@DocumentVariableData@@UEAAXAEBVPage@ArtDoc@@_K@Z	18010217c;
+1801053f9	Variable	?AddRecordError@Object@DocumentVariableData@@QEAAXAEBV?$shared_ptr@VRecordError@DocumentVariableData@@@std@@@Z	180102180;
+180105468	Variable	?AddRecordIndex@RecordError@DocumentVariableData@@QEAAX_K@Z	180102184;
+1801054a4	Variable	?AddRecordIndexRanges@RecordError@DocumentVariableData@@QEAAXAEBV?$interval_set@_KUless@std@@V?$discrete_interval@_KUless@std@@@icl@boost@@Vallocator@2@@icl@boost@@@Z	180102188;
+18010554b	Variable	?AddRecordToUpdate@Object@DocumentVariableData@@IEAAX_K@Z	18010218c;
+180105585	Variable	?AllRecords@DocumentVariableData@@YA?AV?$interval_set@_KUless@std@@V?$discrete_interval@_KUless@std@@@icl@boost@@Vallocator@2@@icl@boost@@AEBVDatabase@1@@Z	180102190;
+180105621	Variable	?ApplyCode@Barcode@DocumentVariableData@@AEAAXAEAVBarCode@DocumentBarCode@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	180102194;
+1801056b0	Variable	?ApplyCompositeComponent@Barcode@DocumentVariableData@@AEAAXAEAVBarCode@DocumentBarCode@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	180102198;
+18010574d	Variable	?ApplyLastEvaluatedRecordError@Object@DocumentVariableData@@QEAAX_N@Z	18010219c;
+180105793	Variable	?ApplyOptimalSymbolSize@Barcode@DocumentVariableData@@AEAAXAEAVBarCode@DocumentBarCode@@@Z	1801021a0;
+1801057ee	Variable	?ApplySupplementalDigits@Barcode@DocumentVariableData@@AEAAXAEAVBarCode@DocumentBarCode@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801021a4;
+18010588b	Variable	?CalculateScaledProperties@ExternalFile@DocumentVariableData@@QEBA?AUScaledProperties@12@XZ	1801021a8;
+1801058e7	Variable	?CalculateScaledProperties@PlacedArt@DocumentVariableData@@QEBA?AUScaledProperties@12@XZ	1801021ac;
+180105940	Variable	?CheckEmptyCode@Barcode@DocumentVariableData@@AEAA_NAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_K@Z	1801021b0;
+1801059ba	Variable	?CheckEmptyLine@AreaText@DocumentVariableData@@IEAAXAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801021b4;
+180105a32	Variable	?CheckEmptyValue@AreaText@DocumentVariableData@@IEAA_NAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801021b8;
+180105aac	Variable	?CheckNonExistingFileURL@ExternalFile@DocumentVariableData@@AEAA_NAEAVpath@filesystem@boost@@@Z	1801021bc;
+180105b0c	Variable	?CheckNonExistingFileURL@PlacedArt@DocumentVariableData@@AEAA_NAEAVpath@filesystem@boost@@@Z	1801021c0;
+180105b69	Variable	?CheckNonLoadableFile@PlacedArt@DocumentVariableData@@AEAA_NAEAVDocument@ArtDoc@@AEAVpath@filesystem@boost@@AEAV?$shared_ptr@$$CBVFormPaint@ArtPaint@@@std@@@Z	1801021c4;
+180105c08	Variable	?CheckObjectOutsideTrimBox@AreaText@DocumentVariableData@@UEAAXXZ	1801021c8;
+180105c4a	Variable	?CheckObjectOutsideTrimBox@Barcode@DocumentVariableData@@UEAAXXZ	1801021cc;
+180105c8b	Variable	?CheckObjectOutsideTrimBox@ExternalFile@DocumentVariableData@@UEAAXXZ	1801021d0;
+180105cd1	Variable	?CheckObjectOutsideTrimBox@Object@DocumentVariableData@@IEAAXAEBUObjectOutsideTrimBoxCheck@2@@Z	1801021d4;
+180105d31	Variable	?CheckObjectOutsideTrimBox@PlacedArt@DocumentVariableData@@UEAAXXZ	1801021d8;
+180105d74	Variable	?CheckTextOverset@AreaText@DocumentVariableData@@IEAAXAEAVTextGroup@ArtDoc@@@Z	1801021dc;
+180105dc3	Variable	?Clone@AreaText@DocumentVariableData@@UEBAPEAV12@AEAVCloneStrategy@ArtDoc@@@Z	1801021e0;
+180105e11	Variable	?Clone@Barcode@DocumentVariableData@@UEBAPEAV12@AEAVCloneStrategy@ArtDoc@@@Z	1801021e4;
+180105e5e	Variable	?Clone@DatabaseActionError@DocumentVariableData@@UEBAPEAVError@Core@ArtSys@@XZ	1801021e8;
+180105ead	Variable	?Clone@DatabaseError@DocumentVariableData@@UEBAPEAVError@Core@ArtSys@@XZ	1801021ec;
+180105ef6	Variable	?Clone@ExternalFile@DocumentVariableData@@UEBAPEAV12@AEAVCloneStrategy@ArtDoc@@@Z	1801021f0;
+180105f48	Variable	?Clone@ObjectError@DocumentVariableData@@UEBAPEAVError@Core@ArtSys@@XZ	1801021f4;
+180105f8f	Variable	?Clone@PlacedArt@DocumentVariableData@@UEBAPEAV12@AEAVCloneStrategy@ArtDoc@@@Z	1801021f8;
+180105fde	Variable	?Clone@RecordError@DocumentVariableData@@UEBAPEAVError@Core@ArtSys@@XZ	1801021fc;
+180106025	Variable	?ContentChangedSelf@Barcode@DocumentVariableData@@MEAAXPEAVContent@ArtDoc@@0@Z	180102200;
+180106074	Variable	?ContentChangedSelf@Object@DocumentVariableData@@MEAAXPEAVContent@ArtDoc@@0@Z	180102204;
+1801060c2	Variable	?Create@VariableDataModule@DocumentVariableData@@SA?AV?$unique_ptr@VModule@ArtDoc@@U?$default_delete@VModule@ArtDoc@@@std@@@std@@XZ	180102208;
+180106146	Variable	?CreateUniqueVariableDynamicObjectName@Object@DocumentVariableData@@AEAAXXZ	18010220c;
+180106192	Variable	?CreateVariableDynamicObjectName@DocumentVariableData@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVContent@ArtDoc@@AEBV23@@Z	180102210;
+180106229	Variable	?DeleteObject@Object@DocumentVariableData@@IEAAXAEAVContentObject@ArtDoc@@@Z	180102214;
+180106276	Variable	?EndVisit@?$ConstVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@UEAAXAEBVAreaText@DocumentVariableData@@@Z	180102218;
+1801062e3	Variable	?EndVisit@?$ConstVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@UEAAXAEBVBarcode@DocumentVariableData@@@Z	18010221c;
+18010634e	Variable	?EndVisit@?$ConstVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@UEAAXAEBVExternalFile@DocumentVariableData@@@Z	180102220;
+1801063c3	Variable	?EndVisit@?$ConstVisitor@VObject@DocumentVariableData@@@ArtDoc@@UEAAXAEBVObject@DocumentVariableData@@@Z	180102224;
+18010642c	Variable	?EndVisit@?$ConstVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@UEAAXAEBVPlacedArt@DocumentVariableData@@@Z	180102228;
+18010649b	Variable	?EndVisit@?$Visitor@VAreaText@DocumentVariableData@@@ArtDoc@@UEAAXAEAVAreaText@DocumentVariableData@@@Z	18010222c;
+180106503	Variable	?EndVisit@?$Visitor@VBarcode@DocumentVariableData@@@ArtDoc@@UEAAXAEAVBarcode@DocumentVariableData@@@Z	180102230;
+180106569	Variable	?EndVisit@?$Visitor@VExternalFile@DocumentVariableData@@@ArtDoc@@UEAAXAEAVExternalFile@DocumentVariableData@@@Z	180102234;
+1801065d9	Variable	?EndVisit@?$Visitor@VObject@DocumentVariableData@@@ArtDoc@@UEAAXAEAVObject@DocumentVariableData@@@Z	180102238;
+18010663d	Variable	?EndVisit@?$Visitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@UEAAXAEAVPlacedArt@DocumentVariableData@@@Z	18010223c;
+1801066a7	Variable	?ExecuteChecks@Database@DocumentVariableData@@QEAAXAEBUDatabaseChecks@2@AEAV?$vector@V?$shared_ptr@VRecordError@DocumentVariableData@@@std@@V?$allocator@V?$shared_ptr@VRecordError@DocumentVariableData@@@std@@@2@@std@@@Z	180102240;
+180106783	Variable	?ExecuteChecks@Database@DocumentVariableData@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBUDatabaseFieldChecks@2@AEAV?$vector@V?$shared_ptr@VRecordError@DocumentVariableData@@@std@@V?$allocator@V?$shared_ptr@VRecordError@DocumentVariableData@@@std@@@2@@4@@Z	180102244;
+1801068a2	Variable	?ExecuteChecks@Template@DocumentVariableData@@QEAAXAEBV?$optional@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@AEAV?$vector@V?$shared_ptr@VRecordError@DocumentVariableData@@@std@@V?$allocator@V?$shared_ptr@VRecordError@DocumentVariableData@@@std@@@2@@4@@Z	180102248;
+1801069b9	Variable	?ExpandDocument@DocumentVariableData@@YA?AW4ProcessingStatus@1@AEAVDocument@ArtDoc@@AEAVRecordIndexProvider@1@AEAVExportInterface@1@AEAV?$ProgressReporter@$00@4@N@Z	18010224c;
+180106a5e	Variable	?Finalize@PDFVTExport@DocumentVariableData@@UEAAXXZ	180102250;
+180106a92	Variable	?GetAllFields@Database@DocumentVariableData@@QEBA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	180102254;
+180106b64	Variable	?GetBoundingBoxSelf@AreaText@DocumentVariableData@@MEBA?AV?$RectangleBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@W4BoxKind@ArtDoc@@AEBV?$TransformationBase@UMilliPointCoordinateSystem@YAGL@@@4@@Z	180102258;
+180106c2a	Variable	?GetBoundingBoxSelf@Barcode@DocumentVariableData@@EEBA?AV?$RectangleBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@W4BoxKind@ArtDoc@@AEBV?$TransformationBase@UMilliPointCoordinateSystem@YAGL@@@4@@Z	18010225c;
+180106cef	Variable	?GetBoundingBoxSelf@ExternalFile@DocumentVariableData@@EEBA?AV?$RectangleBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@W4BoxKind@ArtDoc@@AEBV?$TransformationBase@UMilliPointCoordinateSystem@YAGL@@@4@@Z	180102260;
+180106db9	Variable	?GetBoundingBoxSelf@PlacedArt@DocumentVariableData@@EEBA?AV?$RectangleBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@W4BoxKind@ArtDoc@@AEBV?$TransformationBase@UMilliPointCoordinateSystem@YAGL@@@4@@Z	180102264;
+180106e80	Variable	?GetChangeTracker@DocumentVariableData@@YAAEAUChangeTracker@1@AEAVDocument@ArtDoc@@@Z	180102268;
+1801073ec	Variable	?GetChecks@Template@DocumentVariableData@@QEBAAEBUDatabaseChecks@2@XZ	18010227c;
+180107432	Variable	?GetColor@AreaText@DocumentVariableData@@QEBA?BV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@W4PaintAttribute@2@@Z	180102280;
+180107509	Variable	?GetColor@ExternalFile@DocumentVariableData@@QEBAAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@XZ	180102284;
+1801075d2	Variable	?GetCurrentFieldValue@Database@DocumentVariableData@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV34@@Z	180102288;
+180107655	Variable	?GetCurrentIndex@Database@DocumentVariableData@@QEBA_KXZ	18010228c;
+18010768e	Variable	?GetCurrentRecordIndex@Template@DocumentVariableData@@QEBA?AU?$pair@_K_N@std@@XZ	180102290;
+1801076df	Variable	?GetDatabase@Template@DocumentVariableData@@QEAAAEAVDatabase@2@XZ	180102294;
+180107721	Variable	?GetDatabase@Template@DocumentVariableData@@QEBAAEBVDatabase@2@XZ	180102298;
+180107763	Variable	?GetDatabaseFieldNames@Template@DocumentVariableData@@QEBA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	18010229c;
+18010783e	Variable	?GetDatabasePath@DatabaseActionError@DocumentVariableData@@QEBA?AVpath@filesystem@boost@@XZ	1801022a0;
+18010789a	Variable	?GetDatabasePointer@Template@DocumentVariableData@@QEAAPEAVDatabase@2@XZ	1801022a4;
+1801078e3	Variable	?GetDatabasePointer@Template@DocumentVariableData@@QEBAPEBVDatabase@2@XZ	1801022a8;
+18010792c	Variable	?GetDatabaseURI@DatabaseError@DocumentVariableData@@QEBAAEBVuri@3network@boost@@XZ	1801022ac;
+18010797f	Variable	?GetDecimalInput@Barcode@DocumentVariableData@@QEBA_NXZ	1801022b0;
+1801079b7	Variable	?GetErrorType@DatabaseActionError@DocumentVariableData@@QEBA?AW4Type@12@XZ	1801022b4;
+180107a02	Variable	?GetErrorType@DatabaseError@DocumentVariableData@@QEBA?AW4Type@12@XZ	1801022b8;
+180107a47	Variable	?GetErrorType@ObjectError@DocumentVariableData@@QEBA?AV?$variant@W4ActionError@ObjectError@DocumentVariableData@@W4ActiveError@23@@std@@XZ	1801022bc;
+180107ad2	Variable	?GetErrorType@RecordError@DocumentVariableData@@QEBA?AW4Type@12@XZ	1801022c0;
+180107b15	Variable	?GetEvaluatedFileName@ExternalFile@DocumentVariableData@@AEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	1801022c4;
+180107b95	Variable	?GetEvaluatedFileName@PlacedArt@DocumentVariableData@@AEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	1801022c8;
+180107c12	Variable	?GetEvaluatedFileURI@ExternalFile@DocumentVariableData@@QEBA?AVuri@3network@boost@@XZ	1801022cc;
+180107c68	Variable	?GetEvaluatedFileURI@PlacedArt@DocumentVariableData@@QEBA?AVuri@3network@boost@@XZ	1801022d0;
+180107cbb	Variable	?GetFieldChecks@Template@DocumentVariableData@@QEBA?AUDatabaseFieldChecks@2@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801022d4;
+180107f25	Variable	?GetFillColor@Barcode@DocumentVariableData@@QEBAAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@XZ	1801022dc;
+180107fed	Variable	?GetHeight@ExternalFile@DocumentVariableData@@QEBA?AV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZ	1801022e0;
+18010805f	Variable	?GetHeight@PlacedArt@DocumentVariableData@@QEBA?AV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZ	1801022e4;
+1801080ce	Variable	?GetImageColor@ExternalFile@DocumentVariableData@@QEBA?AV?$optional@V?$ColorList@UColorPolicy@ArtColor@@@ArtColor@@@std@@XZ	1801022e8;
+18010814a	Variable	?GetLastEvaluatedRecord@Object@DocumentVariableData@@IEBAAEBV?$optional@_K@std@@XZ	1801022ec;
+18010819d	Variable	?GetMode@Object@DocumentVariableData@@IEBA?AW4Mode@12@XZ	1801022f0;
+1801081d6	Variable	?GetName@VariableDataModule@DocumentVariableData@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	1801022f4;
+18010824f	Variable	?GetNextRecordIndex@RecordRanges@DocumentVariableData@@UEAA?AV?$optional@_K@std@@XZ	1801022f8;
+1801082a3	Variable	?GetNumberOfRecords@RecordRanges@DocumentVariableData@@UEAA_KXZ	1801022fc;
+1801082e3	Variable	?GetObjectsInContent@DocumentVariableData@@YA?AV?$vector@PEAVObject@DocumentVariableData@@V?$allocator@PEAVObject@DocumentVariableData@@@std@@@std@@AEBVContent@ArtDoc@@@Z	180102300;
+18010838e	Variable	?GetParameters@ObjectError@DocumentVariableData@@QEBAAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	180102304;
+180108465	Variable	?GetParameters@RecordError@DocumentVariableData@@QEBAAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	180102308;
+18010853c	Variable	?GetPreflightRecordErrors@Object@DocumentVariableData@@QEBAAEBV?$vector@V?$shared_ptr@VRecordError@DocumentVariableData@@@std@@V?$allocator@V?$shared_ptr@VRecordError@DocumentVariableData@@@std@@@2@@std@@XZ	18010230c;
+18010860b	Variable	?GetRecordFieldNames@Database@DocumentVariableData@@QEBA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	180102310;
+1801086e4	Variable	?GetRecordRanges@RecordError@DocumentVariableData@@QEBA?AV?$interval_set@_KUless@std@@V?$discrete_interval@_KUless@std@@@icl@boost@@Vallocator@2@@icl@boost@@XZ	180102314;
+180108784	Variable	?GetRootFolder@ExternalFile@DocumentVariableData@@QEBAAEBVuri@3network@boost@@XZ	180102318;
+1801087d5	Variable	?GetRootFolder@PlacedArt@DocumentVariableData@@QEBAAEBVuri@3network@boost@@XZ	18010231c;
+180108823	Variable	?GetScalingFactors@ExternalFile@DocumentVariableData@@QEBA?AU?$pair@NN@std@@XZ	180102320;
+180108872	Variable	?GetScalingFactors@PlacedArt@DocumentVariableData@@QEBA?AU?$pair@NN@std@@XZ	180102324;
+1801088be	Variable	?GetScalingType@ExternalFile@DocumentVariableData@@QEBA?AW4ScalingType@12@XZ	180102328;
+18010890b	Variable	?GetScalingType@PlacedArt@DocumentVariableData@@QEBA?AW4ScalingType@12@XZ	18010232c;
+180108955	Variable	?GetSeparationInfo@DocumentVariableData@@YA?AV?$vector@VEntry@Separation@ArtDoc@@V?$allocator@VEntry@Separation@ArtDoc@@@std@@@std@@AEBVObject@1@@Z	180102330;
+1801089e9	Variable	?GetSeparator@Template@DocumentVariableData@@QEBA?AV?$optional@W4CSVSeparator@DocumentVariableData@@@std@@XZ	180102334;
+180108a56	Variable	?GetSize@Database@DocumentVariableData@@QEBA_KXZ	180102338;
+180108a87	Variable	?GetSkipEmptyLines@Template@DocumentVariableData@@QEBA_NXZ	18010233c;
+180108ac2	Variable	?GetSourceBarcode@Barcode@DocumentVariableData@@QEAAAEAVBarCode@DocumentBarCode@@XZ	180102340;
+180108b16	Variable	?GetSourceBarcode@Barcode@DocumentVariableData@@QEBAAEBVBarCode@DocumentBarCode@@XZ	180102344;
+180108b6a	Variable	?GetSourceContent@Object@DocumentVariableData@@QEBA?AV?$shared_ptr@$$CBVFormPaint@ArtPaint@@@std@@XZ	180102348;
+180108bcf	Variable	?GetSourceContentOwner@DocumentVariableData@@YAPEAVObject@1@AEBVContent@ArtDoc@@@Z	18010234c;
+180108c22	Variable	?GetSourceTypesettingGroup@AreaText@DocumentVariableData@@QEAAAEAVTextGroup@ArtDoc@@XZ	180102350;
+180108c79	Variable	?GetSourceTypesettingGroup@AreaText@DocumentVariableData@@QEBAAEBVTextGroup@ArtDoc@@XZ	180102354;
+180108cd0	Variable	?GetTargetDocument@PDFVTExport@DocumentVariableData@@QEBAPEAVDocument@ArtDoc@@XZ	180102358;
+180108d21	Variable	?GetTemplate@DocumentVariableData@@YA?AV?$optional@V?$reference_wrapper@$$CBVTemplate@DocumentVariableData@@@std@@@std@@AEBVDocument@ArtDoc@@@Z	18010235c;
+180108db1	Variable	?GetTemplate@DocumentVariableData@@YA?AV?$optional@V?$reference_wrapper@VTemplate@DocumentVariableData@@@std@@@std@@AEAVDocument@ArtDoc@@@Z	180102360;
+180108e3d	Variable	?GetType@ExportWarning@DocumentVariableData@@QEBA?AW4Type@12@XZ	180102364;
+180108e7d	Variable	?GetURI@Template@DocumentVariableData@@QEBAAEBVuri@3network@boost@@XZ	180102368;
+180108ec3	Variable	?GetUnscaledSize@ExternalFile@DocumentVariableData@@QEBA?AV?$DimensionBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZ	18010236c;
+180108f3a	Variable	?GetUnscaledSize@PlacedArt@DocumentVariableData@@QEBA?AV?$DimensionBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZ	180102370;
+180108fae	Variable	?GetVariableCode@Barcode@DocumentVariableData@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	180102374;
+180109024	Variable	?GetVariableColor@AreaText@DocumentVariableData@@QEBA?BV?$optional@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@W4PaintAttribute@2@@Z	180102378;
+1801090c6	Variable	?GetVariableCompositeComponent@Barcode@DocumentVariableData@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	18010237c;
+18010914a	Variable	?GetVariableDecimalCode@Barcode@DocumentVariableData@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	180102380;
+1801091c7	Variable	?GetVariableFileName@ExternalFile@DocumentVariableData@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	180102384;
+180109247	Variable	?GetVariableFileName@PlacedArt@DocumentVariableData@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	180102388;
+1801092c4	Variable	?GetVariableSeparationName@AreaText@DocumentVariableData@@QEBAAEBV?$optional@UVariableSeparationName@DocumentVariableData@@@std@@W4PaintAttribute@2@@Z	18010238c;
+18010935b	Variable	?GetVariableSupplementalDigits@Barcode@DocumentVariableData@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	180102390;
+1801093df	Variable	?GetVariableText@AreaText@DocumentVariableData@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	180102394;
+180109456	Variable	?GetVerboseErrorMode@Object@DocumentVariableData@@IEBA_NXZ	180102398;
+180109491	Variable	?GetWidth@ExternalFile@DocumentVariableData@@QEBA?AV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZ	18010239c;
+180109502	Variable	?GetWidth@PlacedArt@DocumentVariableData@@QEBA?AV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZ	1801023a0;
+180109570	Variable	?InheritChecks@DocumentVariableData@@YAXAEAVTemplate@1@AEBV21@@Z	1801023a4;
+1801095b1	Variable	?InsertNewObjectOnTop@Object@DocumentVariableData@@IEAAAEAVContentObject@ArtDoc@@PEAV34@AEAVGroup@4@@Z	1801023a8;
+180109618	Variable	?IsUsingOptimalSymbolSize@Barcode@DocumentVariableData@@QEBA_NXZ	1801023ac;
+180109659	Variable	?PreflightDocument@DocumentVariableData@@YA?AW4ProcessingStatus@1@AEAVDocument@ArtDoc@@AEAV?$ProgressReporter@$00@4@@Z	1801023b0;
+1801096d0	Variable	?RegenerateBarcode@Barcode@DocumentVariableData@@AEAAXAEAVBarCode@DocumentBarCode@@@Z	1801023b4;
+180109726	Variable	?RemoveAreaTextCheck@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVAreaText@DocumentVariableData@@@Z@std@@AEBV?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UObjectEmptyValueCheck@2@UObjectEmptyTextLineCheck@2@UTextOversetCheck@2@@5@@Z	1801023b8;
+180109837	Variable	?RemoveBarcodeCheck@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@AEBV?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UObjectEmptyValueCheck@2@UBarcodeCheckDigitMissingCheck@2@@5@@Z	1801023bc;
+180109937	Variable	?RemoveExternalFileCheck@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@AEBV?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UFileNotFoundCheck@2@UFileNotLoadedCheck@2@@5@@Z	1801023c0;
+180109a32	Variable	?RemovePlacedArtCheck@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVPlacedArt@DocumentVariableData@@@Z@std@@AEBV?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UFileNotFoundCheck@2@UFileNotLoadedCheck@2@@5@@Z	1801023c4;
+180109b27	Variable	?RemoveRecordIndex@RecordError@DocumentVariableData@@QEAAX_K@Z	1801023c8;
+180109b66	Variable	?RemoveRecordIndexRanges@RecordError@DocumentVariableData@@QEAAXAEBV?$interval_set@_KUless@std@@V?$discrete_interval@_KUless@std@@@icl@boost@@Vallocator@2@@icl@boost@@@Z	1801023cc;
+180109c10	Variable	?RemoveTemplate@DocumentVariableData@@YA?AV?$optional@VTemplate@DocumentVariableData@@@std@@AEAVDocument@ArtDoc@@@Z	1801023d0;
+180109c84	Variable	?ReportTextOversetError@AreaText@DocumentVariableData@@AEAAXV?$optional@W4Severity@DocumentVariableData@@@std@@_N11@Z	1801023d4;
+18010a214	Variable	?SetChecks@Template@DocumentVariableData@@QEAAXAEBUDatabaseChecks@2@@Z	1801023e8;
+18010a25b	Variable	?SetColor@AreaText@DocumentVariableData@@QEAAXAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@W4PaintAttribute@2@@Z	1801023ec;
+18010a334	Variable	?SetColor@DocumentVariableData@@YAXAEAVAreaText@1@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@W4PaintAttribute@1@@Z	1801023f0;
+18010a411	Variable	?SetColor@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVAreaText@DocumentVariableData@@@Z@std@@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@5@W4PaintAttribute@1@@Z	1801023f4;
+18010a531	Variable	?SetColor@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@5@@Z	1801023f8;
+18010a642	Variable	?SetColor@DocumentVariableData@@YAXAEAVExternalFile@1@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Z	1801023fc;
+18010a710	Variable	?SetColor@ExternalFile@DocumentVariableData@@QEAAXAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Z	180102400;
+18010a7da	Variable	?SetCurrentIndex@Database@DocumentVariableData@@QEAA?AV?$shared_ptr@VRecordError@DocumentVariableData@@@std@@_K@Z	180102404;
+18010a84c	Variable	?SetCurrentRecordIndexAsAction@DocumentVariableData@@YAXAEAVDocument@ArtDoc@@_K@Z	180102408;
+18010a89e	Variable	?SetDatabaseChecks@DocumentVariableData@@YAXAEAVDocument@ArtDoc@@AEBUDatabaseChecks@1@@Z	18010240c;
+18010a8f7	Variable	?SetDatabaseFieldChecks@DocumentVariableData@@YAXAEAVDocument@ArtDoc@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBUDatabaseFieldChecks@1@@Z	180102410;
+18010a99b	Variable	?SetDecimalInput@Barcode@DocumentVariableData@@QEAAX_N@Z	180102414;
+18010a9d4	Variable	?SetDecimalInput@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@_N@Z	180102418;
+18010aa57	Variable	?SetExternalFileHeight@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	18010241c;
+18010ab21	Variable	?SetExternalFileRootFolder@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@AEBVuri@6network@boost@@@Z	180102420;
+18010abc9	Variable	?SetExternalFileScalingFactors@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@AEBU?$pair@NN@5@@Z	180102424;
+18010ac6d	Variable	?SetExternalFileScalingType@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@W4ScalingType@ExternalFile@1@@Z	180102428;
+18010ad1b	Variable	?SetExternalFileVariableFileName@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@@Z	18010242c;
+18010adef	Variable	?SetExternalFileWidth@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVExternalFile@DocumentVariableData@@@Z@std@@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	180102430;
+18010aeb8	Variable	?SetFieldChecks@Template@DocumentVariableData@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBUDatabaseFieldChecks@2@@Z	180102434;
+18010b125	Variable	?SetFillColor@Barcode@DocumentVariableData@@QEAAXAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Z	18010243c;
+18010b1ee	Variable	?SetFillColor@DocumentVariableData@@YAXAEAVBarcode@1@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Z	180102440;
+18010b2bb	Variable	?SetHeight@ExternalFile@DocumentVariableData@@QEAAXAEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	180102444;
+18010b32f	Variable	?SetHeight@PlacedArt@DocumentVariableData@@QEAAXAEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	180102448;
+18010b3a0	Variable	?SetLastEvaluatedRecord@Object@DocumentVariableData@@AEAAXV?$optional@_K@std@@@Z	18010244c;
+18010b3f1	Variable	?SetMode@Object@DocumentVariableData@@QEAAXW4Mode@12@@Z	180102450;
+18010b429	Variable	?SetPlacedArtHeight@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVPlacedArt@DocumentVariableData@@@Z@std@@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	180102454;
+18010b4ed	Variable	?SetPlacedArtRootFolder@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVPlacedArt@DocumentVariableData@@@Z@std@@AEBVuri@6network@boost@@@Z	180102458;
+18010b58f	Variable	?SetPlacedArtScalingFactors@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVPlacedArt@DocumentVariableData@@@Z@std@@AEBU?$pair@NN@5@@Z	18010245c;
+18010b62d	Variable	?SetPlacedArtScalingType@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVPlacedArt@DocumentVariableData@@@Z@std@@W4ScalingType@PlacedArt@1@@Z	180102460;
+18010b6d2	Variable	?SetPlacedArtVariableFileName@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVPlacedArt@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@@Z	180102464;
+18010b7a0	Variable	?SetPlacedArtWidth@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVPlacedArt@DocumentVariableData@@@Z@std@@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	180102468;
+18010b863	Variable	?SetRootFolder@ExternalFile@DocumentVariableData@@QEAAXAEBVuri@3network@boost@@@Z	18010246c;
+18010b8b5	Variable	?SetRootFolder@PlacedArt@DocumentVariableData@@QEAAXAEBVuri@3network@boost@@@Z	180102470;
+18010b904	Variable	?SetScalingFactors@ExternalFile@DocumentVariableData@@QEAAXAEBU?$pair@NN@std@@@Z	180102474;
+18010b955	Variable	?SetScalingFactors@PlacedArt@DocumentVariableData@@QEAAXAEBU?$pair@NN@std@@@Z	180102478;
+18010b9a3	Variable	?SetScalingType@ExternalFile@DocumentVariableData@@QEAAXW4ScalingType@12@@Z	18010247c;
+18010b9ef	Variable	?SetScalingType@PlacedArt@DocumentVariableData@@QEAAXW4ScalingType@12@@Z	180102480;
+18010ba38	Variable	?SetSourceContent@Object@DocumentVariableData@@QEAAXV?$shared_ptr@$$CBVFormPaint@ArtPaint@@@std@@@Z	180102484;
+18010ba9c	Variable	?SetTemplate@DocumentVariableData@@YAXAEAVDocument@ArtDoc@@VTemplate@1@@Z	180102488;
+18010bae6	Variable	?SetTemplateAsAction@DocumentVariableData@@YAXAEAVDocument@ArtDoc@@VTemplate@1@@Z	18010248c;
+18010bb38	Variable	?SetText@AreaText@DocumentVariableData@@AEAAXAEAVTextGroup@ArtDoc@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	180102490;
+18010bbbf	Variable	?SetUseOptimalSymbolSize@Barcode@DocumentVariableData@@QEAAX_N@Z	180102494;
+18010bc00	Variable	?SetUseOptimalSymbolSize@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@_N@Z	180102498;
+18010bc8b	Variable	?SetVariableCode@Barcode@DocumentVariableData@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	18010249c;
+18010bd03	Variable	?SetVariableCode@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@@Z	1801024a0;
+18010bdc2	Variable	?SetVariableCompositeComponent@Barcode@DocumentVariableData@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801024a4;
+18010be48	Variable	?SetVariableCompositeComponent@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@@Z	1801024a8;
+18010bf15	Variable	?SetVariableDecimalCode@Barcode@DocumentVariableData@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801024ac;
+18010bf94	Variable	?SetVariableDecimalCode@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@@Z	1801024b0;
+18010c05a	Variable	?SetVariableFileName@ExternalFile@DocumentVariableData@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801024b4;
+18010c0db	Variable	?SetVariableFileName@PlacedArt@DocumentVariableData@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801024b8;
+18010c159	Variable	?SetVariableSupplementalDigits@Barcode@DocumentVariableData@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	1801024bc;
+18010c1df	Variable	?SetVariableSupplementalDigits@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@@Z	1801024c0;
+18010c2ac	Variable	?SetVariableText@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVAreaText@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@@Z	1801024c4;
+18010c36c	Variable	?SetVerboseErrorMode@Object@DocumentVariableData@@QEAAX_N@Z	1801024c8;
+18010c3a8	Variable	?SetWidth@ExternalFile@DocumentVariableData@@QEAAXAEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	1801024cc;
+18010c41b	Variable	?SetWidth@PlacedArt@DocumentVariableData@@QEAAXAEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	1801024d0;
+18010c48b	Variable	?ShouldUpdateOffsetOnReferenceOrAnchorChange@AreaText@DocumentVariableData@@MEBA_NXZ	1801024d4;
+18010c4e0	Variable	?ShouldUpdateOffsetOnReferenceOrAnchorChange@Barcode@DocumentVariableData@@UEBA_NXZ	1801024d8;
+18010c534	Variable	?ShouldUpdateOffsetOnReferenceOrAnchorChange@ExternalFile@DocumentVariableData@@UEBA_NXZ	1801024dc;
+18010c58d	Variable	?ShouldUpdateOffsetOnReferenceOrAnchorChange@PlacedArt@DocumentVariableData@@UEBA_NXZ	1801024e0;
+18010c5e3	Variable	?SupportsOptimizedExport@DocumentVariableData@@YA_NAEBVDocument@ArtDoc@@@Z	1801024e4;
+18010c62e	Variable	?ToExternalFilePath@ExternalFile@DocumentVariableData@@AEBA?AVpath@filesystem@boost@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z	1801024e8;
+18010c6c9	Variable	?ToPlacedArtPath@PlacedArt@DocumentVariableData@@AEBA?AVpath@filesystem@boost@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z	1801024ec;
+18010c75e	Variable	?UpdateMarkErrors@Object@DocumentVariableData@@UEAAX_N@Z	1801024f0;
+18010c797	Variable	?ValidateBarcode@Barcode@DocumentVariableData@@AEAA_N_KAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@11_N@Z	1801024f4;
+18010c816	Variable	?Visit@?$ConstVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@UEAA_NAEBVAreaText@DocumentVariableData@@@Z	1801024f8;
+18010c881	Variable	?Visit@?$ConstVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@UEAA_NAEBVBarcode@DocumentVariableData@@@Z	1801024fc;
+18010c8ea	Variable	?Visit@?$ConstVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@UEAA_NAEBVExternalFile@DocumentVariableData@@@Z	180102500;
+18010c95d	Variable	?Visit@?$ConstVisitor@VObject@DocumentVariableData@@@ArtDoc@@UEAA_NAEBVObject@DocumentVariableData@@@Z	180102504;
+18010c9c4	Variable	?Visit@?$ConstVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@UEAA_NAEBVPlacedArt@DocumentVariableData@@@Z	180102508;
+18010ca31	Variable	?Visit@?$Visitor@VAreaText@DocumentVariableData@@@ArtDoc@@UEAA_NAEAVAreaText@DocumentVariableData@@@Z	18010250c;
+18010ca97	Variable	?Visit@?$Visitor@VBarcode@DocumentVariableData@@@ArtDoc@@UEAA_NAEAVBarcode@DocumentVariableData@@@Z	180102510;
+18010cafb	Variable	?Visit@?$Visitor@VExternalFile@DocumentVariableData@@@ArtDoc@@UEAA_NAEAVExternalFile@DocumentVariableData@@@Z	180102514;
+18010cb69	Variable	?Visit@?$Visitor@VObject@DocumentVariableData@@@ArtDoc@@UEAA_NAEAVObject@DocumentVariableData@@@Z	180102518;
+18010cbcb	Variable	?Visit@?$Visitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@UEAA_NAEAVPlacedArt@DocumentVariableData@@@Z	18010251c;
+18010cc33	Variable	?getDescription@Object@DocumentVariableData@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	180102520;
+18010cca7	Variable	?getFormulas@AreaText@DocumentVariableData@@UEBA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	180102524;
+18010cd78	Variable	?getFormulas@Barcode@DocumentVariableData@@UEBA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	180102528;
+18010ce48	Variable	?getFormulas@ExternalFile@DocumentVariableData@@UEBA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	18010252c;
+18010cf1d	Variable	?getFormulas@PlacedArt@DocumentVariableData@@UEBA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ	180102530;
+18010cfef	Variable	?getMarkType@AreaText@DocumentVariableData@@UEBA?AV?$basic_string_view@DU?$char_traits@D@std@@@std@@XZ	180102534;
+18010d056	Variable	?getMarkType@Barcode@DocumentVariableData@@UEBA?AV?$basic_string_view@DU?$char_traits@D@std@@@std@@XZ	180102538;
+18010d0bc	Variable	?getMarkType@ExternalFile@DocumentVariableData@@UEBA?AV?$basic_string_view@DU?$char_traits@D@std@@@std@@XZ	18010253c;
+18010d127	Variable	?getMarkType@PlacedArt@DocumentVariableData@@UEBA?AV?$basic_string_view@DU?$char_traits@D@std@@@std@@XZ	180102540;
+18010d18f	Variable	?getRefBoxes@Object@DocumentVariableData@@UEBA?AV?$vector@W4PageBox@ArtDoc@@V?$allocator@W4PageBox@ArtDoc@@@std@@@std@@XZ	180102544;
+18010d209	Variable	?getRefObjects@Object@DocumentVariableData@@UEBA?AV?$vector@_KV?$allocator@_K@std@@@std@@XZ	180102548;
+18010d265	Variable	?kModuleID@VariableDataModule@DocumentVariableData@@2HB	18010254c;
+18010d29d	Variable	?moveMark@Object@DocumentVariableData@@UEAAXAEBV?$TransformationBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	180102550;
+18010d30e	Variable	?postProcessClonedMark@Object@DocumentVariableData@@MEAAXAEBVCloneStrategy@ArtDoc@@@Z	180102554;
+18010d364	Variable	?regenerateMarkImp@AreaText@DocumentVariableData@@MEAAXXZ	180102558;
+18010d39e	Variable	?regenerateMarkImp@Barcode@DocumentVariableData@@MEAAXXZ	18010255c;
+18010d3d7	Variable	?regenerateMarkImp@ExternalFile@DocumentVariableData@@MEAAXXZ	180102560;
+18010d415	Variable	?regenerateMarkImp@PlacedArt@DocumentVariableData@@MEAAXXZ	180102564;
+18010fe9e	Variable	?VariableChanged@DynamicMarksController@DocumentMarks@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	
+1801100da	Variable	?EvaluateVariable@DocumentMarks@@YA?AVQuantity@Localization@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H@Z	
+180112f7a	Variable	?GetVariableContextForObjectTarget@ArtDoc@@YAHAEBVContentObject@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	
+180114256	Variable	?GetVariableContextForDocument@ArtDoc@@YAHAEBVDocument@1@@Z	
+1801143b4	Variable	?GetDocumentForVariableContext@ArtDoc@@YAPEAVDocument@1@H@Z	
+1801185c2	Variable	?GetFilePathForVariableContext@ArtDoc@@YA?AV?$optional@Vpath@filesystem@boost@@@std@@H@Z	
+18011bfb8	Variable	?GetFormulaVariables@Localization@@YA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@3@@Z	
+18011d440	Variable	?EvaluateString@CCategoryPool@VariableEngine@@SA_NHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV34@@Z	
+18011d4c0	Variable	??0CDataCategory@VariableEngine@@QEAA@XZ	
+18011d4ec	Variable	??1CDataCategory@VariableEngine@@UEAA@XZ	
+18011d518	Variable	?RegisterCategory@CCategoryPool@VariableEngine@@SAXPEAVCDataCategory@2@_N@Z	
+18011d566	Variable	?Shutdown@CDataCategory@VariableEngine@@UEAAXXZ	
+18011d598	Variable	?IsServerBasedCategory@CDataCategory@VariableEngine@@UEAA_NXZ	
+18011d5d8	Variable	?IsDFECategory@CDataCategory@VariableEngine@@UEBA_NXZ	
+18011d610	Variable	?GetUnitsEnabled@CDataCategory@VariableEngine@@UEBA_NHPEBD@Z	
+18011d650	Variable	?GetRepeatAndSeparatorEnabled@CDataCategory@VariableEngine@@UEBA_NHPEBD@Z	
+18011d69c	Variable	?RegisterVarForChangeNotify@CDataCategory@VariableEngine@@UEAA_NHPEBD0@Z	
+18011d6e8	Variable	?GetRegisteredVarsForChangeNotify@CDataCategory@VariableEngine@@UEAAAEBV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@H@Z	
+18011d7d2	Variable	?UpdateContextID@CDataCategory@VariableEngine@@UEAAXH@Z	
+18011d80c	Variable	?GetFieldValueStr@CDataCategory@VariableEngine@@UEAA_NPEAD_KHPEBD222W4Units@2@2@Z	
+18011d860	Variable	?SendDocumentChangedNotification@CDataCategory@VariableEngine@@UEAA_NXZ	
+18011d8aa	Variable	?IsPDFPlusCompatible@CDataCategory@VariableEngine@@UEBA_NPEBD@Z	
+18011d8ec	Variable	?GetOnDemandFieldIds@CDataCategory@VariableEngine@@UEBAPEAPEBDXZ	
+18011d930	Variable	?UpdateFieldValue@CDataCategory@VariableEngine@@UEAA_NPEBDAEBV?$set@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@@Z	
+18011da54	Variable	?GetFieldUnitSet@CDataCategory@VariableEngine@@UEAA?AV?$set@W4Units@VariableEngine@@U?$less@W4Units@VariableEngine@@@std@@V?$allocator@W4Units@VariableEngine@@@4@@std@@PEBD@Z	
+18011db06	Variable	?GetFieldAreaSupported@CDataCategory@VariableEngine@@UEAA_NHPEBD@Z	
+18011db4c	Variable	?GetIncludePantoneSuffixSupported@CDataCategory@VariableEngine@@UEAA_NHPEBD@Z	
+18011db9c	Variable	?GetFieldCustomFormatInRepeatSupported@CDataCategory@VariableEngine@@UEAA_NHPEBD@Z	
+18011dbf2	Variable	?GetRemovingZerosSupported@CDataCategory@VariableEngine@@UEAA_NHPEBD@Z	
+18011dc3c	Variable	?GetVariablesFromFormula@CCategoryPool@VariableEngine@@SA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z	
+18011dd56	Variable	?SplitVariable@CCategoryPool@VariableEngine@@SA_NPEBDAEAUVariableData@2@@Z	
+18011dda2	Variable	VariableEngine.dll	
+18011f7d8	Variable	WakeAllConditionVariable	
+18011f7f4	Variable	SleepConditionVariableSRW	
+180120c80	Variable	.?AV?$ConstVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@	
+180120d00	Variable	.?AV?$Visitor@VAreaText@DocumentVariableData@@@ArtDoc@@	
+180120d50	Variable	.?AV?$ConstVisitor@VObject@DocumentVariableData@@@ArtDoc@@	
+180120da0	Variable	.?AV?$Visitor@VObject@DocumentVariableData@@@ArtDoc@@	
+180120f00	Variable	.?AV<lambda_2>@?1??SetColor@DocumentVariableData@@YAXAEAVAreaText@2@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@W4PaintAttribute@2@@Z@	
+180121000	Variable	.?AV<lambda_1>@?1??SetColor@DocumentVariableData@@YAXAEAVAreaText@2@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@W4PaintAttribute@2@@Z@	
+1801213a0	Variable	.?AV<lambda_1>@?1??SetVariableText@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVAreaText@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@6@@Z@	
+180121490	Variable	.?AV?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@	
+180121e30	Variable	.?AV?$ConstVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@	
+180121e80	Variable	.?AV?$Visitor@VBarcode@DocumentVariableData@@@ArtDoc@@	
+1801222b0	Variable	.P8Barcode@DocumentVariableData@@EBAAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@XZ	
+180122380	Variable	.P8Barcode@DocumentVariableData@@EAAXAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Z	
+180122450	Variable	.P8Barcode@DocumentVariableData@@EBA_NXZ	
+180122490	Variable	.P8Barcode@DocumentVariableData@@EAAX_N@Z	
+1801224d0	Variable	.P8Barcode@DocumentVariableData@@EBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	
+180122550	Variable	.P8Barcode@DocumentVariableData@@EAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	
+180122810	Variable	.?AV<lambda_1>@?1???0?$ObjectAction@VBarcode@DocumentVariableData@@_N@Private@DocumentVariableData@@QEAA@AEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVBarcode@DocumentVariableData@@@Z@std@@_NAEBV?$function@$$A6AXAEAVBarcode@DocumentVariableData@@AEB_N@Z@7@1@Z@	
+180123160	Variable	.?AV<lambda_1>@?1??InitializeVDCategory@DocumentVariableData@@YAXXZ@	
+1801231c0	Variable	.?AV<lambda_1>@?1???R0?1??InitializeVDCategory@DocumentVariableData@@YAXXZ@QEBA@AEAVDocument@ArtDoc@@@Z@	
+1801232b0	Variable	.?AV?$shared_ptr@UChangeTracker@DocumentVariableData@@@std@@	
+180123370	Variable	.?AV?$ConstVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@	
+1801233c0	Variable	.?AV?$Visitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@	
+180123410	Variable	.?AV?$ConstVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@	
+180123470	Variable	.?AV?$Visitor@VExternalFile@DocumentVariableData@@@ArtDoc@@	
+180123510	Variable	.?AV<lambda_1>@?4??SetStrokePaint@DocumentVariableData@@YAXAEAVGroup@ArtDoc@@AEBV?$shared_ptr@$$CBVPaint@ArtPaint@@@std@@W4Mode@Object@2@@Z@	
+1801235b0	Variable	.?AV<lambda_1>@?4??SetFillPaint@DocumentVariableData@@YAXAEAVGroup@ArtDoc@@AEBV?$shared_ptr@$$CBVPaint@ArtPaint@@@std@@W4Mode@Object@2@@Z@	
+180123840	Variable	.?AV<lambda_1>@?2??EvaluateInkDensityFormula@?A0xf77ae3b5@@YA?AV?$optional@VComponent@ArtColor@@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@AEAVObject@DocumentVariableData@@@Z@	
+180123990	Variable	.?AVDatabaseActionError@DocumentVariableData@@	
+180123a88	Variable	.?AVObjectError@DocumentVariableData@@	
+180123b10	Variable	.?AV<lambda_1>@?1??ExpandDocument@DocumentVariableData@@YA?AW4ProcessingStatus@2@AEAVDocument@ArtDoc@@AEAVRecordIndexProvider@2@AEAVExportInterface@2@AEAV?$ProgressReporter@$00@5@N@Z@	
+180123c00	Variable	.?AW4Type@RecordError@DocumentVariableData@@	
+180123d70	Variable	.P8ExternalFile@DocumentVariableData@@EBAAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@XZ	
+180123e50	Variable	.P8ExternalFile@DocumentVariableData@@EAAXAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Z	
+180123f30	Variable	.P8ExternalFile@DocumentVariableData@@EBA?AU?$pair@NN@std@@XZ	
+180123f80	Variable	.P8ExternalFile@DocumentVariableData@@EAAXAEBU?$pair@NN@std@@@Z	
+180123fd0	Variable	.P8ExternalFile@DocumentVariableData@@EBA?AW4ScalingType@01@XZ	
+180124020	Variable	.P8ExternalFile@DocumentVariableData@@EAAXW4ScalingType@01@@Z	
+180124070	Variable	.P8ExternalFile@DocumentVariableData@@EBA?AV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZ	
+1801240f0	Variable	.P8ExternalFile@DocumentVariableData@@EAAXAEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	
+180124170	Variable	.P8ExternalFile@DocumentVariableData@@EBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	
+1801241f0	Variable	.P8ExternalFile@DocumentVariableData@@EAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	
+180124270	Variable	.P8ExternalFile@DocumentVariableData@@EBAAEBVuri@2network@boost@@XZ	
+1801242d0	Variable	.P8ExternalFile@DocumentVariableData@@EAAXAEBVuri@2network@boost@@@Z	
+1801264c0	Variable	.?AV?$shared_ptr@V?$vector@PEAVObject@DocumentVariableData@@V?$allocator@PEAVObject@DocumentVariableData@@@std@@@std@@@std@@	
+1801265a0	Variable	.?AV<lambda_2>@?M@??UpdateMarkErrors@Object@DocumentVariableData@@UEAAX_N@Z@	
+180126600	Variable	.?AV<lambda_1>@?M@??UpdateMarkErrors@Object@DocumentVariableData@@UEAAX_N@Z@	
+180126660	Variable	.?AV<lambda_3>@?P@??ContentChangedSelf@Object@DocumentVariableData@@MEAAXPEAVContent@ArtDoc@@0@Z@	
+1801266e0	Variable	.?AV<lambda_2>@?P@??ContentChangedSelf@Object@DocumentVariableData@@MEAAXPEAVContent@ArtDoc@@0@Z@	
+180126760	Variable	.?AV<lambda_1>@?P@??ContentChangedSelf@Object@DocumentVariableData@@MEAAXPEAVContent@ArtDoc@@0@Z@	
+180126950	Variable	.?AV<lambda_1>@?1??CollectRestorableObjects@DocumentVariableData@@YAXAEBVContent@ArtDoc@@AEAV?$vector@PEBVContentObject@ArtDoc@@V?$allocator@PEBVContentObject@ArtDoc@@@std@@@std@@@Z@	
+180126c10	Variable	.?AV<lambda_5>@?1??InstallPDFPlusObjectIO@DocumentVariableData@@YAXXZ@	
+180126c70	Variable	.?AV<lambda_4>@?1??InstallPDFPlusObjectIO@DocumentVariableData@@YAXXZ@	
+180126cd0	Variable	.?AV<lambda_3>@?1??InstallPDFPlusObjectIO@DocumentVariableData@@YAXXZ@	
+180126d30	Variable	.?AV<lambda_2>@?1??InstallPDFPlusObjectIO@DocumentVariableData@@YAXXZ@	
+180126d90	Variable	.?AV<lambda_1>@?1??InstallPDFPlusObjectIO@DocumentVariableData@@YAXXZ@	
+180126ed0	Variable	.?AV<lambda_1>@?1??ApplyColorFromSourceText@?A0xc96571f8@@YAXAEAVAreaText@DocumentVariableData@@@Z@	
+180126f50	Variable	.?AV<lambda_2>@?BA@???R<lambda_1>@?1??ApplyColorFromSourceText@?A0xc96571f8@@YAXAEAVAreaText@DocumentVariableData@@@Z@QEBA@AEAVTextGroup@ArtDoc@@@Z@	
+180127000	Variable	.?AV<lambda_1>@?4??PostProcessObject@TextVariableColorReader@?A0xc96571f8@@UEAAXAEAVContentObject@ArtDoc@@@Z@	
+180127080	Variable	.?AV<lambda_1>@?1??PostProcessContent@VariableReader@?A0xc96571f8@@SAXAEAVContent@ArtDoc@@AEBVPostReadContext@5@@Z@	
+1801271a0	Variable	.?AV<lambda_1>@?6???R<lambda_2>@?6??PostProcessContent@PDFPlusObjectReader@?A0xc96571f8@@SAXAEAVContent@ArtDoc@@AEBVPostReadContext@6@@Z@QEBA@AEAVObject@DocumentVariableData@@@Z@	
+1801273e0	Variable	.?AV?$vector@UVariableSpan@?A0xc96571f8@@V?$allocator@UVariableSpan@?A0xc96571f8@@@std@@@std@@	
+180127450	Variable	.?AV?$vector@UVariableColorProperty@?A0xc96571f8@@V?$allocator@UVariableColorProperty@?A0xc96571f8@@@std@@@std@@	
+1801274f0	Variable	.?AV<lambda_1>@?5??ReadVariableDataTemplate@DocumentVariableData@@YAXAEAVDocument@ArtDoc@@AEBVGADict@@@Z@	
+1801275a0	Variable	.P8PlacedArt@DocumentVariableData@@EBA?AU?$pair@NN@std@@XZ	
+1801275f0	Variable	.P8PlacedArt@DocumentVariableData@@EAAXAEBU?$pair@NN@std@@@Z	
+180127640	Variable	.P8PlacedArt@DocumentVariableData@@EBA?AW4ScalingType@01@XZ	
+180127690	Variable	.P8PlacedArt@DocumentVariableData@@EAAXW4ScalingType@01@@Z	
+1801276e0	Variable	.P8PlacedArt@DocumentVariableData@@EBA?AV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZ	
+180127760	Variable	.P8PlacedArt@DocumentVariableData@@EAAXAEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z	
+1801277e0	Variable	.P8PlacedArt@DocumentVariableData@@EBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ	
+180127860	Variable	.P8PlacedArt@DocumentVariableData@@EAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z	
+1801278e0	Variable	.P8PlacedArt@DocumentVariableData@@EBAAEBVuri@2network@boost@@XZ	
+180127940	Variable	.P8PlacedArt@DocumentVariableData@@EAAXAEBVuri@2network@boost@@@Z	
+180128690	Variable	.?AV<lambda_1>@?1??PreflightDocument@DocumentVariableData@@YA?AW4ProcessingStatus@2@AEAVDocument@ArtDoc@@AEAV?$ProgressReporter@$00@5@@Z@	
+180128730	Variable	.?AV?$shared_ptr@VTemplate@DocumentVariableData@@@std@@	
+180128780	Variable	.?AV<lambda_1>@?4??ProcessRecords@DocumentVariableData@@YA?AW4ProcessingStatus@2@AEAVDocument@ArtDoc@@AEAVRecordIndexProvider@2@AEAV?$ProgressReporter@$00@5@NNV?$function@$$A6A?AW4ProcessingStatus@DocumentVariableData@@AEBVPage@ArtDoc@@_KAEBUErrorCount@2@@Z@std@@@Z@	
+180128be0	Variable	.?AV<lambda_1>@?1??GetVariableDataObjects@?A0x5c604407@@YA?AV?$vector@UObjectWithOriginalChildren@?A0x5c604407@@V?$allocator@UObjectWithOriginalChildren@?A0x5c604407@@@std@@@std@@AEAVPage@ArtDoc@@@Z@	
+1801294e0	Variable	.?AV<lambda_1>@?1??InitializeExportWarningChecker@DocumentVariableData@@YAXXZ@	
+180129540	Variable	.?AV<lambda_1>@?1???R0?1??InitializeExportWarningChecker@DocumentVariableData@@YAXXZ@QEBA@AEAVDocument@ArtDoc@@@Z@	
+1801295d0	Variable	.?AV<lambda_1>@?1??ConnectToDynamicMarksControllerSignals@DocumentVariableData@@YAXXZ@	
+180129640	Variable	.?AV<lambda_1>@?1???R0?1??ConnectToDynamicMarksControllerSignals@DocumentVariableData@@YAXXZ@QEBA@AEAVDocument@ArtDoc@@@Z@	
+18012f1e0	Variable	.?AVRecordError@DocumentVariableData@@	
+18012f220	Variable	.?AVAreaTextErrorReporter@DocumentVariableData@@	
+18012f298	Variable	.?AVAreaText@DocumentVariableData@@	
+18012f2d0	Variable	.?AVObject@DocumentVariableData@@	
+18012f4d0	Variable	.?AV?$_Ref_count_obj2@VRecordError@DocumentVariableData@@@std@@	
+18012f5d0	Variable	.?AV?$SimpleVisitor@VAreaText@DocumentVariableData@@@ArtDoc@@	
+18012f620	Variable	.?AV?$SimpleVisitorBase@VAreaText@DocumentVariableData@@$0A@$0A@@ArtDoc@@	
+18012f680	Variable	.?AV?$_Func_base@_NAEAVAreaText@DocumentVariableData@@@std@@	
+18012f6d0	Variable	.?AV?$_Func_base@XAEAVAreaText@DocumentVariableData@@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@std@@	
+18012f7c0	Variable	.?AV?$_Func_base@V?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@AEBVAreaText@DocumentVariableData@@@std@@	
+18012f910	Variable	.?AV?$holder@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@any@boost@@	
+18012f980	Variable	.?AV?$ObjectAction@VAreaText@DocumentVariableData@@V?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Private@DocumentVariableData@@	
+18012fad0	Variable	.?AV?$RemoveObjectCheckAction@VAreaText@DocumentVariableData@@V?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UObjectEmptyValueCheck@2@UObjectEmptyTextLineCheck@2@UTextOversetCheck@2@@std@@@Private@DocumentVariableData@@	
+18012fbd0	Variable	.?AV?$AddObjectCheckAction@VAreaText@DocumentVariableData@@V?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UObjectEmptyValueCheck@2@UObjectEmptyTextLineCheck@2@UTextOversetCheck@2@@std@@@Private@DocumentVariableData@@	
+18012fcd0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??SetVariableText@DocumentVariableData@@YAXAEAVContent@ArtDoc@@AEBV?$function@$$A6A_NAEBVAreaText@DocumentVariableData@@@Z@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@7@@Z@_NAEAVAreaText@3@@std@@	
+1801300f0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??SetColor@DocumentVariableData@@YAXAEAVAreaText@3@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@W4PaintAttribute@3@@Z@XAEAV43@AEBV56@@std@@	
+180130220	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_2>@?1??SetColor@DocumentVariableData@@YAXAEAVAreaText@3@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@W4PaintAttribute@3@@Z@V56@AEBV43@@std@@	
+180130b58	Variable	.?AVBarcode@DocumentVariableData@@	
+180131130	Variable	.?AV?$_Func_base@_NAEBVBarcode@DocumentVariableData@@@std@@	
+180131180	Variable	.?AV?$_Func_base@XAEAVBarcode@DocumentVariableData@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@	
+180131210	Variable	.?AV?$_Func_base@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVBarcode@DocumentVariableData@@@std@@	
+1801312a0	Variable	.?AV?$_Func_base@XAEAVBarcode@DocumentVariableData@@AEB_N@std@@	
+1801312f0	Variable	.?AV?$_Func_base@XAEAVBarcode@DocumentVariableData@@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@std@@	
+1801313d0	Variable	.?AV?$_Func_base@V?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@AEBVBarcode@DocumentVariableData@@@std@@	
+1801314b0	Variable	.?AV?$ObjectAction@VBarcode@DocumentVariableData@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Private@DocumentVariableData@@	
+180131550	Variable	.?AV?$ObjectAction@VBarcode@DocumentVariableData@@_N@Private@DocumentVariableData@@	
+1801315c0	Variable	.?AV?$ObjectAction@VBarcode@DocumentVariableData@@V?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Private@DocumentVariableData@@	
+1801316c0	Variable	.?AV?$RemoveObjectCheckAction@VBarcode@DocumentVariableData@@V?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UObjectEmptyValueCheck@2@UBarcodeCheckDigitMissingCheck@2@@std@@@Private@DocumentVariableData@@	
+1801317b0	Variable	.?AV?$AddObjectCheckAction@VBarcode@DocumentVariableData@@V?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UObjectEmptyValueCheck@2@UBarcodeCheckDigitMissingCheck@2@@std@@@Private@DocumentVariableData@@	
+1801318a0	Variable	.?AV?$_Func_impl_no_alloc@P8Barcode@DocumentVariableData@@EAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@ZXAEAV12@AEBV34@@std@@	
+180131950	Variable	.?AV?$_Func_impl_no_alloc@P8Barcode@DocumentVariableData@@EBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZV34@AEBV12@@std@@	
+180131a00	Variable	.?AV?$_Func_impl_no_alloc@P8Barcode@DocumentVariableData@@EAAX_N@ZXAEAV12@AEB_N@std@@	
+180131a70	Variable	.?AV?$_Func_impl_no_alloc@P8Barcode@DocumentVariableData@@EBA_NXZ_NAEBV12@@std@@	
+180131ae0	Variable	.?AV?$_Func_impl_no_alloc@P8Barcode@DocumentVariableData@@EAAXAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@ZXAEAV12@AEBV34@@std@@	
+180131be0	Variable	.?AV?$_Func_impl_no_alloc@P8Barcode@DocumentVariableData@@EBAAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@XZV34@AEBV12@@std@@	
+180131ce0	Variable	.?AV?$SimpleVisitor@VBarcode@DocumentVariableData@@@ArtDoc@@	
+180131d30	Variable	.?AV?$SimpleVisitorBase@VBarcode@DocumentVariableData@@$0A@$0A@@ArtDoc@@	
+180131d90	Variable	.?AV?$_Func_base@_NAEAVBarcode@DocumentVariableData@@@std@@	
+1801328f8	Variable	.?AVCDataCategory@VariableEngine@@	
+180133860	Variable	.?AV?$_Ref_count_obj2@UChangeTracker@DocumentVariableData@@@std@@	
+1801338c0	Variable	.?AV?$holder@V?$shared_ptr@UChangeTracker@DocumentVariableData@@@std@@@any@boost@@	
+180133cd0	Variable	.?AVImageColorGetter@?1??GetColorIfMonochrome@DocumentVariableData@@YA?AV?$optional@V?$ColorList@UColorPolicy@ArtColor@@@ArtColor@@@std@@AEBVBlendable@ArtDoc@@@Z@	
+180133e70	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?2??EvaluateInkDensityFormula@?A0xf77ae3b5@@YA?AV?$optional@VComponent@ArtColor@@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@AEAVObject@DocumentVariableData@@@Z@VQuantity@Localization@@AEBV65@@std@@	
+180134210	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?4??SetFillPaint@DocumentVariableData@@YAXAEAVGroup@ArtDoc@@AEBV?$shared_ptr@$$CBVPaint@ArtPaint@@@std@@W4Mode@Object@3@@Z@_NAEBVFillable@5@@std@@	
+1801342e0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?4??SetStrokePaint@DocumentVariableData@@YAXAEAVGroup@ArtDoc@@AEBV?$shared_ptr@$$CBVPaint@ArtPaint@@@std@@W4Mode@Object@3@@Z@_NAEBVStrokable@5@@std@@	
+1801345d0	Variable	.?AVDatabaseError@DocumentVariableData@@	
+180134610	Variable	.?AV?$_Ref_count@VRecordError@DocumentVariableData@@@std@@	
+180134660	Variable	.?AVExportInterface@DocumentVariableData@@	
+1801346a0	Variable	.?AVExportWarning@DocumentVariableData@@	
+1801346e0	Variable	.?AV?$_Func_base@W4ProcessingStatus@DocumentVariableData@@AEBVPage@ArtDoc@@_KAEBUErrorCount@2@@std@@	
+180134760	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??ExpandDocument@DocumentVariableData@@YA?AW4ProcessingStatus@3@AEAVDocument@ArtDoc@@AEAVRecordIndexProvider@3@AEAVExportInterface@3@AEAV?$ProgressReporter@$00@6@N@Z@W443@AEBVPage@6@_KAEBUErrorCount@3@@std@@	
+180134908	Variable	.?AVExternalFile@DocumentVariableData@@	
+180134940	Variable	.?AUImageGetter@?1??GetImageObjectPlaced@?A0x3cb464b7@@YAPEBVBlendable@ArtDoc@@AEBVExternalFile@DocumentVariableData@@@Z@	
+180134af0	Variable	.?AV?$_Func_base@XAEAVExternalFile@DocumentVariableData@@AEBVuri@3network@boost@@@std@@	
+180134b60	Variable	.?AV?$_Func_base@Vuri@1network@boost@@AEBVExternalFile@DocumentVariableData@@@std@@	
+180134bd0	Variable	.?AV?$_Func_base@XAEAVExternalFile@DocumentVariableData@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@	
+180134c70	Variable	.?AV?$_Func_base@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVExternalFile@DocumentVariableData@@@std@@	
+180134d00	Variable	.?AV?$_Func_base@XAEAVExternalFile@DocumentVariableData@@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@std@@	
+180134d90	Variable	.?AV?$_Func_base@V?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@AEBVExternalFile@DocumentVariableData@@@std@@	
+180134e20	Variable	.?AV?$_Func_base@XAEAVExternalFile@DocumentVariableData@@AEBW4ScalingType@12@@std@@	
+180134e90	Variable	.?AV?$_Func_base@W4ScalingType@ExternalFile@DocumentVariableData@@AEBV23@@std@@	
+180134ef0	Variable	.?AV?$_Func_base@XAEAVExternalFile@DocumentVariableData@@AEBU?$pair@NN@std@@@std@@	
+180134f60	Variable	.?AV?$_Func_base@U?$pair@NN@std@@AEBVExternalFile@DocumentVariableData@@@std@@	
+180134fc0	Variable	.?AV?$_Func_base@XAEAVExternalFile@DocumentVariableData@@AEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@std@@	
+1801350b0	Variable	.?AV?$_Func_base@V?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@AEBVExternalFile@DocumentVariableData@@@std@@	
+1801351a0	Variable	.?AV?$ObjectAction@VExternalFile@DocumentVariableData@@Vuri@3network@boost@@@Private@DocumentVariableData@@	
+180135220	Variable	.?AV?$ObjectAction@VExternalFile@DocumentVariableData@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Private@DocumentVariableData@@	
+1801352d0	Variable	.?AV?$ObjectAction@VExternalFile@DocumentVariableData@@V?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Private@DocumentVariableData@@	
+180135380	Variable	.?AV?$ObjectAction@VExternalFile@DocumentVariableData@@W4ScalingType@12@@Private@DocumentVariableData@@	
+180135400	Variable	.?AV?$ObjectAction@VExternalFile@DocumentVariableData@@U?$pair@NN@std@@@Private@DocumentVariableData@@	
+180135480	Variable	.?AV?$ObjectAction@VExternalFile@DocumentVariableData@@V?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@Private@DocumentVariableData@@	
+180135580	Variable	.?AV?$RemoveObjectCheckAction@VExternalFile@DocumentVariableData@@V?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UFileNotFoundCheck@2@UFileNotLoadedCheck@2@@std@@@Private@DocumentVariableData@@	
+180135660	Variable	.?AV?$AddObjectCheckAction@VExternalFile@DocumentVariableData@@V?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UFileNotFoundCheck@2@UFileNotLoadedCheck@2@@std@@@Private@DocumentVariableData@@	
+180135740	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EAAXAEBVuri@3network@boost@@@ZXAEAV12@AEBV3345@@std@@	
+1801357d0	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EBAAEBVuri@3network@boost@@XZV3345@AEBV12@@std@@	
+180135850	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@ZXAEAV12@AEBV34@@std@@	
+180135900	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZV34@AEBV12@@std@@	
+1801359b0	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EAAXAEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@ZXAEAV12@AEBV34@@std@@	
+180135a60	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EBA?AV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZV34@AEBV12@@std@@	
+180135b10	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EAAXW4ScalingType@12@@ZXAEAV12@AEBW4312@@std@@	
+180135b90	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EBA?AW4ScalingType@12@XZW4312@AEBV12@@std@@	
+180135c10	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EAAXAEBU?$pair@NN@std@@@ZXAEAV12@AEBU34@@std@@	
+180135c90	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EBA?AU?$pair@NN@std@@XZU34@AEBV12@@std@@	
+180135d10	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EAAXAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@@ZXAEAV12@AEBV34@@std@@	
+180135e10	Variable	.?AV?$_Func_impl_no_alloc@P8ExternalFile@DocumentVariableData@@EBAAEBV?$variant@Umonostate@std@@UVariableSeparationName@DocumentVariableData@@V?$ColorList@UVariableColorPolicy@DocumentVariableData@@@ArtColor@@@std@@XZV34@AEBV12@@std@@	
+180135f10	Variable	.?AV?$SimpleVisitor@VExternalFile@DocumentVariableData@@@ArtDoc@@	
+180135f70	Variable	.?AV?$SimpleVisitorBase@VExternalFile@DocumentVariableData@@$0A@$0A@@ArtDoc@@	
+180135fd0	Variable	.?AV?$_Func_base@_NAEAVExternalFile@DocumentVariableData@@@std@@	
+1801372a8	Variable	.?AVVariableDataModule@DocumentVariableData@@	
+180138c90	Variable	.?AV?$SimpleAction@VObject@DocumentVariableData@@V?$optional@_K@std@@@DocumentEdit@@	
+180138d00	Variable	.?AV?$_Ref_count_obj2@V?$vector@PEAVObject@DocumentVariableData@@V?$allocator@PEAVObject@DocumentVariableData@@@std@@@std@@@std@@	
+180138df0	Variable	.?AV?$_Ref_count_obj2@VObjectError@DocumentVariableData@@@std@@	
+180138e40	Variable	.?AV?$_Func_base@XPEAVObject@DocumentVariableData@@V?$optional@_K@std@@@std@@	
+180138ea0	Variable	.?AV?$_Func_base@V?$optional@_K@std@@PEAVObject@DocumentVariableData@@@std@@	
+180138f00	Variable	.?AV?$holder@V?$shared_ptr@V?$vector@PEAVObject@DocumentVariableData@@V?$allocator@PEAVObject@DocumentVariableData@@@std@@@std@@@std@@@any@boost@@	
+18013a6e0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?M@??UpdateMarkErrors@Object@DocumentVariableData@@UEAAX_N@Z@V?$optional@_K@std@@PEAV34@@std@@	
+18013a780	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_2>@?M@??UpdateMarkErrors@Object@DocumentVariableData@@UEAAX_N@Z@XPEAV34@V?$optional@_K@std@@@std@@	
+18013b2f0	Variable	.?AVPDFPlusVariableDataMetadataWriter@?A0xc96571f8@@	
+18013b340	Variable	.?AVImagePostProcessor@?1??PostProcessExternalFile@?A0xc96571f8@@YAXAEAVExternalFile@DocumentVariableData@@AEAVDocument@ArtDoc@@@Z@	
+18013b540	Variable	.?AV?$SimpleVisitor@VObject@DocumentVariableData@@@ArtDoc@@	
+18013b590	Variable	.?AV?$SimpleVisitorBase@VObject@DocumentVariableData@@$0A@$0A@@ArtDoc@@	
+18013b690	Variable	.?AV?$_Func_base@_NAEAVObject@DocumentVariableData@@@std@@	
+18013b788	Variable	.?AVTextVariableTextSpanWriter@?A0xc96571f8@@	
+18013b7f0	Variable	.?AVVariableReader@?A0xc96571f8@@	
+18013b860	Variable	.?AVTextVariableColorWriter@?A0xc96571f8@@	
+18013b8a0	Variable	.?AVTextVariableColorReader@?A0xc96571f8@@	
+18013bf50	Variable	.?AV?$SimpleVisitor@$$CBVObject@DocumentVariableData@@@ArtDoc@@	
+18013bfa0	Variable	.?AV?$SimpleVisitorBase@$$CBVObject@DocumentVariableData@@$0A@$00@ArtDoc@@	
+18013c000	Variable	.?AV?$_Func_base@_NAEBVObject@DocumentVariableData@@@std@@	
+18013c260	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?6???R<lambda_2>@?6??PostProcessContent@PDFPlusObjectReader@?A0xc96571f8@@SAXAEAVContent@ArtDoc@@AEBVPostReadContext@7@@Z@QEBA@AEAVObject@DocumentVariableData@@@Z@_NAEAVTextGroup@7@@std@@	
+18013c360	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_2>@?6??PostProcessContent@PDFPlusObjectReader@?A0xc96571f8@@SAXAEAVContent@ArtDoc@@AEBVPostReadContext@6@@Z@_NAEAVObject@DocumentVariableData@@@std@@	
+18013c430	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??PostProcessContent@VariableReader@?A0xc96571f8@@SAXAEAVContent@ArtDoc@@AEBVPostReadContext@6@@Z@_NAEAVTextGroup@6@@std@@	
+18013c4f0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?4??PostProcessObject@TextVariableColorReader@?A0xc96571f8@@UEAAXAEAVContentObject@ArtDoc@@@Z@_NAEAVText@6@@std@@	
+18013c5a0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_2>@?BA@???R<lambda_1>@?1??ApplyColorFromSourceText@?A0xc96571f8@@YAXAEAVAreaText@DocumentVariableData@@@Z@QEBA@AEAVTextGroup@ArtDoc@@@Z@_NAEAVText@8@@std@@	
+18013c670	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??ApplyColorFromSourceText@?A0xc96571f8@@YAXAEAVAreaText@DocumentVariableData@@@Z@_NAEAVTextGroup@ArtDoc@@@std@@	
+18013c8c0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??InstallPDFPlusObjectIO@DocumentVariableData@@YAXXZ@_NAEBVTextGroup@ArtDoc@@AEBVWriteContext@5@@std@@	
+18013cb00	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_3>@?1??InstallPDFPlusObjectIO@DocumentVariableData@@YAXXZ@_NAEBVTextGroup@ArtDoc@@AEBVWriteContext@5@@std@@	
+18013cd40	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_5>@?1??InstallPDFPlusObjectIO@DocumentVariableData@@YAXXZ@V?$unique_ptr@VMarkReader@ArtDoc@@U?$default_delete@VMarkReader@ArtDoc@@@std@@@std@@AEBVGAObject@@AEAVDocument@ArtDoc@@AEAVReadContext@8@@std@@	
+18013d0d0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??CollectRestorableObjects@DocumentVariableData@@YAXAEBVContent@ArtDoc@@AEAV?$vector@PEBVContentObject@ArtDoc@@V?$allocator@PEBVContentObject@ArtDoc@@@std@@@std@@@Z@_NAEBVObject@3@@std@@	
+18013d1d0	Variable	.?AV?$holder@V?$vector@UVariableSpan@?A0xc96571f8@@V?$allocator@UVariableSpan@?A0xc96571f8@@@std@@@std@@@any@boost@@	
+18013d260	Variable	.?AV?$holder@V?$vector@UVariableColorProperty@?A0xc96571f8@@V?$allocator@UVariableColorProperty@?A0xc96571f8@@@std@@@std@@@any@boost@@	
+18013d340	Variable	.?AV?$_Ref_count_obj2@VDatabaseActionError@DocumentVariableData@@@std@@	
+18013d3a0	Variable	.?AV?$_Ref_count_obj2@VDatabaseError@DocumentVariableData@@@std@@	
+18013d3f8	Variable	.?AVPDFVTExport@DocumentVariableData@@	
+18013d4a8	Variable	.?AVPlacedArt@DocumentVariableData@@	
+18013d4e0	Variable	.?AUPlacedArtGetter@?1??GetPlacedArtObjectPlaced@?A0x7956f657@@YAPEBVPath@ArtDoc@@AEBVPlacedArt@DocumentVariableData@@@Z@	
+18013d570	Variable	.?AV?$_Func_base@XAEAVPlacedArt@DocumentVariableData@@AEBVuri@3network@boost@@@std@@	
+18013d5e0	Variable	.?AV?$_Func_base@Vuri@1network@boost@@AEBVPlacedArt@DocumentVariableData@@@std@@	
+18013d650	Variable	.?AV?$_Func_base@XAEAVPlacedArt@DocumentVariableData@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@	
+18013d6e0	Variable	.?AV?$_Func_base@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVPlacedArt@DocumentVariableData@@@std@@	
+18013d770	Variable	.?AV?$_Func_base@XAEAVPlacedArt@DocumentVariableData@@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@std@@	
+18013d800	Variable	.?AV?$_Func_base@V?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@AEBVPlacedArt@DocumentVariableData@@@std@@	
+18013d890	Variable	.?AV?$_Func_base@XAEAVPlacedArt@DocumentVariableData@@AEBW4ScalingType@12@@std@@	
+18013d900	Variable	.?AV?$_Func_base@W4ScalingType@PlacedArt@DocumentVariableData@@AEBV23@@std@@	
+18013d960	Variable	.?AV?$_Func_base@XAEAVPlacedArt@DocumentVariableData@@AEBU?$pair@NN@std@@@std@@	
+18013d9c0	Variable	.?AV?$_Func_base@U?$pair@NN@std@@AEBVPlacedArt@DocumentVariableData@@@std@@	
+18013da20	Variable	.?AV?$ObjectAction@VPlacedArt@DocumentVariableData@@Vuri@3network@boost@@@Private@DocumentVariableData@@	
+18013daa0	Variable	.?AV?$ObjectAction@VPlacedArt@DocumentVariableData@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Private@DocumentVariableData@@	
+18013db50	Variable	.?AV?$ObjectAction@VPlacedArt@DocumentVariableData@@V?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Private@DocumentVariableData@@	
+18013dbf0	Variable	.?AV?$ObjectAction@VPlacedArt@DocumentVariableData@@W4ScalingType@12@@Private@DocumentVariableData@@	
+18013dc70	Variable	.?AV?$ObjectAction@VPlacedArt@DocumentVariableData@@U?$pair@NN@std@@@Private@DocumentVariableData@@	
+18013dcf0	Variable	.?AV?$RemoveObjectCheckAction@VPlacedArt@DocumentVariableData@@V?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UFileNotFoundCheck@2@UFileNotLoadedCheck@2@@std@@@Private@DocumentVariableData@@	
+18013ddd0	Variable	.?AV?$AddObjectCheckAction@VPlacedArt@DocumentVariableData@@V?$variant@UObjectOutsideTrimBoxCheck@DocumentVariableData@@UFileNotFoundCheck@2@UFileNotLoadedCheck@2@@std@@@Private@DocumentVariableData@@	
+18013deb0	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EAAXAEBVuri@3network@boost@@@ZXAEAV12@AEBV3345@@std@@	
+18013df40	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EBAAEBVuri@3network@boost@@XZV3345@AEBV12@@std@@	
+18013dfc0	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@ZXAEAV12@AEBV34@@std@@	
+18013e070	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZV34@AEBV12@@std@@	
+18013e120	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EAAXAEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@ZXAEAV12@AEBV34@@std@@	
+18013e1d0	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EBA?AV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@XZV34@AEBV12@@std@@	
+18013e270	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EAAXW4ScalingType@12@@ZXAEAV12@AEBW4312@@std@@	
+18013e2f0	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EBA?AW4ScalingType@12@XZW4312@AEBV12@@std@@	
+18013e370	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EAAXAEBU?$pair@NN@std@@@ZXAEAV12@AEBU34@@std@@	
+18013e3f0	Variable	.?AV?$_Func_impl_no_alloc@P8PlacedArt@DocumentVariableData@@EBA?AU?$pair@NN@std@@XZU34@AEBV12@@std@@	
+18013e470	Variable	.?AV?$SimpleVisitor@VPlacedArt@DocumentVariableData@@@ArtDoc@@	
+18013e4c0	Variable	.?AV?$SimpleVisitorBase@VPlacedArt@DocumentVariableData@@$0A@$0A@@ArtDoc@@	
+18013e520	Variable	.?AV?$_Func_base@_NAEAVPlacedArt@DocumentVariableData@@@std@@	
+18013f3a8	Variable	.?AVRecordIndexProvider@DocumentVariableData@@	
+18013f3e8	Variable	.?AVRecordRanges@DocumentVariableData@@	
+18013f420	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??PreflightDocument@DocumentVariableData@@YA?AW4ProcessingStatus@3@AEAVDocument@ArtDoc@@AEAV?$ProgressReporter@$00@6@@Z@W443@AEBVPage@6@_KAEBUErrorCount@3@@std@@	
+18013f500	Variable	.?AV?$_Ref_count_obj2@VTemplate@DocumentVariableData@@@std@@	
+18013f550	Variable	.?AV?$holder@V?$shared_ptr@VTemplate@DocumentVariableData@@@std@@@any@boost@@	
+18013f9f0	Variable	.?AV?$_Func_base@W4ProcessingStatus@DocumentVariableData@@_K@std@@	
+18013fa50	Variable	.?AV?$_Ref_count_obj2@VExportWarning@DocumentVariableData@@@std@@	
+18013fab0	Variable	.?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??GetVariableDataObjects@?A0x5c604407@@YA?AV?$vector@UObjectWithOriginalChildren@?A0x5c604407@@V?$allocator@UObjectWithOriginalChildren@?A0x5c604407@@@std@@@std@@AEAVPage@ArtDoc@@@Z@_NAEAVObject@DocumentVariableData@@@std@@	

@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T07:52:52-03:00",
+  "feature": "F-011",
+  "test_name": "AutomationEngineTests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-011.xml --output-on-failure -R ^AutomationEngineTests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-011.xml",
+  "xml_sha256": "9F3F0C8EBEB0F7AF1B556BD05A02B30758AA7D32A153908A8C6D5BA9F4A7B808",
+  "log_path": "docs/testing/gates/logs/test-F-011-20261201-075252-327.log",
+  "tests": [
+    {
+      "name": "AutomationEngineTests",
+      "status": "passed",
+      "time": 0.08
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

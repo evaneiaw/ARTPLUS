@@ -1,0 +1,69 @@
+INFO  Using log config file: jar:file:/H:/Desktop/ArtPlus/tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1449 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 59 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 118 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3016 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_analysis
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: H:\Desktop\ArtPlus\tools\ghidra_projects\DocumentBarCode_v240 (HeadlessAnalyzer)  
+INFO  Opening project: H:\Desktop\ArtPlus\tools\ghidra_projects\DocumentBarCode_v240 (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /DocumentBarCode.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileList.java 'H:/Desktop/ArtPlus/rag/evidence/F-019/ghidra/_raw/DocumentBarCode' 'H:/Desktop/ArtPlus/rag/evidence/F-019/ghidra/_raw/targets_DocumentBarCode.txt'  (HeadlessAnalyzer)  
+INFO  SCRIPT: H:\Desktop\ArtPlus\tools\ghidra_analysis\DecompileList.java (HeadlessAnalyzer)  
+INFO  DecompileList.java> ok 18000da80 BarCode (GhidraScript)  
+INFO  DecompileList.java> ok 18000dc30 BarCode (GhidraScript)  
+INFO  DecompileList.java> ok 18000dcc0 BarCode (GhidraScript)  
+INFO  DecompileList.java> ok 18000e340 ~BarCode (GhidraScript)  
+INFO  DecompileList.java> ok 18001f060 Create (GhidraScript)  
+INFO  DecompileList.java> ok 18001eac0 BarCodeModule (GhidraScript)  
+INFO  DecompileList.java> ok 18001f120 IsBarCodeTypeSupported (GhidraScript)  
+INFO  DecompileList.java> ok 18000fd40 GetMulticolorSeparations (GhidraScript)  
+INFO  DecompileList.java> ok 18000fe40 SetMulticolorSeparations (GhidraScript)  
+INFO  DecompileList.java> ok 1800304a0 SetMulticolorSeparations (GhidraScript)  
+INFO  DecompileList.java> ok 180030280 SetMulticolorAll (GhidraScript)  
+INFO  DecompileList.java> ok 180030390 SetMulticolorOverprint (GhidraScript)  
+INFO  DecompileList.java> ok 180047340 ConvertMulticolorSeparationsSelf (GhidraScript)  
+INFO  DecompileList.java> ok 180030700 GetNarrowBarRatio (GhidraScript)  
+INFO  DecompileList.java> ok 180030790 GetNarrowBarWidth (GhidraScript)  
+INFO  DecompileList.java> ok 180030940 SetNarrowBarRatio (GhidraScript)  
+INFO  DecompileList.java> ok 1800311f0 SetNarrowBarWidthAndRatio (GhidraScript)  
+INFO  DecompileList.java> ok 180028b40 ConvertToBarCode (GhidraScript)  
+INFO  DecompileList.java> ok 180046e20 AddBarcode (GhidraScript)  
+INFO  DecompileList.java> ok 180006460 AddBarCodeAction (GhidraScript)  
+INFO  DecompileList.java> ok 1800089b0 GetBarCode (GhidraScript)  
+INFO  DecompileList.java> ok 18005b7f0 Regenerate (GhidraScript)  
+INFO  DecompileList.java> ok 18005c920 AddCheckDigit (GhidraScript)  
+INFO  DecompileList.java> ok 18002b7f0 GetQRErrorCorrection (GhidraScript)  
+INFO  DecompileList.java> ok 18005db90 GetDataMatrixSymbolSize (GhidraScript)  
+INFO  DecompileList.java> DONE decompile (GhidraScript)  

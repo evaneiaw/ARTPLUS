@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-30T20:43:22-03:00",
+  "feature": "F-003",
+  "test_name": "BearerBarTests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-003.xml --output-on-failure -R ^BearerBarTests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-003.xml",
+  "xml_sha256": "860F9D3652475192C106E3AABAE4F8A54BA132D112F3A2FA54BDCCAFCEB01EF9",
+  "log_path": "docs/testing/gates/logs/test-F-003-20261130-204322-333.log",
+  "tests": [
+    {
+      "name": "BearerBarTests",
+      "status": "passed",
+      "time": 0.126
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

@@ -1,0 +1,20 @@
+18002ee00,InitializeBarcodes,"void __cdecl InitializeBarcodes(void)",decomp_18002ee00.c
+18002dd90,GetBarCodeName,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __cdecl GetBarCodeName(BarID param_1)",decomp_18002dd90.c
+180010470,GenerateBarcodePaths,"int __thiscall GenerateBarcodePaths(jobstr * param_1; List * param_2; int param_3; int param_4; int param_5)",decomp_180010470.c
+18001c4c0,GenerateBarcodePaths,"int __thiscall GenerateBarcodePaths(jobstr * param_1; List * param_2; int param_3; int param_4; int param_5)",decomp_18001c4c0.c
+180025150,GenerateBarcodeObjects,"Object * __cdecl GenerateBarcodeObjects(jobstr * param_1; BarID param_2; barCode * param_3; int param_4; int param_5; double param_6; double param_7; double param_8; double param_9; ushort param_10; int param_11; int param_12; double param_13; double param_14; int param_15; int param_16; int param_17; int param_18; int param_19; int param_20; int param_21; int param_22; int param_23; int param_24)",decomp_180025150.c
+180023b30,BarcodeCreatorToObject,"Object * __cdecl BarcodeCreatorToObject(barCreator * param_1; ushort param_2; int param_3; int param_4; CreatorMatrix * param_5)",decomp_180023b30.c
+180050670,checkBarcode,"bool __thiscall checkBarcode(void)",decomp_180050670.c
+180050950,fromEan128,"bool __thiscall fromEan128(char * param_1)",decomp_180050950.c
+180050ff0,getEan13,"barean13Typ __thiscall getEan13(void)",decomp_180050ff0.c
+180014d60,GetBarCode,"BarQR * __thiscall GetBarCode(void)",decomp_180014d60.c
+180014d80,SetBarCode,"void __thiscall SetBarCode(BarQR * param_1)",decomp_180014d80.c
+180004c80,crebarean13,"undefined __thiscall crebarean13(crebarean13 * param_1)",decomp_180004c80.c
+1800049d0,crebarcodabar,"undefined __thiscall crebarcodabar(crebarcodabar * param_1)",decomp_1800049d0.c
+18000c330,Encode3To2,"int __thiscall Encode3To2(vector<unsigned_char;std::allocator<unsigned_char>_> * param_1; EncodationType param_2)",decomp_18000c330.c
+18000f470,EncodeASCII,"int __thiscall EncodeASCII(vector<unsigned_char;std::allocator<unsigned_char>_> * param_1)",decomp_18000f470.c
+18000f6f0,EncodeBitstream,"vector<unsigned_char;std::allocator<unsigned_char>_> * __thiscall EncodeBitstream(void)",decomp_18000f6f0.c
+18005d0f0,BarCode,"undefined __thiscall BarCode(UsedBarcodesListItem * param_1)",decomp_18005d0f0.c
+18005d130,BarCodesController,"undefined __thiscall BarCodesController(void)",decomp_18005d130.c
+18005e650,SelectBarCode,"Object * __thiscall SelectBarCode(jobstr * param_1; BarCode * param_2)",decomp_18005e650.c
+180003050,barCode,"undefined __thiscall barCode(barCode * param_1)",decomp_180003050.c

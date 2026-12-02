@@ -1,0 +1,259 @@
+﻿{
+    "gerado":  "2026-12-01",
+    "alvo_dll":  "LayoutEngine.dll",
+    "sha256_alvo":  "7BB0ACD6CFE3AC669CBCCD4B99A634687F0B660608A244070FEEED15016497A5",
+    "varredura_app_tree":  {
+                               "hits":  [
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ActionListItems.strings",
+                                                "offset":  1184,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ActionListItems.strings",
+                                                "offset":  76398,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  23284,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Make Grid"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  106420,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Make Grid"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  362466,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  477968,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  478152,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  478352,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  478668,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  478900,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  486668,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  539154,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                                "offset":  23766,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026\u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  146922,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Make Grid"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  540580,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  541052,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  541768,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  541926,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  542134,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  542454,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  542688,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  542986,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  543212,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  543356,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  543706,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  544024,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  544192,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  544930,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  601138,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  601176,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                                "offset":  523288,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026\u0026 Repeat"
+                                            },
+                                            {
+                                                "file":  "\u003cApp\u003e\\Contents\\Resources\\German.lproj\\ArtProPlusView.strings",
+                                                "offset":  564038,
+                                                "encoding":  "utf16le",
+                                                "needle":  "Step \u0026\u0026 Repeat"
+                                            }
+                                        ],
+                               "needles":  [
+                                               "Make Grid",
+                                               "Step \u0026 Repeat",
+                                               "Step \u0026\u0026 Repeat",
+                                               "Copies X"
+                                           ],
+                               "raiz":  "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app",
+                               "agulhas_ascii_e_utf16le":  true
+                           },
+    "varredura_chaves_em_binarios":  {
+                                         "hits":  [
+                                                      {
+                                                          "file":  "ArtPro+.exe",
+                                                          "offset":  21324808,
+                                                          "key":  "MENU/PREPRESS/MAKE GRID"
+                                                      },
+                                                      {
+                                                          "file":  "ArtPro+.exe",
+                                                          "offset":  22611688,
+                                                          "key":  "PLACED ART INSPECTOR/MAKE GRID"
+                                                      },
+                                                      {
+                                                          "file":  "ArtPro+.exe",
+                                                          "offset":  22611720,
+                                                          "key":  "PLACED ART INSPECTOR/MAKE GRID"
+                                                      },
+                                                      {
+                                                          "file":  "ArtPro+.exe",
+                                                          "offset":  22608800,
+                                                          "key":  "GRID INSPECTOR/CELL SIZE"
+                                                      },
+                                                      {
+                                                          "file":  "ArtPro+.exe",
+                                                          "offset":  21324776,
+                                                          "key":  "MENU/PREPRESS/STEP AND REPEAT"
+                                                      }
+                                                  ],
+                                         "raiz":  "...\\Contents\\Windows",
+                                         "chaves":  [
+                                                        "MENU/PREPRESS/MAKE GRID",
+                                                        "PLACED ART INSPECTOR/MAKE GRID",
+                                                        "GRID INSPECTOR/CELL SIZE",
+                                                        "MENU/PREPRESS/STEP AND REPEAT"
+                                                    ]
+                                     },
+    "artefatos_strings":  [
+                              {
+                                  "arquivo":  "Contents\\Resources\\English.lproj\\ArtProPlus.strings",
+                                  "sha256":  "5fea196705a7f9888ce3c44a6a4540bb51572378cc2806e80e01e6da1158f51a",
+                                  "codificacao":  "UTF-16LE com BOM (FFFE)",
+                                  "bytes":  576294
+                              },
+                              {
+                                  "arquivo":  "Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+                                  "sha256":  "373675a7d89fb3b4f3c06691bf1fdc54fb291ddf08d7a9d2fa3adf6c16efbfc3",
+                                  "codificacao":  "UTF-16LE com BOM (FFFE)",
+                                  "bytes":  645196
+                              }
+                          ]
+}

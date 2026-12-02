@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-27T06:41:29-03:00",
+  "feature": "F-013",
+  "test_name": "F-013",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-013.xml --output-on-failure -R ^F\\-013$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-013.xml",
+  "xml_sha256": "5F3BD8646B3F087024F9CCC464D383FAFA287E25D0A6EAB7F150BF83578C4A86",
+  "log_path": "docs/testing/gates/logs/test-F-013-20261127-064129-388.log",
+  "tests": [
+    {
+      "name": "F-013",
+      "status": "passed",
+      "time": 0.277
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

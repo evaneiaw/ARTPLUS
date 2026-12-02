@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-30T20:43:23-03:00",
+  "feature": "F-006",
+  "test_name": "SaveDocumentTests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-006.xml --output-on-failure -R ^SaveDocumentTests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-006.xml",
+  "xml_sha256": "D4F51865D8D2965599886BF9A0AB0B93BAEA011A5DD4CAB123A095AC06093B65",
+  "log_path": "docs/testing/gates/logs/test-F-006-20261130-204323-066.log",
+  "tests": [
+    {
+      "name": "SaveDocumentTests",
+      "status": "passed",
+      "time": 0.28
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

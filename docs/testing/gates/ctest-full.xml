@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="11"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="2"
+	timestamp="2026-11-23T19:43:33"
+	>
+	<testcase name="FormXObjects" classname="FormXObjects" time="0.271579" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PdfSmoke" classname="PdfSmoke" time="0.273521" status="run">
+		<properties/>
+		<system-out>==============================================
+File: H:\Desktop\ArtPlus\tests\fixtures\test_text.pdf
+Pages in PDF: 1
+Import: pages=1 objects=3 paths=0 texts=3 images=0 warnings=0
+Document model: pages=1 layers=1 objects=3
+   object id=3 type=Text name=Text 3 info=Courier sample line
+   object id=2 type=Text name=Text 2 info=The quick brown fox jumps over the lazy 
+   object id=1 type=Text name=Text 1 info=ArtPlus Text Test
+==============================================
+File: H:\Desktop\ArtPlus\tests\fixtures\test_vector.pdf
+Pages in PDF: 1
+Import: pages=1 objects=6 paths=5 texts=1 images=0 warnings=0
+Document model: pages=1 layers=1 objects=6
+   object id=9 type=Path name=Path 5 info=elems=4
+   object id=8 type=Path name=Path 4 info=elems=2
+   object id=7 type=Text name=Text 1 info=Spot: PANTONE 485 C
+   object id=6 type=Path name=Path 3 info=elems=5
+   object id=5 type=Path name=Path 2 info=elems=2
+   object id=4 type=Path name=Path 1 info=elems=5
+==============================================
+File: H:\Deskt...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="UnitTests" classname="UnitTests" time="0.288072" status="run">
+		<properties/>
+		<system-out>Running testDocumentCreation...
+testDocumentCreation passed.
+Running testPageId...
+  page1 created.
+  id1: 1
+testPageId passed.
+Running testPageManagement...
+  Pages created.
+  id1: 2, id2: 3
+  page1 added.
+  page2 added.
+testPageManagement passed.
+Running testObjectCreation...
+testObjectCreation passed.
+Running testCloning...
+testCloning passed.
+Running testColors...
+testColors passed.
+</system-out>
+	</testcase>
+	<testcase name="PdfRoundTrip" classname="PdfRoundTrip" time="0.136271" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="EditingTests" classname="EditingTests" time="0.292015" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="IntegrationTestBasic" classname="IntegrationTestBasic" time="0.324739" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="MarkSetProcessor" classname="MarkSetProcessor" time="0.313026" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="BearerBarTests" classname="BearerBarTests" time="0.30271" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="CutMarkTests" classname="CutMarkTests" time="0.306463" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="SaveDocumentTests" classname="SaveDocumentTests" time="0.319103" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="F-008" classname="F-008" time="0.0797157" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+</testsuite>

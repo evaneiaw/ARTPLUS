@@ -1,0 +1,54 @@
+// address: 180004a80
+// name: FUN_180004a80
+// namespace: Global
+// signature: undefined __fastcall FUN_180004a80(void)
+// body_size: 31
+// --- callers ---
+//   1800066d0 FUN_1800066d0
+//   180005990 FUN_180005990
+//   180005b80 FUN_180005b80
+//   180002090 FUN_180002090
+//   180008ef0 FUN_180008ef0
+//   180008310 FUN_180008310
+//   180002650 FUN_180002650
+//   180007f40 FUN_180007f40
+//   180007160 FUN_180007160
+//   180001b60 FUN_180001b60
+//   180005910 FUN_180005910
+//   18000c3c0 FUN_18000c3c0
+//   180008820 FUN_180008820
+//   1800098f0 FUN_1800098f0
+//   180008ad0 FUN_180008ad0
+//   180009d10 FUN_180009d10
+//   180002240 FUN_180002240
+//   180008d90 FUN_180008d90
+//   180001d30 FUN_180001d30
+//   180006560 FUN_180006560
+//   180008640 FUN_180008640
+//   180009160 FUN_180009160
+//   180009600 FUN_180009600
+//   180001f00 FUN_180001f00
+//   1800023e0 FUN_1800023e0
+//   180006440 FUN_180006440
+//   180003530 GetInkEaterArea
+//   1800062b0 FUN_1800062b0
+//   18000cb88 FUN_18000cb88
+//   180005e30 FUN_180005e30
+// --- callees ---
+//   180002800 FUN_180002800
+//   18000db42 _CxxThrowException
+// --- strings referenced ---
+//   (none)
+// --- decompiled ---
+
+void FUN_180004a80(void)
+
+{
+  undefined8 local_28 [5];
+  
+  FUN_180002800(local_28);
+                    /* WARNING: Subroutine does not return */
+  _CxxThrowException(local_28,(ThrowInfo *)&DAT_180012958);
+}
+
+

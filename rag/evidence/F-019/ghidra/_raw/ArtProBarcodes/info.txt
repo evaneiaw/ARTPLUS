@@ -1,0 +1,13 @@
+name=ArtProBarcodes.dll
+executablePath=/C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll
+executableFormat=Portable Executable (PE)
+md5=bf344d3ff8239109a86b2268179bad61
+sha256=5fea6960f18c29e1c2dc276a1cf6da123d678fad601ce520a47b6186d9f089f3
+language=x86:LE:64:default
+compilerSpec=windows
+imageBase=180000000
+minAddress=180000000 maxAddress=ff0000184f
+functionCount=1878
+symbolCount=15335
+dataTypeCount=316
+metadata={Program Name=ArtProBarcodes.dll, Language ID=x86:LE:64:default (4.9), Compiler ID=windows, Processor=x86, Endian=Little, Address Size=64, Minimum Address=180000000, Maximum Address=ff0000184f, # of Bytes=683088, # of Memory Blocks=8, # of Instructions=97586, # of Defined Data=16712, # of Functions=1878, # of Symbols=15335, # of Data Types=579, # of Data Type Categories=37, Analyzed=true, Compiler=visualstudio:unknown, Created With Ghidra Version=12.2, DWARF Loaded=false, Date Created=Tue Dec 01 16:33:03 GMT-03:00 2026, Executable Format=Portable Executable (PE), Executable Location=/C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll, Executable MD5=bf344d3ff8239109a86b2268179bad61, Executable SHA256=5fea6960f18c29e1c2dc276a1cf6da123d678fad601ce520a47b6186d9f089f3, FSRL=file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll?MD5=bf344d3ff8239109a86b2268179bad61, Preferred Root Namespace Category=, RTTI Found=true, Relocatable=true, SectionAlignment=4096, Should Ask To Analyze=false, Source Languages=}

@@ -1,0 +1,13 @@
+name=DocumentDimensions.dll
+executablePath=/C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/DocumentDimensions.dll
+executableFormat=Portable Executable (PE)
+md5=ff1c4afab0f43baab87b7c182073806e
+sha256=c3b59a54db18513934619acc4ea732694a6a6504c1238a104cbb370b11f01dfb
+language=x86:LE:64:default
+compilerSpec=windows
+imageBase=180000000
+minAddress=180000000 maxAddress=ff0000184f
+functionCount=826
+symbolCount=4522
+dataTypeCount=291
+metadata={Program Name=DocumentDimensions.dll, Language ID=x86:LE:64:default (4.9), Compiler ID=windows, Processor=x86, Endian=Little, Address Size=64, Minimum Address=180000000, Maximum Address=ff0000184f, # of Bytes=207952, # of Memory Blocks=8, # of Instructions=23251, # of Defined Data=4512, # of Functions=826, # of Symbols=4522, # of Data Types=497, # of Data Type Categories=45, Analyzed=true, Compiler=visualstudio:unknown, Created With Ghidra Version=12.2, DWARF Loaded=false, Date Created=Tue Dec 01 18:25:16 GMT-03:00 2026, Executable Format=Portable Executable (PE), Executable Location=/C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/DocumentDimensions.dll, Executable MD5=ff1c4afab0f43baab87b7c182073806e, Executable SHA256=c3b59a54db18513934619acc4ea732694a6a6504c1238a104cbb370b11f01dfb, FSRL=file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/DocumentDimensions.dll?MD5=ff1c4afab0f43baab87b7c182073806e, Preferred Root Namespace Category=, RTTI Found=true, Relocatable=true, SectionAlignment=4096, Should Ask To Analyze=false, Source Languages=}

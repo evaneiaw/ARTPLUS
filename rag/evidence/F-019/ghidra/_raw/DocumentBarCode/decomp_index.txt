@@ -1,0 +1,25 @@
+18000da80,BarCode,"undefined __thiscall BarCode(BarCode * param_1; CloneStrategy * param_2)",decomp_18000da80.c
+18000dc30,BarCode,"undefined __thiscall BarCode(Parameters * param_1)",decomp_18000dc30.c
+18000dcc0,BarCode,"undefined __thiscall BarCode(Type param_1; basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_2)",decomp_18000dcc0.c
+18000e340,~BarCode,"void __thiscall ~BarCode(void)",decomp_18000e340.c
+18001f060,Create,"unique_ptr<ArtDoc::Module;std::default_delete<ArtDoc::Module>_> __cdecl Create(void)",decomp_18001f060.c
+18001eac0,BarCodeModule,"undefined __thiscall BarCodeModule(void)",decomp_18001eac0.c
+18001f120,IsBarCodeTypeSupported,"bool __thiscall IsBarCodeTypeSupported(Type param_1)",decomp_18001f120.c
+18000fd40,GetMulticolorSeparations,"optional<ArtColor::ColorList<ArtColor::ColorSpacePolicy>_> * __thiscall GetMulticolorSeparations(void)",decomp_18000fd40.c
+18000fe40,SetMulticolorSeparations,"void __thiscall SetMulticolorSeparations(optional<ArtColor::ColorList<ArtColor::ColorSpacePolicy>_> param_1)",decomp_18000fe40.c
+1800304a0,SetMulticolorSeparations,"void __cdecl SetMulticolorSeparations(BarCode * param_1; optional<ArtColor::ColorList<ArtColor::ColorSpacePolicy>_> param_2)",decomp_1800304a0.c
+180030280,SetMulticolorAll,"void __cdecl SetMulticolorAll(Content * param_1; function<bool___cdecl(DocumentBarCode::BarCode_const&___ptr64)> * param_2; bool param_3)",decomp_180030280.c
+180030390,SetMulticolorOverprint,"void __cdecl SetMulticolorOverprint(Content * param_1; function<bool___cdecl(DocumentBarCode::BarCode_const&___ptr64)> * param_2; bool param_3)",decomp_180030390.c
+180047340,ConvertMulticolorSeparationsSelf,"optional<ArtColor::ColorList<ArtColor::ColorSpacePolicy>_> __thiscall ConvertMulticolorSeparationsSelf(BarCode * param_1; optional<class_ArtColor::ColorList<struct_ArtColor::ColorSpacePolicy>_> * param_2)",decomp_180047340.c
+180030700,GetNarrowBarRatio,"optional<double> __cdecl GetNarrowBarRatio(BarCode * param_1)",decomp_180030700.c
+180030790,GetNarrowBarWidth,"optional<double> __cdecl GetNarrowBarWidth(BarCode * param_1)",decomp_180030790.c
+180030940,SetNarrowBarRatio,"void __cdecl SetNarrowBarRatio(BarCode * param_1; optional<double> * param_2)",decomp_180030940.c
+1800311f0,SetNarrowBarWidthAndRatio,"void __cdecl SetNarrowBarWidthAndRatio(BarCode * param_1; optional<std::optional<double>_> * param_2; optional<std::optional<double>_> * param_3)",decomp_1800311f0.c
+180028b40,ConvertToBarCode,"ConvertedBarCode * __cdecl ConvertToBarCode(Document * param_1; vector<ArtDoc::Path*___ptr64;std::allocator<ArtDoc::Path*___ptr64>_> * param_2; vector<ArtDoc::Text*___ptr64;std::allocator<ArtDoc::Text*___ptr64>_> * param_3; vector<ArtDoc::Image*___ptr64;std::allocator<ArtDoc::Image*___ptr64>_> * param_4; vector<ArtDoc::ImageMask*___ptr64;std::allocator<ArtDoc::ImageMask*___ptr64>_> * param_5; vector<ArtDoc::ContentObject*___ptr64;std::allocator<ArtDoc::ContentObject*___ptr64>_> * param_6; shared_ptr<ArtPaint::FlatPaint_const_> param_7; shared_ptr<ArtDoc::HalftoneSet> param_8; PointBase<YAGL::MilliPointCoordinateSystem> * param_9; optional<DocumentBarCode::Margins> * param_10)",decomp_180028b40.c
+180046e20,AddBarcode,"bool __thiscall AddBarcode(BarCode * param_1)",decomp_180046e20.c
+180006460,AddBarCodeAction,"undefined __thiscall AddBarCodeAction(Content * param_1; Layer * param_2; TransformationBase<YAGL::MilliPointCoordinateSystem> * param_3; Type * param_4; basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_5; optional<std::basic_string<char;std::char_traits<char>;std::allocator<char>_>_> param_6; optional<DocumentBarCode::Margins> * param_7)",decomp_180006460.c
+1800089b0,GetBarCode,"BarCode * __thiscall GetBarCode(void)",decomp_1800089b0.c
+18005b7f0,Regenerate,"void __cdecl Regenerate(BarCode * param_1)",decomp_18005b7f0.c
+18005c920,AddCheckDigit,"void __cdecl AddCheckDigit(Content * param_1; function<bool___cdecl(DocumentBarCode::BarCode_const&___ptr64)> param_2; bool param_3)",decomp_18005c920.c
+18002b7f0,GetQRErrorCorrection,"optional<BarCodeWrapper::QRErrorCorrection::ErrorCorrection> __cdecl GetQRErrorCorrection(BarCode * param_1)",decomp_18002b7f0.c
+18005db90,GetDataMatrixSymbolSize,"optional<BarCodeWrapper::DataMatrixParameters::SymbolSize> __cdecl GetDataMatrixSymbolSize(BarCode * param_1)",decomp_18005db90.c

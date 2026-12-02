@@ -1,0 +1,21 @@
+# ArtProBarcodes.dll -- decompile targets (F-019)
+18002ee00  # InitializeBarcodes (symbology registry)
+18002dd90  # GetBarCodeName
+180010470  # GenerateBarcodePaths (Datamatrix)
+18001c4c0  # GenerateBarcodePaths (generic/1D)
+180025150  # GenerateBarcodeObjects
+180023b30  # BarcodeCreatorToObject
+180050670  # checkBarcode (validation)
+180050950  # fromEan128
+180050ff0  # getEan13
+180014d60  # GetBarCode
+180014d80  # SetBarCode
+180004c80  # crebarean13 (creator ctor)
+1800049d0  # crebarcodabar (creator ctor)
+18000c330  # Encode3To2
+18000f470  # EncodeASCII
+18000f6f0  # EncodeBitstream
+18005d0f0  # BarCode::BarCode
+18005d130  # BarCodesController::BarCodesController
+18005e650  # SelectBarCode
+180003050  # barCode (base)

@@ -1,0 +1,39 @@
+{
+  "id": "F-018",
+  "versao_ref": "24.03.10017",
+  "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\VariablesViewLayer.dll",
+  "sha256": "39EA6C7F5A24992348C3B193EE6DAA80F0EEC2E12B00A11619B588209EEBF061",
+  "estatico": [
+    "GHIDRA-VariablesViewLayer-0x1800065a0",
+    "GHIDRA-VariablesViewLayer-0x1800070d0",
+    "GHIDRA-VariablesViewLayer-0x1800082d0",
+    "GHIDRA-VariablesViewLayer-0x1800085a0",
+    "GHIDRA-VariablesViewLayer-0x18000ce00",
+    "GHIDRA-VariablesViewLayer-0x18000cf20",
+    "GHIDRA-VariablesViewLayer-0x18000cf40",
+    "GHIDRA-VariablesViewLayer-0x18000d1a0",
+    "GHIDRA-VariablesViewLayer-0x18000d710",
+    "GHIDRA-VariablesViewLayer-0x18000da40",
+    "GHIDRA-VariablesViewLayer-0x18000dd20",
+    "GHIDRA-VariablesViewLayer-0x1800121e0",
+    "GHIDRA-VariablesViewLayer-0x180012ab0",
+    "GHIDRA-VariablesViewLayer-0x180031c20",
+    "GHIDRA-VariablesViewLayer-0x1800374e0",
+    "GHIDRA-VariablesViewLayer-0x180038340",
+    "GHIDRA-VariablesViewLayer-0x1800387a0",
+    "GHIDRA-VariablesViewLayer-0x1800395a0",
+    "GHIDRA-VariablesViewLayer-0x180039f50",
+    "GHIDRA-VariablesViewLayer-0x18003a590",
+    "GHIDRA-VariablesViewLayer-0x18003abe0",
+    "GHIDRA-VariablesViewLayer-0x180049360",
+    "GHIDRA-VariablesViewLayer-0x18004a280",
+    "GHIDRA-VariablesViewLayer-0x18004bca0",
+    "GHIDRA-VariablesViewLayer-0x18004bd20",
+    "GHIDRA-VariablesViewLayer-0x18004c2a0",
+    "GHIDRA-VariablesViewLayer-0x18004c340"
+  ],
+  "comportamental": [
+    "CAP-20261201-06"
+  ],
+  "bloqueios": []
+}

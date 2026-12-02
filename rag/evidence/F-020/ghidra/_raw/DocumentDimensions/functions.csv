@@ -1,0 +1,506 @@
+Address,Name,Signature,IsThunk,ParamCount
+1800015a0,FUN_1800015a0,"ulonglong __fastcall FUN_1800015a0(void)",false,0
+180001bf0,FUN_180001bf0,"ulonglong __fastcall FUN_180001bf0(void)",false,0
+180002240,FUN_180002240,"ulonglong __fastcall FUN_180002240(void)",false,0
+180002890,FUN_180002890,"ulonglong __fastcall FUN_180002890(void)",false,0
+180002960,FUN_180002960,"ulonglong __fastcall FUN_180002960(size_t param_1)",false,1
+1800029c0,FUN_1800029c0,"undefined __fastcall FUN_1800029c0(undefined8 * param_1; void * param_2; size_t param_3)",false,3
+180002ad0,FUN_180002ad0,"undefined __fastcall FUN_180002ad0(undefined8 * param_1; void * param_2; ulonglong param_3)",false,3
+180002c00,FUN_180002c00,"undefined __fastcall FUN_180002c00(longlong param_1; longlong param_2)",false,2
+180002c60,FUN_180002c60,"undefined8 * __fastcall FUN_180002c60(longlong * param_1; undefined8 * param_2; undefined8 * param_3; undefined8 * param_4)",false,4
+180002f70,FUN_180002f70,"ulonglong * __fastcall FUN_180002f70(ulonglong * param_1; ulonglong * param_2)",false,2
+180003180,FUN_180003180,"undefined __fastcall FUN_180003180(undefined8 * param_1; undefined8 * param_2; undefined8 * param_3)",false,3
+1800032b0,FUN_1800032b0,"ulonglong * __fastcall FUN_1800032b0(ulonglong * param_1; ulonglong * param_2; ulonglong * param_3)",false,3
+180003780,FUN_180003780,"undefined __fastcall FUN_180003780(longlong param_1; longlong param_2; ulonglong param_3; undefined8 * param_4)",false,4
+1800039d0,FUN_1800039d0,"undefined8 * __fastcall FUN_1800039d0(undefined8 * param_1; ulonglong param_2; undefined8 param_3; void * param_4; size_t param_5)",false,5
+180003b60,FUN_180003b60,"undefined8 * __fastcall FUN_180003b60(undefined8 * param_1; ulonglong param_2; undefined8 param_3; size_t param_4; char param_5)",false,5
+180003cf0,FUN_180003cf0,"undefined8 * __fastcall FUN_180003cf0(undefined8 * param_1; ulonglong param_2; undefined8 param_3; undefined1 param_4)",false,4
+180003e60,FUN_180003e60,"undefined __fastcall FUN_180003e60(ulonglong * param_1; ulonglong * param_2; longlong param_3; undefined1 param_4)",false,4
+180004110,FUN_180004110,"double __fastcall FUN_180004110(void)",false,0
+180004190,FUN_180004190,"undefined8 * __fastcall FUN_180004190(undefined8 * param_1; Flags * param_2)",false,2
+180004220,FUN_180004220,"undefined8 * __fastcall FUN_180004220(undefined8 * param_1; undefined8 * param_2)",false,2
+180004340,FUN_180004340,"undefined8 * __fastcall FUN_180004340(undefined8 * param_1; void * param_2)",false,2
+180004380,FUN_180004380,"undefined8 * __fastcall FUN_180004380(undefined8 * param_1; undefined8 param_2; undefined8 * param_3; undefined8 * param_4)",false,4
+180004580,FUN_180004580,"undefined8 * __fastcall FUN_180004580(undefined8 * param_1; ulonglong param_2; char param_3)",false,3
+1800046b0,FUN_1800046b0,"undefined8 * __fastcall FUN_1800046b0(undefined8 * param_1; longlong * param_2)",false,2
+1800047a0,FUN_1800047a0,"undefined8 * __fastcall FUN_1800047a0(undefined8 * param_1; undefined8 * param_2)",false,2
+180004980,FUN_180004980,"undefined8 * __fastcall FUN_180004980(undefined8 * param_1; undefined8 param_2; undefined8 * param_3; undefined8 * param_4; undefined8 * param_5; undefined8 * param_6; undefined8 * param_7; undefined8 * param_8; undefined1 param_9)",false,9
+180004fe0,FUN_180004fe0,"undefined8 * __fastcall FUN_180004fe0(undefined8 * param_1; longlong param_2)",false,2
+180005020,FUN_180005020,"undefined8 * __fastcall FUN_180005020(undefined8 * param_1; longlong param_2)",false,2
+180005060,FUN_180005060,"undefined8 * __fastcall FUN_180005060(undefined8 * param_1)",false,1
+1800050a0,FUN_1800050a0,"undefined8 * __fastcall FUN_1800050a0(undefined8 * param_1; longlong param_2)",false,2
+180005100,exception,"undefined __thiscall exception(exception * param_1)",false,2
+180005140,FUN_180005140,"undefined8 * __fastcall FUN_180005140(undefined8 * param_1; longlong param_2)",false,2
+180005180,FUN_180005180,"undefined8 * __fastcall FUN_180005180(undefined8 * param_1; undefined8 param_2; undefined4 param_3; undefined8 param_4; undefined4 param_5)",false,5
+1800051a0,_guard_check_icall,"void __thiscall _guard_check_icall(Box * param_1)",false,2
+1800051b0,FUN_1800051b0,"undefined __fastcall FUN_1800051b0(void * param_1)",false,1
+1800051d0,FUN_1800051d0,"undefined __fastcall FUN_1800051d0(longlong * param_1)",false,1
+180005230,thunk_FUN_180008f60,"undefined __fastcall thunk_FUN_180008f60(longlong * param_1)",true,1
+180005240,FUN_180005240,"undefined __fastcall FUN_180005240(void * param_1)",false,1
+180005270,FUN_180005270,"undefined __fastcall FUN_180005270(undefined8 * param_1)",false,1
+1800052a0,FUN_1800052a0,"undefined __fastcall FUN_1800052a0(longlong * param_1)",false,1
+1800052d0,FUN_1800052d0,"undefined __fastcall FUN_1800052d0(longlong param_1)",false,1
+180005320,FUN_180005320,"undefined __fastcall FUN_180005320(undefined8 * param_1)",false,1
+180005390,FUN_180005390,"undefined __fastcall FUN_180005390(undefined8 * param_1)",false,1
+1800053c0,FUN_1800053c0,"undefined __fastcall FUN_1800053c0(undefined8 * param_1)",false,1
+1800053f0,FID_conflict:~vector<CHN*___ptr64;std::allocator<CHN*___ptr64>_>,"void __thiscall FID_conflict:~vector<CHN*___ptr64;std::allocator<CHN*___ptr64>_>(void)",false,1
+180005450,FUN_180005450,"undefined __fastcall FUN_180005450(longlong * param_1)",false,1
+180005530,FUN_180005530,"undefined __fastcall FUN_180005530(longlong * param_1)",false,1
+180005590,FUN_180005590,"undefined __fastcall FUN_180005590(longlong * param_1)",false,1
+1800055f0,FUN_1800055f0,"undefined __fastcall FUN_1800055f0(longlong param_1)",false,1
+1800057b0,FUN_1800057b0,"double * __fastcall FUN_1800057b0(double * param_1; double * param_2)",false,2
+1800058d0,FUN_1800058d0,"longlong * __fastcall FUN_1800058d0(longlong * param_1; undefined1 param_2)",false,2
+18000592c,FUN_18000592c,"undefined __fastcall FUN_18000592c(longlong param_1; uint param_2)",false,2
+180005938,FUN_180005938,"undefined __fastcall FUN_180005938(longlong param_1; uint param_2)",false,2
+180005944,FUN_180005944,"undefined __fastcall FUN_180005944(longlong param_1; uint param_2)",false,2
+180005950,FUN_180005950,"undefined __fastcall FUN_180005950(longlong param_1; uint param_2)",false,2
+18000595c,FUN_18000595c,"undefined __fastcall FUN_18000595c(longlong param_1; uint param_2)",false,2
+180005970,FUN_180005970,"Group * __fastcall FUN_180005970(Group * param_1; uint param_2)",false,2
+1800059c0,FUN_1800059c0,"Group * __fastcall FUN_1800059c0(Group * param_1; uint param_2)",false,2
+180005a00,FUN_180005a00,"Path * __fastcall FUN_180005a00(Path * param_1; uint param_2)",false,2
+180005a40,FUN_180005a40,"Text * __fastcall FUN_180005a40(Text * param_1; uint param_2)",false,2
+180005a80,FUN_180005a80,"TextGroup * __fastcall FUN_180005a80(TextGroup * param_1; uint param_2)",false,2
+180005ac0,FUN_180005ac0,"undefined8 * __fastcall FUN_180005ac0(undefined8 * param_1; ulonglong param_2)",false,2
+180005b10,FUN_180005b10,"undefined8 * __fastcall FUN_180005b10(undefined8 * param_1; ulonglong param_2)",false,2
+180005b40,FUN_180005b40,"undefined __fastcall FUN_180005b40(longlong * param_1; longlong * param_2)",false,2
+180005bf0,FUN_180005bf0,"undefined __fastcall FUN_180005bf0(longlong * param_1; longlong * param_2)",false,2
+180005ca0,FUN_180005ca0,"undefined8 * __fastcall FUN_180005ca0(undefined8 * param_1; Path * param_2; Path * param_3)",false,3
+180006f20,FUN_180006f20,"Group * __fastcall FUN_180006f20(Group * param_1; CloneStrategy * param_2)",false,2
+180006fa0,FUN_180006fa0,"void * * __fastcall FUN_180006fa0(void * * param_1; char * param_2)",false,2
+180007130,FUN_180007130,"Path * __fastcall FUN_180007130(undefined8 * param_1; Path * param_2)",false,2
+180007a20,FUN_180007a20,"undefined8 * __fastcall FUN_180007a20(undefined8 * param_1; undefined8 * param_2; undefined1[16] * param_3; longlong param_4)",false,4
+180008750,FUN_180008750,"undefined8 * __fastcall FUN_180008750(undefined8 * param_1; undefined8 * param_2; longlong param_3)",false,3
+1800088f0,FUN_1800088f0,"undefined8 * __fastcall FUN_1800088f0(undefined8 * param_1; undefined8 * param_2; PointBase<YAGL::MilliPointCoordinateSystem> * param_3; PointBase<YAGL::MilliPointCoordinateSystem> * param_4)",false,4
+180008ae0,FUN_180008ae0,"undefined8 * __fastcall FUN_180008ae0(undefined8 * param_1; undefined8 * param_2; longlong * param_3)",false,3
+180008ce0,FUN_180008ce0,"undefined __fastcall FUN_180008ce0(longlong param_1; undefined8 * param_2; undefined8 * param_3; undefined8 * param_4; undefined8 * param_5)",false,5
+180008db0,FUN_180008db0,"undefined __fastcall FUN_180008db0(ulonglong * param_1; ulonglong param_2)",false,2
+180008e40,FUN_180008e40,"undefined __fastcall FUN_180008e40(undefined8 param_1; void * param_2; longlong param_3)",false,3
+180008e80,FUN_180008e80,"undefined __fastcall FUN_180008e80(longlong * param_1)",false,1
+180008ed0,FUN_180008ed0,"undefined __fastcall FUN_180008ed0(undefined8 * param_1; undefined8 * param_2)",false,2
+180008f40,FUN_180008f40,"undefined __fastcall FUN_180008f40(void)",false,0
+180008f60,FUN_180008f60,"undefined __fastcall FUN_180008f60(longlong * param_1)",false,1
+180008fd0,FUN_180008fd0,"undefined __fastcall FUN_180008fd0(void)",false,0
+180008ff0,FUN_180008ff0,"undefined __fastcall FUN_180008ff0(void)",false,0
+180009010,FUN_180009010,"longlong * __fastcall FUN_180009010(longlong * param_1; void * param_2; ulonglong param_3)",false,3
+1800090a0,FUN_1800090a0,"undefined __fastcall FUN_1800090a0(longlong param_1; longlong param_2)",false,2
+180009160,FUN_180009160,"undefined __fastcall FUN_180009160(undefined8 param_1; void * param_2; ulonglong param_3)",false,3
+1800091a0,deallocate,"undefined __fastcall deallocate(undefined8 param_1; void * param_2; longlong param_3)",false,3
+1800091f0,FUN_1800091f0,"undefined __fastcall FUN_1800091f0(undefined8 param_1; void * param_2; longlong param_3)",false,3
+180009240,FUN_180009240,"undefined4 * __fastcall FUN_180009240(undefined8 param_1; undefined4 * param_2; undefined4 param_3)",false,3
+180009250,FUN_180009250,"uint * __fastcall FUN_180009250(undefined8 param_1; uint * param_2; uint param_3)",false,3
+1800092b0,FUN_1800092b0,"ulonglong __fastcall FUN_1800092b0(longlong param_1; int * param_2; int param_3)",false,3
+180009340,FUN_180009340,"ulonglong __fastcall FUN_180009340(longlong * param_1; undefined4 param_2; int * param_3)",false,3
+1800093d0,FUN_1800093d0,"bool __fastcall FUN_1800093d0(undefined8 param_1; int param_2)",false,2
+1800093e0,FUN_1800093e0,"char * __fastcall FUN_1800093e0(longlong * param_1; undefined4 param_2; char * param_3; longlong param_4)",false,4
+1800094b0,FUN_1800094b0,"undefined8 * __fastcall FUN_1800094b0(undefined8 param_1; undefined8 * param_2; int param_3)",false,3
+180009650,FUN_180009650,"undefined8 * __fastcall FUN_180009650(undefined8 param_1; undefined8 * param_2; DWORD param_3)",false,3
+180009670,FUN_180009670,"LPSTR __fastcall FUN_180009670(undefined8 param_1; uint param_2; LPSTR param_3; longlong param_4)",false,4
+180009760,FUN_180009760,"char * __fastcall FUN_180009760(void)",false,0
+180009770,FUN_180009770,"char * __fastcall FUN_180009770(void)",false,0
+180009780,FUN_180009780,"undefined __fastcall FUN_180009780(undefined8 * param_1; ulonglong param_2; char param_3)",false,3
+180009820,FUN_180009820,"undefined __fastcall FUN_180009820(undefined8 param_1; undefined8 param_2; undefined8 param_3; undefined8 param_4)",false,4
+180009880,FUN_180009880,"undefined8 __fastcall FUN_180009880(uint param_1)",false,1
+180009c80,FUN_180009c80,"undefined8 * __fastcall FUN_180009c80(undefined8 * param_1; DWORD param_2)",false,2
+180009ea0,FUN_180009ea0,"undefined8 * __fastcall FUN_180009ea0(undefined8 * param_1; uint param_2)",false,2
+180009f30,FUN_180009f30,"int __fastcall FUN_180009f30(int * param_1)",false,1
+180009f80,FUN_180009f80,"char * __fastcall FUN_180009f80(longlong param_1)",false,1
+180009fa0,FUN_180009fa0,"undefined * __fastcall FUN_180009fa0(void)",false,0
+180009fb0,FUN_180009fb0,"undefined __fastcall FUN_180009fb0(ulonglong * param_1; void * param_2; ulonglong param_3)",false,3
+18000a110,FUN_18000a110,"undefined8 * __fastcall FUN_18000a110(longlong * param_1; void * param_2; undefined8 * param_3)",false,3
+18000a270,ConstVisitor<DocumentDimensions::Box>,"undefined __thiscall ConstVisitor<DocumentDimensions::Box>(ConstVisitor<class_DocumentDimensions::Box> * param_1)",false,2
+18000a280,Visitor<DocumentDimensions::Box>,"undefined __thiscall Visitor<DocumentDimensions::Box>(Visitor<class_DocumentDimensions::Box> * param_1)",false,2
+18000a290,Box,"undefined __thiscall Box(Box * param_1; CloneStrategy * param_2)",false,3
+18000a390,Box,"undefined __thiscall Box(PrivateKey param_1; BoxProperties * param_2)",false,3
+18000a3f0,Factory,"undefined __thiscall Factory(Factory * param_1)",false,2
+18000a6d0,Factory,"undefined __thiscall Factory(Document * param_1; BoxProperties * param_2)",false,3
+18000a720,RowsAndColumnsCorrectedError,"undefined __thiscall RowsAndColumnsCorrectedError(RowsAndColumnsCorrectedError * param_1)",false,2
+18000a750,~ConstVisitor<DocumentDimensions::Box>,"void __thiscall ~ConstVisitor<DocumentDimensions::Box>(void)",false,1
+18000a760,~Visitor<DocumentDimensions::Box>,"void __thiscall ~Visitor<DocumentDimensions::Box>(void)",false,1
+18000a780,FUN_18000a780,"undefined __fastcall FUN_18000a780(longlong * param_1)",false,1
+18000a7d0,FUN_18000a7d0,"undefined __fastcall FUN_18000a7d0(undefined8 * param_1)",false,1
+18000a820,~Box,"void __thiscall ~Box(void)",false,1
+18000a860,FUN_18000a860,"undefined __fastcall FUN_18000a860(longlong param_1)",false,1
+18000a8d0,FUN_18000a8d0,"undefined __fastcall FUN_18000a8d0(longlong param_1)",false,1
+18000aa80,~Factory,"void __thiscall ~Factory(void)",false,1
+18000ab10,operator=,"ConstVisitor<class_DocumentDimensions::Box> * __thiscall operator=(ConstVisitor<class_DocumentDimensions::Box> * param_1)",false,2
+18000ab20,operator=,"RowsAndColumnsCorrectedError * __thiscall operator=(RowsAndColumnsCorrectedError * param_1)",false,2
+18000ab40,FUN_18000ab40,"undefined8 * __fastcall FUN_18000ab40(undefined8 * param_1; uint param_2)",false,2
+18000abd0,FUN_18000abd0,"undefined8 * __fastcall FUN_18000abd0(undefined8 * param_1; uint param_2)",false,2
+18000ac60,FUN_18000ac60,"Group * __fastcall FUN_18000ac60(Group * param_1; uint param_2)",false,2
+18000ad0c,FUN_18000ad0c,"undefined __fastcall FUN_18000ad0c(longlong param_1; uint param_2)",false,2
+18000ad20,FUN_18000ad20,"RowsAndColumnsCorrectedError * __fastcall FUN_18000ad20(RowsAndColumnsCorrectedError * param_1; uint param_2)",false,2
+18000adb0,Accept,"void __thiscall Accept(VisitorBase * param_1)",false,2
+18000ae60,Accept,"void __thiscall Accept(ConstVisitorBase * param_1)",false,2
+18000af10,AddDimensionArrow,"void __thiscall AddDimensionArrow(PointBase<YAGL::MilliPointCoordinateSystem> * param_1; PointBase<YAGL::MilliPointCoordinateSystem> * param_2; CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_3; CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_4; bool param_5; basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_6)",false,7
+18000b0d0,AddGridLine,"void __thiscall AddGridLine(PointBase<YAGL::MilliPointCoordinateSystem> * param_1; PointBase<YAGL::MilliPointCoordinateSystem> * param_2)",false,3
+18000b360,Clone,"Box * __thiscall Clone(CloneStrategy * param_1)",false,2
+18000b3b0,GetBoxProperties,"BoxProperties * __thiscall GetBoxProperties(void)",false,1
+18000b3c0,GetDistanceString,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __thiscall GetDistanceString(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1; bool param_2)",false,3
+18000b630,GetResult,"unique_ptr<DocumentDimensions::Box;std::default_delete<DocumentDimensions::Box>_> __thiscall GetResult(void)",false,1
+18000d340,SetArrowHead,"Factory * __thiscall SetArrowHead(ArrowHead param_1)",false,2
+18000d350,SetBottomClearDistance,"Factory * __thiscall SetBottomClearDistance(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d360,SetBottomMargin,"Factory * __thiscall SetBottomMargin(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d370,SetBoxOrigin,"Factory * __thiscall SetBoxOrigin(BoxOrigin param_1)",false,2
+18000d390,SetColumnWidths,"Factory * __thiscall SetColumnWidths(vector<YAGL::CoordinateBase<YAGL::MilliPointCoordinateSystem>;std::allocator<YAGL::CoordinateBase<YAGL::MilliPointCoordinateSystem>_>_> * param_1)",false,2
+18000d3d0,SetDimension,"Factory * __thiscall SetDimension(DimensionBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d3f0,SetDoMarkBottomSide,"Factory * __thiscall SetDoMarkBottomSide(bool param_1)",false,2
+18000d400,SetDoMarkLeftSide,"Factory * __thiscall SetDoMarkLeftSide(bool param_1)",false,2
+18000d410,SetDoMarkRightSide,"Factory * __thiscall SetDoMarkRightSide(bool param_1)",false,2
+18000d420,SetDoMarkTopSide,"Factory * __thiscall SetDoMarkTopSide(bool param_1)",false,2
+18000d430,SetFont,"Factory * __thiscall SetFont(shared_ptr<ArtFont::Font_const_> param_1)",false,2
+18000d4f0,SetFontSize,"Factory * __thiscall SetFontSize(double param_1)",false,2
+18000d500,SetLeftClearDistance,"Factory * __thiscall SetLeftClearDistance(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d510,SetLeftMargin,"Factory * __thiscall SetLeftMargin(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d520,SetLineStyle,"Factory * __thiscall SetLineStyle(LineStyle param_1)",false,2
+18000d530,SetLineWidth,"Factory * __thiscall SetLineWidth(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d540,SetPrecision,"Factory * __thiscall SetPrecision(__uint64 param_1)",false,2
+18000d550,SetRemoveZeros,"Factory * __thiscall SetRemoveZeros(bool * param_1)",false,2
+18000d560,SetRepresentationRectangle,"Factory * __thiscall SetRepresentationRectangle(RectangleBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d590,SetRightClearDistance,"Factory * __thiscall SetRightClearDistance(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d5a0,SetRightMargin,"Factory * __thiscall SetRightMargin(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d5b0,SetRowHeights,"Factory * __thiscall SetRowHeights(vector<YAGL::CoordinateBase<YAGL::MilliPointCoordinateSystem>;std::allocator<YAGL::CoordinateBase<YAGL::MilliPointCoordinateSystem>_>_> * param_1)",false,2
+18000d5f0,SetSeparationName,"Factory * __thiscall SetSeparationName(basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_1)",false,2
+18000d620,SetTopClearDistance,"Factory * __thiscall SetTopClearDistance(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d630,SetTopMargin,"Factory * __thiscall SetTopMargin(CoordinateBase<YAGL::MilliPointCoordinateSystem> * param_1)",false,2
+18000d640,SetUnit,"Factory * __thiscall SetUnit(Unit * param_1)",false,2
+18000d660,Visit,"bool __thiscall Visit(Box * param_1)",false,2
+18000d670,FUN_18000d670,"undefined __fastcall FUN_18000d670(longlong * param_1; longlong param_2; longlong param_3; longlong param_4)",false,4
+18000d700,FUN_18000d700,"undefined __fastcall FUN_18000d700(longlong * param_1)",false,1
+18000d7c0,FUN_18000d7c0,"longlong * __fastcall FUN_18000d7c0(longlong * param_1; void * param_2; size_t param_3)",false,3
+18000d930,DimensionsModule,"undefined __thiscall DimensionsModule(void)",false,1
+18000da30,~DimensionsModule,"void __thiscall ~DimensionsModule(void)",false,1
+18000da60,`vbase_destructor',"void __thiscall `vbase_destructor'(void)",false,1
+18000da90,FUN_18000da90,"undefined __fastcall FUN_18000da90(longlong param_1; uint param_2)",false,2
+18000daa0,FUN_18000daa0,"Module * __fastcall FUN_18000daa0(Module * param_1; uint param_2)",false,2
+18000db60,Create,"unique_ptr<ArtDoc::Module;std::default_delete<ArtDoc::Module>_> __cdecl Create(void)",false,0
+18000dbbc,FUN_18000dbbc,"undefined __fastcall FUN_18000dbbc(longlong param_1)",false,1
+18000dbd0,GetName,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __thiscall GetName(void)",false,1
+18000dc30,FUN_18000dc30,"undefined8 * __fastcall FUN_18000dc30(longlong param_1; undefined8 * param_2)",false,2
+18000dc50,FUN_18000dc50,"undefined8 * __fastcall FUN_18000dc50(longlong param_1; undefined8 * param_2)",false,2
+18000dc70,FUN_18000dc70,"undefined8 * __fastcall FUN_18000dc70(longlong param_1; undefined8 * param_2)",false,2
+18000dc90,FUN_18000dc90,"undefined __fastcall FUN_18000dc90(void * param_1; char param_2)",false,2
+18000dca0,FUN_18000dca0,"undefined8 __fastcall FUN_18000dca0(longlong param_1; undefined8 param_2; undefined8 param_3; undefined8 param_4; undefined8 param_5; undefined8 param_6)",false,6
+18000dce0,FUN_18000dce0,"undefined8 * __fastcall FUN_18000dce0(longlong param_1; undefined8 * param_2; undefined8 param_3; undefined8 param_4)",false,4
+18000dd20,FUN_18000dd20,"undefined __fastcall FUN_18000dd20(longlong param_1; undefined8 param_2)",false,2
+18000dd30,FUN_18000dd30,"longlong __fastcall FUN_18000dd30(longlong param_1)",false,1
+18000dd40,FUN_18000dd40,"TypeDescriptor * __fastcall FUN_18000dd40(void)",false,0
+18000dd50,FUN_18000dd50,"TypeDescriptor * __fastcall FUN_18000dd50(void)",false,0
+18000dd60,FUN_18000dd60,"TypeDescriptor * __fastcall FUN_18000dd60(void)",false,0
+18000dd70,FUN_18000dd70,"ulonglong * __fastcall FUN_18000dd70(ulonglong * param_1; longlong * param_2; longlong * param_3)",false,3
+18000e120,FUN_18000e120,"undefined8 __fastcall FUN_18000e120(char * param_1; longlong * param_2; char * param_3; longlong * param_4)",false,4
+18000e4d0,FUN_18000e4d0,"undefined8 * * * * * * * __fastcall FUN_18000e4d0(undefined8 * * * * * * * param_1; undefined8 param_2; undefined8 * param_3; undefined8 * param_4)",false,4
+18000e7b0,FUN_18000e7b0,"undefined __fastcall FUN_18000e7b0(longlong * param_1; longlong * param_2)",false,2
+18000e840,FUN_18000e840,"longlong __fastcall FUN_18000e840(longlong * param_1; void * param_2; longlong param_3)",false,3
+18000e9f0,FUN_18000e9f0,"undefined __fastcall FUN_18000e9f0(undefined8 param_1; undefined8 param_2; longlong * param_3)",false,3
+18000ea70,FUN_18000ea70,"longlong * __fastcall FUN_18000ea70(longlong * param_1; longlong * param_2; longlong * param_3; undefined8 param_4)",false,4
+18000ec60,FUN_18000ec60,"longlong __fastcall FUN_18000ec60(longlong * param_1; longlong * param_2)",false,2
+18000eea0,FUN_18000eea0,"undefined __fastcall FUN_18000eea0(longlong param_1; undefined8 * param_2)",false,2
+18000eed0,FUN_18000eed0,"undefined __fastcall FUN_18000eed0(byte * param_1; longlong param_2)",false,2
+18000ef80,FUN_18000ef80,"undefined __fastcall FUN_18000ef80(byte * param_1; ushort * param_2)",false,2
+18000f0f0,FUN_18000f0f0,"undefined __fastcall FUN_18000f0f0(byte * param_1; ushort * param_2)",false,2
+18000f290,FUN_18000f290,"_Facet_base * __fastcall FUN_18000f290(locale * param_1)",false,1
+18000f370,FUN_18000f370,"basic_streambuf<char;std::char_traits<char>_> * __fastcall FUN_18000f370(basic_streambuf<char;std::char_traits<char>_> * param_1; undefined8 * param_2; uint param_3)",false,3
+18000f4e0,FUN_18000f4e0,"undefined8 * __fastcall FUN_18000f4e0(undefined8 * param_1; undefined8 * param_2)",false,2
+18000f530,FUN_18000f530,"undefined8 * __fastcall FUN_18000f530(undefined8 * param_1; longlong * param_2; longlong * param_3; longlong * param_4)",false,4
+18000f6a0,FUN_18000f6a0,"undefined8 * __fastcall FUN_18000f6a0(undefined8 * param_1; undefined8 * param_2)",false,2
+18000f7a0,FUN_18000f7a0,"char * __fastcall FUN_18000f7a0(char * param_1; longlong * param_2; longlong param_3; undefined8 param_4)",false,4
+18000f880,FUN_18000f880,"undefined8 * __fastcall FUN_18000f880(undefined8 * param_1; longlong param_2)",false,2
+18000f930,FUN_18000f930,"undefined8 * __fastcall FUN_18000f930(undefined8 * param_1; longlong param_2; undefined8 * param_3)",false,3
+18000f9d0,FUN_18000f9d0,"undefined8 * __fastcall FUN_18000f9d0(undefined8 * param_1; longlong param_2)",false,2
+18000fa10,FUN_18000fa10,"undefined8 * __fastcall FUN_18000fa10(undefined8 * param_1)",false,1
+18000fa40,FUN_18000fa40,"undefined8 * __fastcall FUN_18000fa40(undefined8 * param_1; longlong param_2)",false,2
+18000fa80,FUN_18000fa80,"undefined8 * __fastcall FUN_18000fa80(undefined8 * param_1; undefined8 * param_2)",false,2
+18000fb20,FUN_18000fb20,"undefined __fastcall FUN_18000fb20(void * param_1)",false,1
+18000fb40,FUN_18000fb40,"undefined __fastcall FUN_18000fb40(basic_streambuf<char;std::char_traits<char>_> * param_1)",false,1
+18000fc10,FUN_18000fc10,"undefined __fastcall FUN_18000fc10(longlong * param_1)",false,1
+18000fd10,FUN_18000fd10,"undefined __fastcall FUN_18000fd10(longlong * param_1)",false,1
+18000fd40,FUN_18000fd40,"undefined __fastcall FUN_18000fd40(LayerAttributes * param_1)",false,1
+18000fda0,FUN_18000fda0,"undefined __fastcall FUN_18000fda0(longlong * param_1)",false,1
+18000fe50,FUN_18000fe50,"undefined __fastcall FUN_18000fe50(longlong * param_1)",false,1
+18000ff00,FUN_18000ff00,"undefined __fastcall FUN_18000ff00(undefined8 * param_1)",false,1
+18000ff60,FUN_18000ff60,"undefined __fastcall FUN_18000ff60(LayerAttributes * param_1)",false,1
+18000ffb0,FUN_18000ffb0,"undefined __fastcall FUN_18000ffb0(longlong param_1)",false,1
+18000ffe0,FUN_18000ffe0,"undefined __fastcall FUN_18000ffe0(longlong param_1)",false,1
+180010010,FUN_180010010,"longlong * __fastcall FUN_180010010(longlong * param_1; longlong * param_2)",false,2
+1800100a0,FUN_1800100a0,"undefined __fastcall FUN_1800100a0(longlong * param_1)",false,1
+180010100,FUN_180010100,"undefined __fastcall FUN_180010100(longlong * param_1)",false,1
+18001015c,FUN_18001015c,"undefined __fastcall FUN_18001015c(longlong param_1; uint param_2)",false,2
+180010168,FUN_180010168,"undefined __fastcall FUN_180010168(longlong param_1; uint param_2)",false,2
+180010174,FUN_180010174,"undefined __fastcall FUN_180010174(longlong param_1; ulonglong param_2)",false,2
+180010180,FUN_180010180,"undefined __fastcall FUN_180010180(longlong param_1; ulonglong param_2)",false,2
+180010190,FUN_180010190,"basic_ios<char;std::char_traits<char>_> * __fastcall FUN_180010190(basic_ios<char;std::char_traits<char>_> * param_1; uint param_2)",false,2
+180010230,FUN_180010230,"basic_streambuf<char;std::char_traits<char>_> * __fastcall FUN_180010230(basic_streambuf<char;std::char_traits<char>_> * param_1; uint param_2)",false,2
+180010270,FUN_180010270,"basic_ios<char;std::char_traits<char>_> * __fastcall FUN_180010270(basic_ios<char;std::char_traits<char>_> * param_1; uint param_2)",false,2
+180010310,FUN_180010310,"undefined8 * __fastcall FUN_180010310(undefined8 * param_1; ulonglong param_2)",false,2
+180010390,FUN_180010390,"MarkReader * __fastcall FUN_180010390(MarkReader * param_1; uint param_2)",false,2
+1800103d0,FUN_1800103d0,"longlong * __fastcall FUN_1800103d0(MarkReader * param_1; longlong * param_2)",false,2
+180011350,FUN_180011350,"undefined8 * __fastcall FUN_180011350(undefined8 * param_1; GAObject * param_2; undefined8 param_3; undefined8 param_4; undefined8 param_5)",false,5
+1800113d0,FUN_1800113d0,"void * * __fastcall FUN_1800113d0(void * * param_1; undefined8 * param_2)",false,2
+1800116b0,FUN_1800116b0,"undefined8 __fastcall FUN_1800116b0(GADict * param_1; undefined8 * param_2)",false,2
+180011840,FUN_180011840,"longlong * * * * __fastcall FUN_180011840(longlong * * * * param_1; undefined8 * param_2)",false,2
+180012620,FUN_180012620,"ulonglong __fastcall FUN_180012620(GADict * param_1; longlong param_2)",false,2
+180012ac0,FUN_180012ac0,"undefined __fastcall FUN_180012ac0(GAStream * param_1; double param_2; longlong param_3)",false,3
+180012e20,FUN_180012e20,"ulonglong __fastcall FUN_180012e20(GADict * param_1; char * param_2; double param_3; double * param_4)",false,4
+180013260,FUN_180013260,"char __fastcall FUN_180013260(GADict * param_1; double param_2; longlong param_3)",false,3
+180013830,FUN_180013830,"longlong * __fastcall FUN_180013830(longlong * param_1; undefined8 * param_2)",false,2
+180013ae0,FUN_180013ae0,"ulonglong __fastcall FUN_180013ae0(GADict * param_1; Document * param_2; double param_3; Factory * param_4)",false,4
+180013e90,FUN_180013e90,"undefined __fastcall FUN_180013e90(ulonglong * param_1; ulonglong param_2)",false,2
+180013f20,FUN_180013f20,"longlong * __fastcall FUN_180013f20(longlong * param_1; longlong * param_2; longlong * param_3)",false,3
+180014180,FUN_180014180,"undefined __fastcall FUN_180014180(void)",false,0
+1800141a0,FUN_1800141a0,"undefined __fastcall FUN_1800141a0(void)",false,0
+1800141c0,FUN_1800141c0,"undefined __fastcall FUN_1800141c0(basic_streambuf<char;std::char_traits<char>_> * param_1)",false,1
+180014270,FUN_180014270,"undefined __fastcall FUN_180014270(longlong * param_1)",false,1
+1800142e0,FUN_1800142e0,"undefined __fastcall FUN_1800142e0(void)",false,0
+180014300,FUN_180014300,"ulonglong __fastcall FUN_180014300(undefined8 param_1; ulonglong param_2)",false,2
+180014370,FUN_180014370,"undefined8 * __fastcall FUN_180014370(longlong param_1)",false,1
+1800143e0,FUN_1800143e0,"undefined8 __fastcall FUN_1800143e0(longlong param_1; char param_2)",false,2
+180014440,FUN_180014440,"bool __fastcall FUN_180014440(char * param_1; char param_2)",false,2
+180014490,FUN_180014490,"undefined8 __fastcall FUN_180014490(longlong param_1; char param_2)",false,2
+1800144f0,FUN_1800144f0,"int __fastcall FUN_1800144f0(basic_streambuf<char;std::char_traits<char>_> * param_1; int param_2)",false,2
+1800146b0,FUN_1800146b0,"int __fastcall FUN_1800146b0(basic_streambuf<char;std::char_traits<char>_> * param_1; int param_2)",false,2
+180014740,FUN_180014740,"undefined __fastcall FUN_180014740(longlong param_1)",false,1
+180014770,FUN_180014770,"ulonglong * __fastcall FUN_180014770(basic_streambuf<char;std::char_traits<char>_> * param_1; ulonglong * param_2; longlong param_3; int param_4; byte param_5)",false,5
+180014920,FUN_180014920,"ulonglong * __fastcall FUN_180014920(basic_streambuf<char;std::char_traits<char>_> * param_1; ulonglong * param_2; longlong * param_3; uint param_4)",false,4
+180014a70,FUN_180014a70,"ulonglong __fastcall FUN_180014a70(basic_streambuf<char;std::char_traits<char>_> * param_1)",false,1
+180014b40,FUN_180014b40,"undefined8 * __fastcall FUN_180014b40(undefined8 * param_1; void * param_2; void * param_3)",false,3
+180014c80,FUN_180014c80,"undefined __fastcall FUN_180014c80(StrokeAttributes * param_1; StrokeAttributes * param_2)",false,2
+180014d00,FUN_180014d00,"LineTypeFilter * __fastcall FUN_180014d00(longlong * param_1; LineTypeFilter * param_2; LineTypeFilter * param_3)",false,3
+180014f40,FUN_180014f40,"LineTypeFilter * __fastcall FUN_180014f40(LineTypeFilter * param_1; LineTypeFilter * param_2; LineTypeFilter * param_3)",false,3
+180014fb0,FUN_180014fb0,"undefined8 * __fastcall FUN_180014fb0(undefined8 * param_1; undefined8 param_2; undefined8 param_3; void * param_4; size_t param_5; void * param_6; size_t param_7)",false,7
+1800150e0,FUN_1800150e0,"LineTypeFilter * __fastcall FUN_1800150e0(LineTypeFilter * param_1; LineTypeFilter * param_2)",false,2
+180015160,FUN_180015160,"undefined __fastcall FUN_180015160(longlong * param_1)",false,1
+180015220,FUN_180015220,"undefined __fastcall FUN_180015220(LineTypeFilter * param_1)",false,1
+180015270,FUN_180015270,"undefined __fastcall FUN_180015270(longlong * param_1)",false,1
+1800152ec,FUN_1800152ec,"undefined __fastcall FUN_1800152ec(longlong param_1; uint param_2)",false,2
+180015300,FUN_180015300,"longlong * __fastcall FUN_180015300(longlong param_1; uint param_2)",false,2
+180015340,FUN_180015340,"PieceInfoWriter * __fastcall FUN_180015340(PieceInfoWriter * param_1; uint param_2)",false,2
+180015380,FUN_180015380,"undefined8 __fastcall FUN_180015380(ContentObject * param_1)",false,1
+1800153e0,FUN_1800153e0,"undefined8 * __fastcall FUN_1800153e0(undefined8 * param_1; undefined8 param_2)",false,2
+180015460,FUN_180015460,"longlong * __fastcall FUN_180015460(longlong * param_1; longlong param_2; double param_3)",false,3
+180015cb0,FUN_180015cb0,"undefined8 * __fastcall FUN_180015cb0(undefined8 param_1; undefined8 * param_2)",false,2
+180015cc0,FUN_180015cc0,"undefined8 * __fastcall FUN_180015cc0(undefined8 * param_1; Unit * param_2)",false,2
+180015e20,FUN_180015e20,"undefined __fastcall FUN_180015e20(longlong param_1; GAObject * param_2)",false,2
+1800162d0,FUN_1800162d0,"undefined __fastcall FUN_1800162d0(longlong param_1; GAObject * param_2)",false,2
+180016580,FUN_180016580,"undefined __fastcall FUN_180016580(longlong param_1; double param_2; GAObject * param_3)",false,3
+180016780,FUN_180016780,"undefined __fastcall FUN_180016780(longlong param_1; double param_2; GAObject * param_3)",false,3
+180016ab0,FUN_180016ab0,"undefined __fastcall FUN_180016ab0(char * param_1; int param_2; char param_3; longlong param_4; longlong param_5; double param_6; GAObject * param_7)",false,7
+180016bf0,FUN_180016bf0,"undefined __fastcall FUN_180016bf0(Unit * param_1; ulonglong param_2; int param_3; longlong param_4; GAObject * param_5)",false,5
+180017b40,FUN_180017b40,"undefined __fastcall FUN_180017b40(longlong param_1; double param_2; GAObject * param_3)",false,3
+180017dd0,FUN_180017dd0,"undefined __fastcall FUN_180017dd0(ulonglong * param_1; ulonglong param_2)",false,2
+180017e60,FUN_180017e60,"undefined __fastcall FUN_180017e60(undefined8 param_1; void * param_2; longlong param_3)",false,3
+180017eb0,FUN_180017eb0,"longlong * __fastcall FUN_180017eb0(basic_streambuf<char;std::char_traits<char>_> * param_1; longlong * param_2)",false,2
+180018000,RowsAndColumnsCorrectedError,"undefined __thiscall RowsAndColumnsCorrectedError(void)",false,1
+180018030,~RowsAndColumnsCorrectedError,"void __thiscall ~RowsAndColumnsCorrectedError(void)",false,1
+180018050,Clone,"RowsAndColumnsCorrectedError * __thiscall Clone(void)",false,1
+1800180a0,Accept,"void __thiscall Accept(VisitorBase * param_1)",true,2
+1800180a6,Accept,"void __thiscall Accept(ConstVisitorBase * param_1)",true,2
+1800180ac,Accept,"void __thiscall Accept(VisitorBase * param_1)",true,2
+1800180b2,Accept,"void __thiscall Accept(ConstVisitorBase * param_1)",true,2
+1800180b8,Accept,"void __thiscall Accept(VisitorBase * param_1)",true,2
+1800180be,Accept,"void __thiscall Accept(ConstVisitorBase * param_1)",true,2
+1800180c4,Accept,"void __thiscall Accept(VisitorBase * param_1)",true,2
+1800180ca,Accept,"void __thiscall Accept(ConstVisitorBase * param_1)",true,2
+1800180d0,Clone,"Text * __thiscall Clone(CloneStrategy * param_1)",true,2
+1800180d6,OriginalOutlineChangedSelf,"void __thiscall OriginalOutlineChangedSelf(void)",true,1
+1800180dc,TransformationChangedSelf,"void __thiscall TransformationChangedSelf(TransformationBase<YAGL::MilliPointCoordinateSystem> * param_1; TransformationMode param_2)",true,3
+1800180e2,StrokePropertiesChangedSelf,"void __thiscall StrokePropertiesChangedSelf(void)",true,1
+1800180e8,GetBoundingBoxSelf,"RectangleBase<YAGL::MilliPointCoordinateSystem> __thiscall GetBoundingBoxSelf(BoxKind param_1; TransformationBase<YAGL::MilliPointCoordinateSystem> * param_2)",true,3
+1800180ee,DumpInfo,"pair<std::basic_string<char;std::char_traits<char>;std::allocator<char>_>;std::basic_string<char;struct_std::char_traits<char>;class_std::allocator<char>_>_> __thiscall DumpInfo(void)",true,1
+1800180f4,Clone,"Path * __thiscall Clone(CloneStrategy * param_1)",true,2
+1800180fa,IsClippingObject,"bool __thiscall IsClippingObject(void)",true,1
+180018100,OriginalOutlineChangedSelf,"void __thiscall OriginalOutlineChangedSelf(void)",true,1
+180018106,TransformationChangedSelf,"void __thiscall TransformationChangedSelf(TransformationBase<YAGL::MilliPointCoordinateSystem> * param_1; TransformationMode param_2)",true,3
+18001810c,StrokePropertiesChangedSelf,"void __thiscall StrokePropertiesChangedSelf(void)",true,1
+180018112,GetBoundingBoxSelf,"RectangleBase<YAGL::MilliPointCoordinateSystem> __thiscall GetBoundingBoxSelf(BoxKind param_1; TransformationBase<YAGL::MilliPointCoordinateSystem> * param_2)",true,3
+180018118,DumpInfo,"pair<std::basic_string<char;std::char_traits<char>;std::allocator<char>_>;std::basic_string<char;struct_std::char_traits<char>;class_std::allocator<char>_>_> __thiscall DumpInfo(void)",true,1
+18001811e,SetName,"void __thiscall SetName(basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_1)",true,2
+180018124,GetName,"basic_string<char;std::char_traits<char>;std::allocator<char>_> * __thiscall GetName(void)",true,1
+18001812a,IsClippingObject,"bool __thiscall IsClippingObject(void)",true,1
+180018130,ContentChangedSelf,"void __thiscall ContentChangedSelf(Content * param_1; Content * param_2)",true,3
+180018136,PropagateVisitorSelf,"void __thiscall PropagateVisitorSelf(ConstVisitorBase * param_1)",true,2
+18001813c,PropagateVisitorSelf,"void __thiscall PropagateVisitorSelf(VisitorBase * param_1)",true,2
+180018142,IsClippingObject,"bool __thiscall IsClippingObject(void)",true,1
+180018148,GetBoundingBoxSelf,"RectangleBase<YAGL::MilliPointCoordinateSystem> __thiscall GetBoundingBoxSelf(BoxKind param_1; TransformationBase<YAGL::MilliPointCoordinateSystem> * param_2)",true,3
+18001814e,DumpInfo,"pair<std::basic_string<char;std::char_traits<char>;std::allocator<char>_>;std::basic_string<char;struct_std::char_traits<char>;class_std::allocator<char>_>_> __thiscall DumpInfo(void)",true,1
+180018154,Clone,"TextGroup * __thiscall Clone(CloneStrategy * param_1)",true,2
+18001815a,ClippingObjectChangedSelf,"void __thiscall ClippingObjectChangedSelf(void)",true,1
+180018160,OriginalOutlineChangedSelf,"void __thiscall OriginalOutlineChangedSelf(void)",true,1
+180018166,Clone,"Group * __thiscall Clone(CloneStrategy * param_1)",true,2
+18001816c,PropagateVisitorSelf,"void __thiscall PropagateVisitorSelf(ConstVisitorBase * param_1)",true,2
+180018172,PropagateVisitorSelf,"void __thiscall PropagateVisitorSelf(VisitorBase * param_1)",true,2
+180018178,DumpInfo,"pair<std::basic_string<char;std::char_traits<char>;std::allocator<char>_>;std::basic_string<char;struct_std::char_traits<char>;class_std::allocator<char>_>_> __thiscall DumpInfo(void)",true,1
+18001817e,ContentChangedSelf,"void __thiscall ContentChangedSelf(Content * param_1; Content * param_2)",true,3
+180018184,TransformationChangedSelf,"void __thiscall TransformationChangedSelf(TransformationBase<YAGL::MilliPointCoordinateSystem> * param_1; TransformationMode param_2)",true,3
+18001818a,ClippingObjectChangedSelf,"void __thiscall ClippingObjectChangedSelf(void)",true,1
+180018190,GetBoundingBoxSelf,"RectangleBase<YAGL::MilliPointCoordinateSystem> __thiscall GetBoundingBoxSelf(BoxKind param_1; TransformationBase<YAGL::MilliPointCoordinateSystem> * param_2)",true,3
+180018196,ChildChangedSelf,"void __thiscall ChildChangedSelf(ContentObject * param_1; WhatChangedFlags param_2)",true,3
+1800181a2,PostProcessGroup,"void __thiscall PostProcessGroup(Group * param_1)",true,2
+1800181a8,PostProcessObject,"void __thiscall PostProcessObject(ContentObject * param_1)",true,2
+1800181ae,ShouldFormBeReusable,"tribool __thiscall ShouldFormBeReusable(void)",true,1
+1800181b4,GetDownsampleResolution,"optional<double> __thiscall GetDownsampleResolution(void)",true,1
+1800181de,what,"char * __thiscall what(void)",true,1
+1800181e4,GetTitle,"basic_string<wchar_t;ArtSys::Core::uni16char_traits;std::allocator<wchar_t>_> __thiscall GetTitle(void)",true,1
+1800181ea,GetDescription,"basic_string<wchar_t;ArtSys::Core::uni16char_traits;std::allocator<wchar_t>_> __thiscall GetDescription(void)",true,1
+1800181f0,GetTimeStamp,"basic_string<wchar_t;ArtSys::Core::uni16char_traits;std::allocator<wchar_t>_> __thiscall GetTimeStamp(void)",true,1
+18001824a,_Xbad_alloc,"void __cdecl _Xbad_alloc(void)",true,0
+180018250,_Xlength_error,"void __cdecl _Xlength_error(char * param_1)",true,1
+18001825c,_Xout_of_range,"void __cdecl _Xout_of_range(char * param_1)",true,1
+180018264,_Facet_Register,"void __cdecl _Facet_Register(_Facet_base * param_1)",false,1
+18001829c,_Init,"_Locimp * __cdecl _Init(bool param_1)",true,1
+1800182a2,_Getgloballocale,"_Locimp * __cdecl _Getgloballocale(void)",true,0
+1800182ae,imbue,"void __thiscall imbue(locale * param_1)",true,2
+1800182b4,sync,"int __thiscall sync(void)",true,1
+1800182ba,setbuf,"basic_streambuf<char;struct_std::char_traits<char>_> * __thiscall setbuf(char * param_1; __int64 param_2)",true,3
+1800182c0,xsputn,"__int64 __thiscall xsputn(char * param_1; __int64 param_2)",true,3
+1800182c6,xsgetn,"__int64 __thiscall xsgetn(char * param_1; __int64 param_2)",true,3
+1800182cc,uflow,"int __thiscall uflow(void)",true,1
+1800182d2,showmanyc,"__int64 __thiscall showmanyc(void)",true,1
+1800182d8,_Unlock,"void __thiscall _Unlock(void)",true,1
+1800182de,_Lock,"void __thiscall _Lock(void)",true,1
+1800182e4,`eh_vector_copy_constructor_iterator',"void __cdecl `eh_vector_copy_constructor_iterator'(void * param_1; void * param_2; __uint64 param_3; __uint64 param_4; _func_void_void_ptr_void_ptr * param_5; _func_void_void_ptr * param_6)",false,6
+180018358,`eh_vector_destructor_iterator',"void __cdecl `eh_vector_destructor_iterator'(void * param_1; __uint64 param_2; __uint64 param_3; _func_void_void_ptr * param_4)",false,4
+1800183c4,__ArrayUnwind,"void __cdecl __ArrayUnwind(void * param_1; __uint64 param_2; __uint64 param_3; _func_void_void_ptr * param_4)",false,4
+180018428,FUN_180018428,"undefined __fastcall FUN_180018428(size_t param_1)",false,1
+180018464,free,"void __cdecl free(void * _Memory)",true,1
+18001846c,thunk_FUN_180018428,"undefined __fastcall thunk_FUN_180018428(size_t param_1)",true,1
+180018474,__scrt_acquire_startup_lock,"undefined8 __fastcall __scrt_acquire_startup_lock(void)",false,0
+1800184b0,__scrt_dllmain_after_initialize_c,"undefined8 __fastcall __scrt_dllmain_after_initialize_c(void)",false,0
+1800184e4,FUN_1800184e4,"bool __fastcall FUN_1800184e4(void)",false,0
+1800184fc,FUN_1800184fc,"undefined1 __fastcall FUN_1800184fc(ConstVisitor<DocumentDimensions::Box> * param_1; Box * param_2)",false,2
+180018524,FUN_180018524,"undefined1 __fastcall FUN_180018524(ConstVisitor<DocumentDimensions::Box> * param_1; Box * param_2)",false,2
+18001853c,__scrt_dllmain_exception_filter,"undefined __fastcall __scrt_dllmain_exception_filter(undefined8 param_1; int param_2; undefined8 param_3; undefined * param_4; undefined4 param_5; undefined8 param_6)",false,6
+18001859c,__scrt_dllmain_uninitialize_c,"undefined __fastcall __scrt_dllmain_uninitialize_c(void)",false,0
+1800185cc,FUN_1800185cc,"undefined __fastcall FUN_1800185cc(undefined8 param_1; Box * param_2)",false,2
+1800185e0,FUN_1800185e0,"longlong __fastcall FUN_1800185e0(ConstVisitor<DocumentDimensions::Box> * param_1; Box * param_2)",false,2
+18001861c,FUN_18001861c,"undefined8 __fastcall FUN_18001861c(uint param_1)",false,1
+1800186a8,FUN_1800186a8,"ulonglong __fastcall FUN_1800186a8(longlong param_1)",false,1
+180018740,__scrt_release_startup_lock,"undefined __fastcall __scrt_release_startup_lock(char param_1)",false,1
+180018764,__scrt_uninitialize_crt,"undefined1 __fastcall __scrt_uninitialize_crt(ConstVisitor<DocumentDimensions::Box> * param_1; Box * param_2)",false,2
+180018790,_onexit,"_onexit_t __cdecl _onexit(_onexit_t _Func)",false,1
+1800187cc,atexit,"int __cdecl atexit(_func_5014 * param_1)",false,1
+1800187e4,_Init_thread_footer,"undefined __fastcall _Init_thread_footer(int * param_1)",false,1
+180018850,FUN_180018850,"undefined __fastcall FUN_180018850(int * param_1)",false,1
+1800188c8,__GSHandlerCheck,"undefined8 __fastcall __GSHandlerCheck(undefined8 param_1; undefined8 param_2; undefined8 param_3; longlong param_4)",false,4
+1800188e8,__GSHandlerCheckCommon,"ulonglong __fastcall __GSHandlerCheckCommon(undefined8 param_1; longlong param_2)",false,2
+180018944,FID_conflict:__GSHandlerCheck_EH,"undefined __fastcall FID_conflict:__GSHandlerCheck_EH(longlong param_1; undefined8 param_2; undefined8 param_3; longlong param_4)",false,4
+1800189e0,__security_check_cookie,"void __cdecl __security_check_cookie(uintptr_t _StackCookie)",false,1
+180018a00,FUN_180018a00,"undefined8 * __fastcall FUN_180018a00(undefined8 * param_1; ulonglong param_2)",false,2
+180018a2c,free,"void __cdecl free(void * _Memory)",true,1
+180018a50,__chkstk,"undefined __fastcall __chkstk(void)",false,0
+180018aa0,FUN_180018aa0,"ulonglong __fastcall FUN_180018aa0(ConstVisitor<DocumentDimensions::Box> * param_1; int param_2; Box * param_3)",false,3
+180018af0,FUN_180018af0,"undefined8 __fastcall FUN_180018af0(undefined8 param_1; Box * param_2)",false,2
+180018c08,FUN_180018c08,"undefined1 __fastcall FUN_180018c08(undefined8 param_1)",false,1
+180018c88,dllmain_dispatch,"int __cdecl dllmain_dispatch(HINSTANCE__ * param_1; ulong param_2; void * param_3)",false,3
+180018dbc,entry,"undefined __fastcall entry(HINSTANCE__ * param_1; ulong param_2; void * param_3)",false,3
+180018dfc,FUN_180018dfc,"undefined8 * __fastcall FUN_180018dfc(undefined8 * param_1)",false,1
+180018e1c,FUN_180018e1c,"undefined __fastcall FUN_180018e1c(void)",false,0
+180018e3c,free,"void __cdecl free(void * _Memory)",true,1
+180018e44,FUN_180018e44,"undefined8 __fastcall FUN_180018e44(void)",false,0
+180018ff0,FUN_180018ff0,"undefined8 __fastcall FUN_180018ff0(void)",false,0
+180018ff8,__scrt_is_ucrt_dll_in_use,"bool __fastcall __scrt_is_ucrt_dll_in_use(void)",false,0
+180019004,FUN_180019004,"undefined __fastcall FUN_180019004(void)",false,0
+18001900c,FUN_18001900c,"undefined __fastcall FUN_18001900c(undefined4 param_1)",false,1
+180019154,__raise_securityfailure,"undefined __fastcall __raise_securityfailure(_EXCEPTION_POINTERS * param_1)",false,1
+180019188,FUN_180019188,"undefined __fastcall FUN_180019188(void)",false,0
+18001925c,capture_previous_context,"undefined __fastcall capture_previous_context(PCONTEXT param_1)",false,1
+1800192d0,__security_init_cookie,"void __cdecl __security_init_cookie(void)",false,0
+18001937c,DllMain,"undefined8 __fastcall DllMain(HMODULE param_1; int param_2)",false,2
+1800193a0,FUN_1800193a0,"undefined __fastcall FUN_1800193a0(void)",false,0
+1800193b0,FUN_1800193b0,"undefined __fastcall FUN_1800193b0(void)",false,0
+1800193bc,FUN_1800193bc,"undefined * __fastcall FUN_1800193bc(void)",false,0
+1800193c4,FUN_1800193c4,"undefined __fastcall FUN_1800193c4(void)",false,0
+1800193e0,FUN_1800193e0,"undefined * __fastcall FUN_1800193e0(void)",false,0
+1800193e8,FUN_1800193e8,"undefined __fastcall FUN_1800193e8(void)",false,0
+180019424,FUN_180019424,"undefined __fastcall FUN_180019424(void)",false,0
+180019460,_purecall,"undefined _purecall()",true,0
+18001946c,__std_exception_copy,"undefined __std_exception_copy()",true,0
+180019472,__std_exception_destroy,"undefined __std_exception_destroy()",true,0
+180019478,_CxxThrowException,"void __stdcall _CxxThrowException(void * pExceptionObject; ThrowInfo * pThrowInfo)",true,2
+18001947e,__CxxFrameHandler4,"undefined __CxxFrameHandler4()",true,0
+180019484,__RTDynamicCast,"undefined __RTDynamicCast()",true,0
+18001948a,memcpy,"void * __cdecl memcpy(void * _Dst; void * _Src; size_t _Size)",true,3
+180019490,memmove,"void * __cdecl memmove(void * _Dst; void * _Src; size_t _Size)",true,3
+180019496,memset,"void * __cdecl memset(void * _Dst; int _Val; size_t _Size)",true,3
+18001949c,__std_type_info_compare,"undefined __std_type_info_compare()",true,0
+1800194a2,memchr,"void * __cdecl memchr(void * _Buf; int _Val; size_t _MaxCount)",true,3
+1800194a8,memcmp,"int __cdecl memcmp(void * _Buf1; void * _Buf2; size_t _Size)",true,3
+1800194b4,__current_exception,"undefined __current_exception()",true,0
+1800194ba,__current_exception_context,"undefined __current_exception_context()",true,0
+1800194c0,__std_type_info_destroy_list,"undefined __std_type_info_destroy_list()",true,0
+1800194c6,sqrt,"double __cdecl sqrt(double _X)",true,1
+1800194cc,terminate,"undefined terminate()",true,0
+1800194d2,_callnewh,"int __cdecl _callnewh(size_t _Size)",true,1
+1800194d8,malloc,"void * __cdecl malloc(size_t _Size)",true,1
+1800194de,_seh_filter_dll,"undefined _seh_filter_dll()",true,0
+1800194e4,_configure_narrow_argv,"undefined _configure_narrow_argv()",true,0
+1800194ea,_initialize_narrow_environment,"undefined _initialize_narrow_environment()",true,0
+1800194f0,_initialize_onexit_table,"undefined _initialize_onexit_table()",true,0
+1800194f6,_register_onexit_function,"undefined _register_onexit_function()",true,0
+1800194fc,_execute_onexit_table,"undefined _execute_onexit_table()",true,0
+180019502,_crt_atexit,"undefined _crt_atexit()",true,0
+180019508,_cexit,"void __cdecl _cexit(void)",true,0
+18001950e,_initterm,"undefined _initterm()",true,0
+180019514,_initterm_e,"undefined _initterm_e()",true,0
+18001951a,free,"void __cdecl free(void * _Memory)",true,1
+180019520,FUN_180019520,"undefined8 __fastcall FUN_180019520(void)",false,0
+180019540,_guard_dispatch_icall,"undefined __fastcall _guard_dispatch_icall(void)",false,0
+180019560,_guard_dispatch_icall,"undefined __fastcall _guard_dispatch_icall(void)",true,0
+180019570,FUN_180019570,"undefined __fastcall FUN_180019570(undefined8 param_1; longlong param_2)",false,2
+1800195c0,FUN_1800195c0,"undefined __fastcall FUN_1800195c0(undefined8 param_1; longlong param_2)",false,2
+180019860,FUN_180019860,"undefined __fastcall FUN_180019860(undefined8 param_1; longlong param_2)",false,2
+180019880,FUN_180019880,"undefined __fastcall FUN_180019880(undefined8 param_1; longlong param_2)",false,2
+1800198a0,FUN_1800198a0,"undefined __fastcall FUN_1800198a0(undefined8 param_1; longlong param_2)",false,2
+1800198c0,FUN_1800198c0,"undefined __fastcall FUN_1800198c0(undefined8 param_1; longlong param_2)",false,2
+1800198f0,FUN_1800198f0,"undefined __fastcall FUN_1800198f0(undefined8 param_1; longlong param_2)",false,2
+180019950,FUN_180019950,"undefined __fastcall FUN_180019950(undefined8 param_1; longlong param_2)",false,2
+180019990,FUN_180019990,"undefined __fastcall FUN_180019990(undefined8 param_1; longlong param_2)",false,2
+1800199c0,FUN_1800199c0,"undefined __fastcall FUN_1800199c0(undefined8 param_1; longlong param_2)",false,2
+180019a00,FUN_180019a00,"undefined __fastcall FUN_180019a00(undefined8 param_1; longlong param_2)",false,2
+180019a30,FUN_180019a30,"undefined __fastcall FUN_180019a30(undefined8 param_1; longlong param_2)",false,2
+180019a80,FUN_180019a80,"undefined __fastcall FUN_180019a80(undefined8 param_1; longlong param_2)",false,2
+180019ab0,FUN_180019ab0,"undefined __fastcall FUN_180019ab0(undefined8 param_1; longlong param_2)",false,2
+180019ad0,FUN_180019ad0,"undefined __fastcall FUN_180019ad0(undefined8 param_1; longlong param_2)",false,2
+180019b00,FUN_180019b00,"undefined __fastcall FUN_180019b00(undefined8 param_1; longlong param_2)",false,2
+180019b40,FUN_180019b40,"undefined8 __fastcall FUN_180019b40(undefined8 param_1; longlong param_2)",false,2
+180019ba0,FUN_180019ba0,"undefined __fastcall FUN_180019ba0(undefined8 param_1; longlong param_2)",false,2
+180019c80,FUN_180019c80,"undefined __fastcall FUN_180019c80(undefined8 param_1; longlong param_2)",false,2
+180019ca0,FUN_180019ca0,"undefined __fastcall FUN_180019ca0(undefined8 param_1; longlong param_2)",false,2
+180019d10,FUN_180019d10,"undefined __fastcall FUN_180019d10(undefined8 param_1; longlong param_2)",false,2
+180019e00,FUN_180019e00,"undefined __fastcall FUN_180019e00(undefined8 param_1; longlong param_2)",false,2
+180019e30,FUN_180019e30,"undefined __fastcall FUN_180019e30(undefined8 param_1; longlong param_2)",false,2
+180019e60,FUN_180019e60,"undefined __fastcall FUN_180019e60(undefined8 param_1; longlong param_2)",false,2
+180019ea0,FUN_180019ea0,"undefined __fastcall FUN_180019ea0(undefined8 param_1; longlong param_2)",false,2
+180019ee0,FUN_180019ee0,"undefined __fastcall FUN_180019ee0(undefined8 param_1; longlong param_2)",false,2
+18001a040,FUN_18001a040,"undefined __fastcall FUN_18001a040(undefined8 param_1; longlong param_2)",false,2
+18001a070,FUN_18001a070,"undefined8 __fastcall FUN_18001a070(void)",false,0
+18001a290,FUN_18001a290,"undefined __fastcall FUN_18001a290(undefined8 param_1; longlong param_2)",false,2
+18001a2f0,FUN_18001a2f0,"undefined __fastcall FUN_18001a2f0(undefined8 param_1; longlong param_2)",false,2
+18001a330,FUN_18001a330,"undefined __fastcall FUN_18001a330(undefined8 param_1; longlong param_2)",false,2
+18001a440,FUN_18001a440,"undefined8 __fastcall FUN_18001a440(void)",false,0
+18001a460,FUN_18001a460,"undefined __fastcall FUN_18001a460(undefined8 param_1; longlong param_2)",false,2
+18001a480,FUN_18001a480,"undefined __fastcall FUN_18001a480(undefined8 param_1; longlong param_2)",false,2
+18001a590,FUN_18001a590,"undefined __fastcall FUN_18001a590(undefined8 param_1; longlong param_2)",false,2
+18001a670,FUN_18001a670,"undefined __fastcall FUN_18001a670(undefined8 param_1; longlong param_2)",false,2
+18001a6e0,FUN_18001a6e0,"undefined __fastcall FUN_18001a6e0(undefined8 param_1; longlong param_2)",false,2
+18001a7b0,FUN_18001a7b0,"undefined __fastcall FUN_18001a7b0(undefined8 param_1; longlong param_2)",false,2
+18001a810,FUN_18001a810,"undefined __fastcall FUN_18001a810(undefined8 param_1; longlong param_2)",false,2
+18001a840,FUN_18001a840,"undefined __fastcall FUN_18001a840(undefined8 param_1; longlong param_2)",false,2
+18001a880,FUN_18001a880,"undefined __fastcall FUN_18001a880(undefined8 param_1; longlong param_2)",false,2
+18001a8d0,FUN_18001a8d0,"undefined __fastcall FUN_18001a8d0(undefined8 param_1; longlong param_2)",false,2
+18001a920,FUN_18001a920,"undefined __fastcall FUN_18001a920(undefined8 param_1; longlong param_2)",false,2
+18001a990,FUN_18001a990,"undefined __fastcall FUN_18001a990(undefined8 param_1; longlong param_2)",false,2
+18001a9c0,FUN_18001a9c0,"undefined __fastcall FUN_18001a9c0(undefined8 param_1; longlong param_2)",false,2
+18001a9f0,FUN_18001a9f0,"undefined __fastcall FUN_18001a9f0(undefined8 param_1; longlong param_2)",false,2
+18001aae0,FUN_18001aae0,"undefined __fastcall FUN_18001aae0(undefined8 param_1; longlong param_2)",false,2
+18001ace0,FUN_18001ace0,"undefined __fastcall FUN_18001ace0(undefined8 param_1; longlong param_2)",false,2
+18001ad10,FUN_18001ad10,"undefined __fastcall FUN_18001ad10(undefined8 param_1; longlong param_2)",false,2
+18001ae70,FUN_18001ae70,"undefined __fastcall FUN_18001ae70(undefined8 param_1; longlong param_2)",false,2
+18001ae96,FUN_18001ae96,"undefined __fastcall FUN_18001ae96(undefined8 param_1; longlong param_2)",false,2
+18001aec5,FUN_18001aec5,"undefined __fastcall FUN_18001aec5(undefined8 param_1; longlong param_2)",false,2
+18001aef1,FUN_18001aef1,"undefined4 __fastcall FUN_18001aef1(undefined8 param_1; longlong param_2)",false,2
+18001af50,FUN_18001af50,"bool __fastcall FUN_18001af50(undefined8 * param_1)",false,1
+18001af68,FUN_18001af68,"undefined __fastcall FUN_18001af68(undefined8 param_1; longlong param_2)",false,2
+18001af7f,FUN_18001af7f,"undefined __fastcall FUN_18001af7f(undefined8 param_1; longlong param_2)",false,2
+18001af98,FUN_18001af98,"undefined __fastcall FUN_18001af98(undefined8 param_1; Box * param_2)",false,2
+18001afac,FUN_18001afac,"undefined __fastcall FUN_18001afac(undefined8 * param_1; longlong param_2)",false,2
+18001b06c,~_Fac_tidy_reg_t,"void __thiscall ~_Fac_tidy_reg_t(void)",false,1

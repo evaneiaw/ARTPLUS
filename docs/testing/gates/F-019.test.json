@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T22:37:39-03:00",
+  "feature": "F-019",
+  "test_name": "BarcodeF019Tests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-019.xml --output-on-failure -R ^BarcodeF019Tests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-019.xml",
+  "xml_sha256": "E3F4B0B6203D8045846C0F47A3A2C225559E09C0A64C635341C1AD8D9BF2D03C",
+  "log_path": "docs/testing/gates/logs/test-F-019-20261201-223739-398.log",
+  "tests": [
+    {
+      "name": "BarcodeF019Tests",
+      "status": "passed",
+      "time": 0.049
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

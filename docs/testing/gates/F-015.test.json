@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T22:37:39-03:00",
+  "feature": "F-015",
+  "test_name": "F015ActionListTests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-015.xml --output-on-failure -R ^F015ActionListTests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-015.xml",
+  "xml_sha256": "276A21931C336A254D648E2B719304F6E568C347F3AA625BCEF3520D3F8ABD84",
+  "log_path": "docs/testing/gates/logs/test-F-015-20261201-223738-838.log",
+  "tests": [
+    {
+      "name": "F015ActionListTests",
+      "status": "passed",
+      "time": 0.083
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

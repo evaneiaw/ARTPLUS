@@ -1,0 +1,12 @@
+F-014:
+  modules:
+    - ArtPro.exe
+  toolbar:
+    - name: Marks
+      type: panel
+  panel:
+    - name: Marks
+  uiconfig:
+    - UIConfig::MarksPanel
+  shortcut:
+    - ArtProActionRegistry::addAction("trimMark", "Trim Mark", "Ctrl+Shift+M")

@@ -1,0 +1,289 @@
+INFO  Using log config file: jar:file:/H:/Desktop/ArtPlus/tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1369 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 59 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 118 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3148 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_analysis
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: H:\Desktop\ArtPlus\tools\ghidra_projects\ArtProBarcodes_v240 (HeadlessAnalyzer)  
+INFO  Creating project: H:\Desktop\ArtPlus\tools\ghidra_projects\ArtProBarcodes_v240 (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: H:\Desktop\ArtPlus\tools\ghidra_projects\ArtProBarcodes_v240 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\Windows\SysWOW64, C:\Program Files\Eclipse Adoptium\jdk-25.0.5.8-hotspot\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Program Files\Microsoft\jdk-25.0.5.102-hotspot\bin, C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin, C:\Python314\Scripts\, C:\Python314\, C:\Program Files (x86)\Common Files\Oracle\Java\java8path, C:\Program Files (x86)\Common Files\Oracle\Java\javapath, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\ProgramData\chocolatey\bin, C:\Program Files\dotnet\, C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\, C:\Esko\Artios\Common\Program\, C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Users\Evanei\.local\bin, C:\Program Files\Topaz Labs LLC\Topaz Gigapixel AI\bin\, C:\Program Files\nodejs\, C:\Program Files\GTK3-Runtime Win64\bin, C:\Program Files\Git\cmd, C:\Program Files\GitHub CLI\, C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\, C:\Users\Evanei\.cargo\bin, C:\Users\Evanei\AppData\Local\Programs\Python\Python312\Scripts\, C:\Users\Evanei\AppData\Local\Programs\Python\Python312\, C:\Users\Evanei\AppData\Local\Microsoft\WindowsApps, C:\Users\Evanei\AppData\Local\Programs\Microsoft VS Code\bin, C:\Program Files\Azure Data Studio\bin, C:\Users\Evanei\AppData\Local\Python\bin, C:\Users\Evanei\AppData\Roaming\npm, C:\Program Files\Tesseract-OCR, C:\Users\Evanei\AppData\Local\Programs\Antigravity\bin, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\DenoLand.Deno_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-N-124716-g054dffd133-win64-gpl\bin, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Evanei\AppData\Local\Programs\Antigravity IDE\bin, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\x64dbg.x64dbg_Microsoft.Winget.Source_8wekyb3d8bbwe\release, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\hasherezade.PE-bear_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\cmake-4.4.4-windows-x86_64\bin, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\Microsoft.Sysinternals.Suite_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\Evanei\.dotnet\tools, C:\RE-Tools\bin, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Links, C:\Users\Evanei\AppData\Local\Programs\Ollama, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.MSVCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin, C:\Users\Evanei\AppData\Local\Microsoft\WinGet\Packages\horsicq.DIE-engine_Microsoft.Winget.Source_8wekyb3d8bbwe] (ProgramLoader)  
+INFO  TLS callbacks at 180063b70 (TLSDirectory)  
+INFO  TLS callbacks at 18001e338 (TLSDirectory)  
+INFO  TLS callbacks at 1800c75a0 (TLSDirectory)  
+INFO  TLS callbacks at 180222e78 (TLSDirectory)  
+INFO  TLS callbacks at 18009aca0 (TLSDirectory)  
+INFO  TLS callbacks at 18000e450 (TLSDirectory)  
+INFO  TLS callbacks at 18002f660 (TLSDirectory)  
+INFO  TLS callbacks at 1800926c0 (TLSDirectory)  
+INFO  Additional info:
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll?MD5=bf344d3ff8239109a86b2268179bad61...
+------------------------------------------------
+
+Searching 49 paths for library API-MS-WIN-CRT-CONVERT-L1-1-0.DLL...
+Loading file:///C:/Program Files/Eclipse Adoptium/jdk-25.0.5.8-hotspot/bin/api-ms-win-crt-convert-l1-1-0.dll?MD5=3560176d0cdbe2f5d33f543348e0a027...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-convert-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library API-MS-WIN-CRT-HEAP-L1-1-0.DLL...
+Loading file:///C:/Program Files/Eclipse Adoptium/jdk-25.0.5.8-hotspot/bin/api-ms-win-crt-heap-l1-1-0.dll?MD5=527bbbfded529ea77ee798d94ce0f243...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-heap-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library API-MS-WIN-CRT-MATH-L1-1-0.DLL...
+Loading file:///C:/Program Files/Eclipse Adoptium/jdk-25.0.5.8-hotspot/bin/api-ms-win-crt-math-l1-1-0.dll?MD5=aa9624cb27cc50a3fbbd3b223a617b1c...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-math-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL...
+Loading file:///C:/Program Files/Eclipse Adoptium/jdk-25.0.5.8-hotspot/bin/api-ms-win-crt-runtime-l1-1-0.dll?MD5=bbaa58e9e1abdf7d8c4c69652d29d789...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-runtime-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library API-MS-WIN-CRT-STDIO-L1-1-0.DLL...
+Loading file:///C:/Program Files/Eclipse Adoptium/jdk-25.0.5.8-hotspot/bin/api-ms-win-crt-stdio-l1-1-0.dll?MD5=ef37235fc43157a4c93241d5e49e304b...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-stdio-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library API-MS-WIN-CRT-STRING-L1-1-0.DLL...
+Loading file:///C:/Program Files/Eclipse Adoptium/jdk-25.0.5.8-hotspot/bin/api-ms-win-crt-string-l1-1-0.dll?MD5=639b1fb35cb61ba633eb1791b750631f...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-string-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library ARTDB.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtDB.dll?MD5=aa1b529db6701b1f7538cff3d7b5475e...
+Created exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\artdb.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library ARTGENLIB.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtGenLib.dll?MD5=52fee5c93ade70a73db44e9aaee53f86...
+Created exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\artgenlib.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library ARTPROCORE.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProCore.dll?MD5=0bd470978deebddc93afb61f119525a0...
+Created exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\artprocore.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library ARTPROKERNEL_PROCESSORLIB.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProKernel_ProcessorLib.dll?MD5=c24749fd5768c3c5e0157e5783f3a80c...
+Created exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\artprokernel_processorlib.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library ARTSYS.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtSys.dll?MD5=e119032fe31d3f2533aca49e4b9aeae4...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\artsys.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library ARTSYSOLD.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtSysOld.dll?MD5=b480ba79fabced33176d7dfc35db26bf...
+Created exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\artsysold.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library ARTXML.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtXml.dll?MD5=eab884d0dfed6bd6f55089dfa801cd5e...
+Created exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\artxml.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library EGXMPLIB.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/EGXMPlib.dll?MD5=b3d526a81a30795185dc0379016ef86e...
+Created exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\egxmplib.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library KERNEL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/kernel32.dll
+Loading file:///C:/Windows/System32/kernel32.dll?MD5=0cf0388a82223280dc0760c81e806763...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library MSVCP140.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/msvcp140.dll?MD5=f75be9f1568fd480c91a55305836e692...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcp140.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library VCRUNTIME140.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/vcruntime140.dll?MD5=919962c9ca882670997ae00a720c3716...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library VCRUNTIME140_1.DLL...
+Loading file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/vcruntime140_1.dll?MD5=158fefaa4ddf16ea12b352ad5ae11b06...
+Using existing exports file: C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140_1.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying cached symbols from ARTPROKERNEL_PROCESSORLIB.DLL
+Applying cached symbols from ARTPROCORE.DLL
+Applying cached symbols from ARTXML.DLL
+Applying cached symbols from EGXMPLIB.DLL
+Applying cached symbols from ARTGENLIB.DLL
+Applying cached symbols from ARTSYSOLD.DLL
+Applying cached symbols from ARTDB.DLL
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\artsys.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\kernel32.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcp140.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140_1.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-runtime-l1-1-0.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-stdio-l1-1-0.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-string-l1-1-0.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-convert-l1-1-0.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-math-l1-1-0.exports
+Applying C:\Users\Evanei\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-heap-l1-1-0.exports
+Linking the External Programs of 'ArtProBarcodes.dll' to imported libraries...
+  [ARTPROKERNEL_PROCESSORLIB.DLL] -> not found in project
+  [ARTPROCORE.DLL] -> not found in project
+  [ARTXML.DLL] -> not found in project
+  [EGXMPLIB.DLL] -> not found in project
+  [ARTGENLIB.DLL] -> not found in project
+  [ARTSYSOLD.DLL] -> not found in project
+  [ARTDB.DLL] -> not found in project
+  [ARTSYS.DLL] -> not found in project
+  [KERNEL32.DLL] -> not found in project
+  [MSVCP140.DLL] -> not found in project
+  [VCRUNTIME140.DLL] -> not found in project
+  [VCRUNTIME140_1.DLL] -> not found in project
+  [API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-STDIO-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-STRING-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-CONVERT-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-MATH-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-HEAP-L1-1-0.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: H:\Desktop\ArtPlus\tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  hit non-returning function, restarting decompiler switch analyzer later (DecompilerSwitchAnalyzer)  
+WARN  Decompiling 180029590: Unable to read bytes at ram:181010100 (DecompileCallback)  
+WARN  Decompiling 180029590, pcode error at 18000000c: Unable to resolve constructor at 18000000c (DecompileCallback)  
+INFO  Packed database cache: C:\Users\Evanei\AppData\Local\ghidra\packed-db-cache (PackedDatabaseCache)  
+INFO  Unprocessed TypeDescriptor: int (__cdecl *)(class ArtProCore::Event const & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (__cdecl *)(class ArtProCore::Event const & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: struct XMPlBarcode (__cdecl *)(class ArtProCore::Creator const & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: struct XMPlBarcode (__cdecl *)(class ArtProCore::Creator const & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void (__cdecl *)(struct jobstr & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void (__cdecl *)(struct jobstr & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (__cdecl *)(class std::basic_string<char,std::char_traits<char>,std::allocator<char> > const & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (__cdecl *)(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void (__cdecl *)(int) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void (__cdecl *)(int) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (__cdecl *)(struct jobstr const * __ptr64,class std::list<ArtDB::Object * __ptr64,std::allocator<ArtDB::Object * __ptr64> > & __ptr64,class std::list<std::pair<ArtDB::Object * __ptr64,ArtDB::Object * __ptr64>,std::allocator<std::pair<ArtDB::Object * __ptr64,ArtDB::Object * __ptr64> > > & __ptr64) (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: int (__cdecl *)(struct jobstr const * __ptr64,class std::list<class ArtDB::Object * __ptr64,class std::allocator<class ArtDB::Object * __ptr64> > & __ptr64,class std::list<struct std::pair<class ArtDB::Object * __ptr64,class ArtDB::Object * __ptr64>,class std::allocator<struct std::pair<class ArtDB::Object * __ptr64,class ArtDB::Object * __ptr64> > > & __ptr64) (TypeDescriptorModel)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 180029590: Unable to read bytes at ram:181010100 (DecompileCallback)  
+WARN  Decompiling 180029590, pcode error at 18000000c: Unable to resolve constructor at 18000000c (DecompileCallback)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.877 secs
+    Apply Data Archives                        0.172 secs
+    Call Convention ID                         0.063 secs
+    Call-Fixup Installer                       0.463 secs
+    Create Address Tables                      0.482 secs
+    Create Address Tables - One Time           0.361 secs
+    Create Function                            0.122 secs
+    DWARF                                      0.003 secs
+    Data Reference                             0.465 secs
+    Decompiler Parameter ID                    7.970 secs
+    Decompiler Switch Analysis                 4.107 secs
+    Decompiler Switch Analysis - One Time      4.545 secs
+    Demangler Microsoft                        2.234 secs
+    Disassemble Entry Points                   2.834 secs
+    Disassemble Entry Points - One Time        0.011 secs
+    Embedded Media                             0.012 secs
+    External Entry References                  0.016 secs
+    Function ID                                1.752 secs
+    Function Start Search                      0.041 secs
+    Non-Returning Functions - Discovered       0.538 secs
+    Non-Returning Functions - Known            0.011 secs
+    PDB Universal                              0.002 secs
+    Reference                                  0.464 secs
+    Scalar Operand References                  1.189 secs
+    Shared Return Calls                        0.260 secs
+    Source Language Support                    0.002 secs
+    Stack                                      3.490 secs
+    Subroutine References                      0.096 secs
+    Subroutine References - One Time           0.054 secs
+    Variadic Function Signature Override       0.369 secs
+    Windows x86 PE Exception Handling          0.013 secs
+    Windows x86 PE RTTI Analyzer               5.397 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.014 secs
+    WindowsResourceReference                   1.006 secs
+    x86 Constant Reference Analyzer            4.620 secs
+-----------------------------------------------------
+     Total Time   44 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ExportBinInventory.java 'H:/Desktop/ArtPlus/rag/evidence/F-019/ghidra/_raw/ArtProBarcodes'  (HeadlessAnalyzer)  
+INFO  SCRIPT: H:\Desktop\ArtPlus\tools\ghidra_analysis\ExportBinInventory.java (HeadlessAnalyzer)  
+INFO  ExportBinInventory.java> ExportBinInventory -> H:\Desktop\ArtPlus\rag\evidence\F-019\ghidra\_raw\ArtProBarcodes (GhidraScript)  
+INFO  ExportBinInventory.java> info written (GhidraScript)  
+INFO  ExportBinInventory.java> functions=1562 (GhidraScript)  
+INFO  ExportBinInventory.java> externals=328 (GhidraScript)  
+INFO  ExportBinInventory.java> rtti_like=1072 (GhidraScript)  
+INFO  ExportBinInventory.java> strings=2581 keyword_string_xrefs=619 (GhidraScript)  
+INFO  ExportBinInventory.java> DONE ArtProBarcodes.dll (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/ArtProBarcodes.dll (HeadlessAnalyzer)  
+INFO  /ArtProBarcodes.dll: file created (Evanei) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /ArtProBarcodes.dll (ArtProBarcodes_v240:/ArtProBarcodes.dll) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

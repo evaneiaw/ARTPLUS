@@ -1,0 +1,21 @@
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.2 .8 .1 0 k
+n 50 700 150 80 re f*
+.9 .1 .9 0 K
+3 w
+n 50 650 m 120 700 200 600 280 650 c
+S
+/PANTONE#20485#20C cs 1 scn
+n 50 500 100 60 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 50 480 Tm (Spot: PANTONE 485 C) Tj T* ET
+[6 4] 0 d
+0 .5 0 RG
+2 w
+n 50 450 m 350 450 l S
+[] 0 d
+.1 .1 .8 0 k
+n 400 600 m 480 750 l 560 600 l h
+B*
+ 

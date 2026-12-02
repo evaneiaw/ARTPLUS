@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-30T20:27:36-03:00",
+  "feature": "F-012",
+  "test_name": "DocumentEditF012Tests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-012.xml --output-on-failure -R ^DocumentEditF012Tests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-012.xml",
+  "xml_sha256": "A5A164FB52F6C4A74882A92437DCFCB82F593B2B82AC3B8AE323DCDF86D199AB",
+  "log_path": "docs/testing/gates/logs/test-F-012-20261130-202735-908.log",
+  "tests": [
+    {
+      "name": "DocumentEditF012Tests",
+      "status": "passed",
+      "time": 0.093
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

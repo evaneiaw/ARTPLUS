@@ -1,0 +1,1563 @@
+Address,Name,Signature,IsThunk,ParamCount
+180001010,FUN_180001010,"undefined __fastcall FUN_180001010(void)",false,0
+180001030,FUN_180001030,"undefined __fastcall FUN_180001030(void)",false,0
+180001ba0,FUN_180001ba0,"undefined __fastcall FUN_180001ba0(void)",false,0
+1800021d0,FUN_1800021d0,"undefined __fastcall FUN_1800021d0(void)",false,0
+180002810,FUN_180002810,"undefined8 * __fastcall FUN_180002810(undefined8 * param_1; void * param_2; undefined8 * param_3)",false,3
+180002960,FUN_180002960,"undefined __fastcall FUN_180002960(undefined8 * param_1; void * param_2; size_t param_3)",false,3
+180002a70,FUN_180002a70,"undefined __fastcall FUN_180002a70(undefined8 * param_1; void * param_2; ulonglong param_3)",false,3
+180002ba0,FUN_180002ba0,"undefined8 * __fastcall FUN_180002ba0(longlong * param_1; void * param_2; undefined8 * param_3)",false,3
+180002e20,FUN_180002e20,"undefined8 * __fastcall FUN_180002e20(undefined8 * param_1; undefined8 * param_2)",false,2
+180002f40,FUN_180002f40,"undefined8 * __fastcall FUN_180002f40(undefined8 * param_1; longlong param_2)",false,2
+180002f80,FUN_180002f80,"undefined8 * __fastcall FUN_180002f80(undefined8 * param_1; longlong param_2)",false,2
+180002fc0,FUN_180002fc0,"undefined8 * __fastcall FUN_180002fc0(undefined8 * param_1)",false,1
+180002ff0,bar128Typ,"undefined __thiscall bar128Typ(bar128Typ * param_1)",false,2
+180003030,bar128Typ,"undefined __thiscall bar128Typ(void)",false,1
+180003050,barCode,"undefined __thiscall barCode(barCode * param_1)",false,2
+180003060,barCreator,"undefined __thiscall barCreator(jobstr * param_1; BarID param_2; bool param_3)",false,4
+1800030d0,barData,"undefined __thiscall barData(barData * param_1)",false,2
+1800030f0,barData,"undefined __thiscall barData(void)",false,1
+180003110,barGS1DataBarExpandedStackedType,"undefined __thiscall barGS1DataBarExpandedStackedType(barGS1DataBarExpandedStackedType * param_1)",false,2
+1800031a0,barGS1DataBarExpandedStackedType,"undefined __thiscall barGS1DataBarExpandedStackedType(barGS1DataBarExpandedStackedType * param_1)",false,2
+180003210,barGS1DataBarExpandedStackedType,"undefined __thiscall barGS1DataBarExpandedStackedType(void)",false,1
+180003240,barGS1DataBarExpandedType,"undefined __thiscall barGS1DataBarExpandedType(barGS1DataBarExpandedType * param_1)",false,2
+1800032c0,barGS1DataBarExpandedType,"undefined __thiscall barGS1DataBarExpandedType(barGS1DataBarExpandedType * param_1)",false,2
+180003320,barGS1DataBarExpandedType,"undefined __thiscall barGS1DataBarExpandedType(void)",false,1
+1800033b0,barGS1_128Typ,"undefined __thiscall barGS1_128Typ(barGS1_128Typ * param_1)",false,2
+180003440,barGS1_128Typ,"undefined __thiscall barGS1_128Typ(void)",false,1
+180003460,barapbTyp,"undefined __thiscall barapbTyp(barapbTyp * param_1)",false,2
+180003490,barapbTyp,"undefined __thiscall barapbTyp(void)",false,1
+1800034b0,barartTyp,"undefined __thiscall barartTyp(barartTyp * param_1)",false,2
+1800034f0,barartTyp,"undefined __thiscall barartTyp(void)",false,1
+180003510,barcip39Typ,"undefined __thiscall barcip39Typ(barcip39Typ * param_1)",false,2
+180003530,barcip39Typ,"undefined __thiscall barcip39Typ(void)",false,1
+180003550,barcleTyp,"undefined __thiscall barcleTyp(barcleTyp * param_1)",false,2
+180003580,barcleTyp,"undefined __thiscall barcleTyp(void)",false,1
+1800035a0,barcod32Typ,"undefined __thiscall barcod32Typ(barcod32Typ * param_1)",false,2
+1800035e0,barcod32Typ,"undefined __thiscall barcod32Typ(void)",false,1
+180003600,barcod39Typ,"undefined __thiscall barcod39Typ(barcod39Typ * param_1)",false,2
+180003630,barcod39Typ,"undefined __thiscall barcod39Typ(void)",false,1
+180003650,barcodabarTyp,"undefined __thiscall barcodabarTyp(barcodabarTyp * param_1)",false,2
+1800036a0,barcodabarTyp,"undefined __thiscall barcodabarTyp(void)",false,1
+1800036c0,barcoupTyp,"undefined __thiscall barcoupTyp(barcoupTyp * param_1)",false,2
+180003960,barcoupTyp,"undefined __thiscall barcoupTyp(barcoupTyp * param_1)",false,2
+180003b00,barcoupTyp,"undefined __thiscall barcoupTyp(void)",false,1
+180003c90,barean13Typ,"undefined __thiscall barean13Typ(barean13Typ * param_1)",false,2
+180003cb0,barean13Typ,"undefined __thiscall barean13Typ(void)",false,1
+180003cd0,barean8Typ,"undefined __thiscall barean8Typ(barean8Typ * param_1)",false,2
+180003cf0,barean8Typ,"undefined __thiscall barean8Typ(void)",false,1
+180003d10,barebeTyp,"undefined __thiscall barebeTyp(barebeTyp * param_1)",false,2
+180003d40,barebeTyp,"undefined __thiscall barebeTyp(void)",false,1
+180003d60,baritf14Typ,"undefined __thiscall baritf14Typ(baritf14Typ * param_1)",false,2
+180003d90,baritf14Typ,"undefined __thiscall baritf14Typ(void)",false,1
+180003db0,baritf16Typ,"undefined __thiscall baritf16Typ(baritf16Typ * param_1)",false,2
+180003dd0,baritf16Typ,"undefined __thiscall baritf16Typ(void)",false,1
+180003df0,baritfTyp,"undefined __thiscall baritfTyp(baritfTyp * param_1)",false,2
+180003e20,baritfTyp,"undefined __thiscall baritfTyp(void)",false,1
+180003e40,barlaeTyp,"undefined __thiscall barlaeTyp(barlaeTyp * param_1)",false,2
+180003e70,barlaeTyp,"undefined __thiscall barlaeTyp(void)",false,1
+180003e90,barmsiTyp,"undefined __thiscall barmsiTyp(barmsiTyp * param_1)",false,2
+180003eb0,barmsiTyp,"undefined __thiscall barmsiTyp(void)",false,1
+180003ed0,barnewapbTyp,"undefined __thiscall barnewapbTyp(barnewapbTyp * param_1)",false,2
+180003f10,barnewapbTyp,"undefined __thiscall barnewapbTyp(void)",false,1
+180003f30,barnewmsiTyp,"undefined __thiscall barnewmsiTyp(barnewmsiTyp * param_1)",false,2
+180003f50,barnewmsiTyp,"undefined __thiscall barnewmsiTyp(void)",false,1
+180003f70,barnewpleTyp,"undefined __thiscall barnewpleTyp(barnewpleTyp * param_1)",false,2
+180003fa0,barnewpleTyp,"undefined __thiscall barnewpleTyp(void)",false,1
+180003fc0,barpleTyp,"undefined __thiscall barpleTyp(barpleTyp * param_1)",false,2
+180003ff0,barpleTyp,"undefined __thiscall barpleTyp(void)",false,1
+180004010,barpzn8Typ,"undefined __thiscall barpzn8Typ(barpzn8Typ * param_1)",false,2
+180004030,barpzn8Typ,"undefined __thiscall barpzn8Typ(void)",false,1
+180004050,barpznTyp,"undefined __thiscall barpznTyp(barpznTyp * param_1)",false,2
+180004070,barpznTyp,"undefined __thiscall barpznTyp(void)",false,1
+180004090,barrss14Typ,"undefined __thiscall barrss14Typ(barrss14Typ * param_1)",false,2
+1800040c0,barrss14Typ,"undefined __thiscall barrss14Typ(void)",false,1
+1800040e0,barrssltdTyp,"undefined __thiscall barrssltdTyp(barrssltdTyp * param_1)",false,2
+180004100,barrssltdTyp,"undefined __thiscall barrssltdTyp(void)",false,1
+180004120,barsicTyp,"undefined __thiscall barsicTyp(barsicTyp * param_1)",false,2
+180004160,barsicTyp,"undefined __thiscall barsicTyp(void)",false,1
+180004180,barupcaTyp,"undefined __thiscall barupcaTyp(barupcaTyp * param_1)",false,2
+1800041a0,barupcaTyp,"undefined __thiscall barupcaTyp(void)",false,1
+1800041c0,barupceTyp,"undefined __thiscall barupceTyp(barupceTyp * param_1)",false,2
+1800041e0,barupceTyp,"undefined __thiscall barupceTyp(void)",false,1
+180004200,crebar128,"undefined __thiscall crebar128(crebar128 * param_1)",false,2
+180004260,crebar128,"undefined __thiscall crebar128(void)",false,1
+180004290,crebarGS1_128,"undefined __thiscall crebarGS1_128(crebarGS1_128 * param_1)",false,2
+1800043d0,crebarGS1_128,"undefined __thiscall crebarGS1_128(void)",false,1
+180004450,crebarapb,"undefined __thiscall crebarapb(crebarapb * param_1)",false,2
+1800044c0,crebarapb,"undefined __thiscall crebarapb(void)",false,1
+1800044f0,crebarart,"undefined __thiscall crebarart(crebarart * param_1)",false,2
+180004570,crebarart,"undefined __thiscall crebarart(void)",false,1
+1800045a0,crebarcip39,"undefined __thiscall crebarcip39(crebarcip39 * param_1)",false,2
+180004610,crebarcip39,"undefined __thiscall crebarcip39(void)",false,1
+180004640,crebarcle,"undefined __thiscall crebarcle(crebarcle * param_1)",false,2
+1800046b0,crebarcle,"undefined __thiscall crebarcle(void)",false,1
+1800046e0,crebarcod128,"undefined __thiscall crebarcod128(crebarcod128 * param_1)",false,2
+1800047d0,crebarcod128,"undefined __thiscall crebarcod128(void)",false,1
+180004850,crebarcod32,"undefined __thiscall crebarcod32(crebarcod32 * param_1)",false,2
+1800048d0,crebarcod32,"undefined __thiscall crebarcod32(void)",false,1
+180004900,crebarcod39,"undefined __thiscall crebarcod39(crebarcod39 * param_1)",false,2
+180004990,crebarcod39,"undefined __thiscall crebarcod39(void)",false,1
+1800049d0,crebarcodabar,"undefined __thiscall crebarcodabar(crebarcodabar * param_1)",false,2
+180004aa0,crebarcodabar,"undefined __thiscall crebarcodabar(void)",false,1
+180004ad0,crebarcoup,"undefined __thiscall crebarcoup(crebarcoup * param_1)",false,2
+180004b80,crebarcoup,"undefined __thiscall crebarcoup(crebarcoup * param_1)",false,2
+180004c30,crebarcoup,"undefined __thiscall crebarcoup(void)",false,1
+180004c80,crebarean13,"undefined __thiscall crebarean13(crebarean13 * param_1)",false,2
+180004d10,crebarean8,"undefined __thiscall crebarean8(crebarean8 * param_1)",false,2
+180004d90,crebarebe,"undefined __thiscall crebarebe(crebarebe * param_1)",false,2
+180004e00,crebarebe,"undefined __thiscall crebarebe(void)",false,1
+180004e40,crebaritf14,"undefined __thiscall crebaritf14(crebaritf14 * param_1)",false,2
+180004ec0,crebaritf14,"undefined __thiscall crebaritf14(void)",false,1
+180004f00,crebaritf16,"undefined __thiscall crebaritf16(crebaritf16 * param_1)",false,2
+180004f70,crebaritf16,"undefined __thiscall crebaritf16(void)",false,1
+180004fb0,crebaritf,"undefined __thiscall crebaritf(crebaritf * param_1)",false,2
+180005030,crebaritf,"undefined __thiscall crebaritf(void)",false,1
+180005060,crebarlae,"undefined __thiscall crebarlae(crebarlae * param_1)",false,2
+1800050f0,crebarlae,"undefined __thiscall crebarlae(void)",false,1
+180005130,crebarmsi,"undefined __thiscall crebarmsi(crebarmsi * param_1)",false,2
+180005190,crebarmsi,"undefined __thiscall crebarmsi(void)",false,1
+1800051c0,crebarnewapb,"undefined __thiscall crebarnewapb(crebarnewapb * param_1)",false,2
+180005240,crebarnewapb,"undefined __thiscall crebarnewapb(void)",false,1
+180005270,crebarnewmsi,"undefined __thiscall crebarnewmsi(crebarnewmsi * param_1)",false,2
+1800052d0,crebarnewmsi,"undefined __thiscall crebarnewmsi(void)",false,1
+180005300,crebarnewple,"undefined __thiscall crebarnewple(crebarnewple * param_1)",false,2
+180005370,crebarnewple,"undefined __thiscall crebarnewple(void)",false,1
+1800053a0,crebarple,"undefined __thiscall crebarple(crebarple * param_1)",false,2
+180005410,crebarple,"undefined __thiscall crebarple(void)",false,1
+180005440,crebarpzn8,"undefined __thiscall crebarpzn8(crebarpzn8 * param_1)",false,2
+1800054b0,crebarpzn8,"undefined __thiscall crebarpzn8(void)",false,1
+1800054e0,crebarpzn,"undefined __thiscall crebarpzn(crebarpzn * param_1)",false,2
+180005540,crebarpzn,"undefined __thiscall crebarpzn(void)",false,1
+180005570,crebarrss14,"undefined __thiscall crebarrss14(crebarrss14 * param_1)",false,2
+1800055c0,crebarrss14,"undefined __thiscall crebarrss14(void)",false,1
+1800055f0,crebarrssltd,"undefined __thiscall crebarrssltd(crebarrssltd * param_1)",false,2
+180005640,crebarrssltd,"undefined __thiscall crebarrssltd(void)",false,1
+180005680,crebarsic,"undefined __thiscall crebarsic(crebarsic * param_1)",false,2
+180005710,crebarsic,"undefined __thiscall crebarsic(void)",false,1
+180005750,crebarupca,"undefined __thiscall crebarupca(crebarupca * param_1)",false,2
+1800057c0,crebarupca,"undefined __thiscall crebarupca(void)",false,1
+1800057f0,crebarupce,"undefined __thiscall crebarupce(crebarupce * param_1)",false,2
+180005850,crebarupce,"undefined __thiscall crebarupce(void)",false,1
+180005880,exception,"undefined __thiscall exception(exception * param_1)",false,2
+1800058c0,FUN_1800058c0,"undefined __fastcall FUN_1800058c0(longlong * param_1)",false,1
+180005920,thunk_FUN_18000a520,"undefined __fastcall thunk_FUN_18000a520(longlong * param_1)",true,1
+180005950,_guard_check_icall,"void __thiscall _guard_check_icall(void)",false,1
+180005960,~barCreator,"void __thiscall ~barCreator(void)",false,1
+180005990,~barGS1DataBarExpandedStackedType,"void __thiscall ~barGS1DataBarExpandedStackedType(void)",false,1
+1800059a0,~barGS1DataBarExpandedType,"void __thiscall ~barGS1DataBarExpandedType(void)",false,1
+180005a50,~barcoupTyp,"void __thiscall ~barcoupTyp(void)",false,1
+180005c30,~crebarGS1_128,"void __thiscall ~crebarGS1_128(void)",false,1
+180005c50,~crebarcod128,"void __thiscall ~crebarcod128(void)",false,1
+180005c70,~crebarcoup,"void __thiscall ~crebarcoup(void)",false,1
+180005c80,FUN_180005c80,"longlong * __fastcall FUN_180005c80(longlong * param_1; longlong * param_2)",false,2
+180005d10,operator=,"bar128Typ * __thiscall operator=(bar128Typ * param_1)",false,2
+180005ef0,operator=,"iterator_facade<class_BarCodesController::Iterator;class_BarCode;struct_boost::iterators::forward_traversal_tag;class_BarCode&___ptr64;__int64> * __thiscall operator=(iterator_facade<class_BarCodesController::Iterator;class_BarCode;struct_boost::iterators::forward_traversal_tag;class_BarCode&___ptr64;__int64> * param_1)",false,2
+180005f00,operator=,"barCreator * __thiscall operator=(barCreator * param_1)",false,2
+180005f30,operator=,"barData * __thiscall operator=(barData * param_1)",false,2
+180005f40,operator=,"barGS1DataBarExpandedStackedType * __thiscall operator=(barGS1DataBarExpandedStackedType * param_1)",false,2
+180005f90,operator=,"barGS1DataBarExpandedStackedType * __thiscall operator=(barGS1DataBarExpandedStackedType * param_1)",false,2
+180005fb0,operator=,"barGS1DataBarExpandedType * __thiscall operator=(barGS1DataBarExpandedType * param_1)",false,2
+180006020,operator=,"barGS1_128Typ * __thiscall operator=(barGS1_128Typ * param_1)",false,2
+180006090,operator=,"barapbTyp * __thiscall operator=(barapbTyp * param_1)",false,2
+180006100,operator=,"barartTyp * __thiscall operator=(barartTyp * param_1)",false,2
+180006180,operator=,"barcip39Typ * __thiscall operator=(barcip39Typ * param_1)",false,2
+1800061c0,operator=,"barcleTyp * __thiscall operator=(barcleTyp * param_1)",false,2
+1800062b0,operator=,"barcod32Typ * __thiscall operator=(barcod32Typ * param_1)",false,2
+180006350,operator=,"barcod39Typ * __thiscall operator=(barcod39Typ * param_1)",false,2
+180006450,operator=,"barcodabarTyp * __thiscall operator=(barcodabarTyp * param_1)",false,2
+180006810,operator=,"barcoupTyp * __thiscall operator=(barcoupTyp * param_1)",false,2
+180006ef0,operator=,"barcoupTyp * __thiscall operator=(barcoupTyp * param_1)",false,2
+180007630,operator=,"barean13Typ * __thiscall operator=(barean13Typ * param_1)",false,2
+1800076c0,operator=,"baritf14Typ * __thiscall operator=(baritf14Typ * param_1)",false,2
+180007730,operator=,"baritf16Typ * __thiscall operator=(baritf16Typ * param_1)",false,2
+1800077b0,operator=,"baritfTyp * __thiscall operator=(baritfTyp * param_1)",false,2
+1800077e0,operator=,"barlaeTyp * __thiscall operator=(barlaeTyp * param_1)",false,2
+180007870,operator=,"barmsiTyp * __thiscall operator=(barmsiTyp * param_1)",false,2
+1800078f0,operator=,"barnewapbTyp * __thiscall operator=(barnewapbTyp * param_1)",false,2
+1800079a0,operator=,"barpzn8Typ * __thiscall operator=(barpzn8Typ * param_1)",false,2
+1800079f0,operator=,"barrss14Typ * __thiscall operator=(barrss14Typ * param_1)",false,2
+180007a10,operator=,"barrssltdTyp * __thiscall operator=(barrssltdTyp * param_1)",false,2
+180007a30,operator=,"barupcaTyp * __thiscall operator=(barupcaTyp * param_1)",false,2
+180007a90,operator=,"crebar128 * __thiscall operator=(crebar128 * param_1)",false,2
+180007ad0,operator=,"crebarapb * __thiscall operator=(crebarapb * param_1)",false,2
+180007b70,operator=,"crebarart * __thiscall operator=(crebarart * param_1)",false,2
+180007c20,operator=,"crebarcip39 * __thiscall operator=(crebarcip39 * param_1)",false,2
+180007ca0,operator=,"crebarcle * __thiscall operator=(crebarcle * param_1)",false,2
+180007d00,operator=,"crebarcod32 * __thiscall operator=(crebarcod32 * param_1)",false,2
+180007dd0,operator=,"crebarcod39 * __thiscall operator=(crebarcod39 * param_1)",false,2
+180007e40,operator=,"crebarcodabar * __thiscall operator=(crebarcodabar * param_1)",false,2
+180007ed0,operator=,"crebarcoup * __thiscall operator=(crebarcoup * param_1)",false,2
+180007f60,operator=,"crebarcoup * __thiscall operator=(crebarcoup * param_1)",false,2
+180007ff0,operator=,"crebarean13 * __thiscall operator=(crebarean13 * param_1)",false,2
+1800080d0,operator=,"crebarean8 * __thiscall operator=(crebarean8 * param_1)",false,2
+180008160,operator=,"crebarebe * __thiscall operator=(crebarebe * param_1)",false,2
+1800081c0,operator=,"crebaritf14 * __thiscall operator=(crebaritf14 * param_1)",false,2
+180008260,operator=,"crebaritf16 * __thiscall operator=(crebaritf16 * param_1)",false,2
+180008310,operator=,"crebaritf * __thiscall operator=(crebaritf * param_1)",false,2
+180008370,operator=,"crebarlae * __thiscall operator=(crebarlae * param_1)",false,2
+180008440,operator=,"crebarmsi * __thiscall operator=(crebarmsi * param_1)",false,2
+1800084f0,operator=,"crebarnewapb * __thiscall operator=(crebarnewapb * param_1)",false,2
+180008550,operator=,"crebarnewmsi * __thiscall operator=(crebarnewmsi * param_1)",false,2
+180008600,operator=,"crebarnewple * __thiscall operator=(crebarnewple * param_1)",false,2
+180008690,operator=,"crebarpzn8 * __thiscall operator=(crebarpzn8 * param_1)",false,2
+180008710,operator=,"crebarpzn * __thiscall operator=(crebarpzn * param_1)",false,2
+180008780,operator=,"crebarrss14 * __thiscall operator=(crebarrss14 * param_1)",false,2
+1800087b0,operator=,"crebarrssltd * __thiscall operator=(crebarrssltd * param_1)",false,2
+1800087e0,operator=,"crebarsic * __thiscall operator=(crebarsic * param_1)",false,2
+180008890,operator=,"crebarupca * __thiscall operator=(crebarupca * param_1)",false,2
+180008930,operator==,"bool __thiscall operator==(bar128Typ * param_1)",false,2
+180008950,operator==,"bool __thiscall operator==(barGS1DataBarExpandedType * param_1)",false,2
+1800089d0,operator==,"bool __thiscall operator==(barartTyp * param_1)",false,2
+180008a20,operator==,"bool __thiscall operator==(barcleTyp * param_1)",false,2
+180008a70,operator==,"bool __thiscall operator==(barcod32Typ * param_1)",false,2
+180008ac0,operator==,"bool __thiscall operator==(barcoupTyp * param_1)",false,2
+180008bc0,operator==,"bool __thiscall operator==(barlaeTyp * param_1)",false,2
+180008c10,operator==,"bool __thiscall operator==(barmsiTyp * param_1)",false,2
+180008c60,operator==,"bool __thiscall operator==(barnewapbTyp * param_1)",false,2
+180008cb0,operator==,"bool __thiscall operator==(barrss14Typ * param_1)",false,2
+180008cd0,operator==,"bool __thiscall operator==(barrssltdTyp * param_1)",false,2
+180008cf0,FUN_180008cf0,"void * __fastcall FUN_180008cf0(void * param_1; uint param_2)",false,2
+180008d80,FUN_180008d80,"void * __fastcall FUN_180008d80(void * param_1; uint param_2)",false,2
+180008e00,FUN_180008e00,"barCreator * __fastcall FUN_180008e00(barCreator * param_1; uint param_2)",false,2
+180008ea0,FUN_180008ea0,"void * __fastcall FUN_180008ea0(void * param_1; uint param_2)",false,2
+180008f20,FUN_180008f20,"barGS1DataBarExpandedType * __fastcall FUN_180008f20(barGS1DataBarExpandedType * param_1; uint param_2)",false,2
+180008fb0,FUN_180008fb0,"barGS1DataBarExpandedType * __fastcall FUN_180008fb0(barGS1DataBarExpandedType * param_1; uint param_2)",false,2
+180009040,FUN_180009040,"void * __fastcall FUN_180009040(void * param_1; uint param_2)",false,2
+1800090c0,FUN_1800090c0,"void * __fastcall FUN_1800090c0(void * param_1; uint param_2)",false,2
+180009150,FUN_180009150,"void * __fastcall FUN_180009150(void * param_1; uint param_2)",false,2
+1800091d0,FUN_1800091d0,"void * __fastcall FUN_1800091d0(void * param_1; uint param_2)",false,2
+180009260,FUN_180009260,"void * __fastcall FUN_180009260(void * param_1; uint param_2)",false,2
+1800092e0,FUN_1800092e0,"barcoupTyp * __fastcall FUN_1800092e0(barcoupTyp * param_1; uint param_2)",false,2
+180009370,FUN_180009370,"void * __fastcall FUN_180009370(void * param_1; uint param_2)",false,2
+180009400,FUN_180009400,"undefined8 * __fastcall FUN_180009400(undefined8 * param_1; uint param_2)",false,2
+1800094b0,FUN_1800094b0,"void * __fastcall FUN_1800094b0(void * param_1; uint param_2)",false,2
+180009530,FUN_180009530,"void * __fastcall FUN_180009530(void * param_1; uint param_2)",false,2
+1800095b0,FUN_1800095b0,"void * __fastcall FUN_1800095b0(void * param_1; uint param_2)",false,2
+180009640,FUN_180009640,"undefined8 * __fastcall FUN_180009640(undefined8 * param_1; uint param_2)",false,2
+1800096f0,FUN_1800096f0,"void * __fastcall FUN_1800096f0(void * param_1; uint param_2)",false,2
+180009770,FUN_180009770,"void * __fastcall FUN_180009770(void * param_1; uint param_2)",false,2
+1800097f0,FUN_1800097f0,"void * __fastcall FUN_1800097f0(void * param_1; uint param_2)",false,2
+180009880,FUN_180009880,"undefined8 * __fastcall FUN_180009880(undefined8 * param_1; ulonglong param_2)",false,2
+1800098d0,FUN_1800098d0,"barCreator * __fastcall FUN_1800098d0(barCreator * param_1; uint param_2)",false,2
+180009920,FUN_180009920,"basic_string<char;struct_std::char_traits<char>;class_std::allocator<char>_> * __fastcall FUN_180009920(basic_string<char;struct_std::char_traits<char>;class_std::allocator<char>_> * param_1; undefined8 * param_2)",false,2
+180009b50,Clone,"Creator * __thiscall Clone(void)",false,1
+180009b90,FUN_180009b90,"void * * __fastcall FUN_180009b90(void * * param_1; char * param_2)",false,2
+180009d20,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180009d30,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180009da0,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180009e30,GetCode,"char * __thiscall GetCode(void)",false,1
+180009e50,GetCode,"char * __thiscall GetCode(void)",false,1
+180009e60,GetCode,"char * __thiscall GetCode(void)",false,1
+180009e70,GetCode,"char * __thiscall GetCode(void)",false,1
+180009e80,GetCode,"char * __thiscall GetCode(void)",false,1
+180009e90,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009ea0,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009eb0,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009ec0,GetEncodation,"int __thiscall GetEncodation(void)",false,1
+180009ed0,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009ee0,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009ef0,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009f00,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009f10,GetClearArea,"int __thiscall GetClearArea(void)",false,1
+180009f20,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009f40,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180009f60,GetRSSModuleSize,"int __thiscall GetRSSModuleSize(void)",false,1
+180009f70,GetRSSWidth,"int __thiscall GetRSSWidth(void)",false,1
+180009f80,FUN_180009f80,"undefined __fastcall FUN_180009f80(void)",false,0
+18000a1e0,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a1f0,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a200,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a210,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a220,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a230,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a240,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a250,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a260,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+18000a270,SetRSSWidth,"void __thiscall SetRSSWidth(int param_1)",false,2
+18000a280,FUN_18000a280,"undefined __fastcall FUN_18000a280(undefined8 param_1; undefined8 param_2; undefined8 param_3; undefined8 param_4)",false,4
+18000a400,FUN_18000a400,"undefined __fastcall FUN_18000a400(undefined8 param_1; void * param_2; longlong param_3)",false,3
+18000a440,FUN_18000a440,"undefined __fastcall FUN_18000a440(undefined8 param_1; void * param_2; longlong param_3)",false,3
+18000a490,FUN_18000a490,"undefined __fastcall FUN_18000a490(undefined8 * param_1; undefined8 * param_2)",false,2
+18000a500,FUN_18000a500,"undefined __fastcall FUN_18000a500(void)",false,0
+18000a520,FUN_18000a520,"undefined __fastcall FUN_18000a520(longlong * param_1)",false,1
+18000a590,FUN_18000a590,"undefined __fastcall FUN_18000a590(void)",false,0
+18000a5b0,FUN_18000a5b0,"undefined __fastcall FUN_18000a5b0(void)",false,0
+18000a5d0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a5e0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a5f0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a620,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a630,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a640,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a650,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a660,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a670,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a680,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a690,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a6a0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a6b0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a6c0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a6d0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a6e0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a6f0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a700,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a710,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a720,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a730,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+18000a740,FUN_18000a740,"longlong * __fastcall FUN_18000a740(longlong * param_1; void * param_2; size_t param_3)",false,3
+18000a8b0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a8c0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a8d0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a8e0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a8f0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a900,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a910,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a920,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a930,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a940,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a950,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a960,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a970,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a980,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a990,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a9a0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a9b0,changeCode,"bool __thiscall changeCode(char * param_1; char param_2)",false,3
+18000a9c0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a9d0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a9e0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000a9f0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa00,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa10,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa20,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa30,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa40,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa50,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa60,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa70,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa80,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aa90,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aaa0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aab0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aac0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aad0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aae0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aaf0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab00,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab10,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab20,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab30,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab40,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab60,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab70,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab80,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ab90,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000aba0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000abb0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000abc0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000abd0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000abe0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000abf0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ac00,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+18000ac10,clone,"barData * __thiscall clone(void)",false,1
+18000ac50,clone,"barData * __thiscall clone(void)",false,1
+18000acf0,clone,"barData * __thiscall clone(void)",false,1
+18000adb0,clone,"barData * __thiscall clone(void)",false,1
+18000ae50,clone,"barData * __thiscall clone(void)",false,1
+18000aef0,clone,"barData * __thiscall clone(void)",false,1
+18000af30,clone,"barData * __thiscall clone(void)",false,1
+18000afe0,clone,"barData * __thiscall clone(void)",false,1
+18000b0a0,clone,"barData * __thiscall clone(void)",false,1
+18000b0d0,clone,"barData * __thiscall clone(void)",false,1
+18000b110,clone,"barData * __thiscall clone(void)",false,1
+18000b1d0,clone,"barData * __thiscall clone(void)",false,1
+18000b280,clone,"barData * __thiscall clone(void)",false,1
+18000b310,clone,"barData * __thiscall clone(void)",false,1
+18000b3c0,clone,"barData * __thiscall clone(void)",false,1
+18000b460,clone,"barData * __thiscall clone(void)",false,1
+18000b520,clone,"barData * __thiscall clone(void)",false,1
+18000b5e0,clone,"barData * __thiscall clone(void)",false,1
+18000b670,clone,"barData * __thiscall clone(void)",false,1
+18000b730,clone,"barData * __thiscall clone(void)",false,1
+18000b7c0,clone,"barData * __thiscall clone(void)",false,1
+18000b850,clone,"barData * __thiscall clone(void)",false,1
+18000b8e0,clone,"barData * __thiscall clone(void)",false,1
+18000b980,clone,"barData * __thiscall clone(void)",false,1
+18000ba10,clone,"barData * __thiscall clone(void)",false,1
+18000ba90,clone,"barData * __thiscall clone(void)",false,1
+18000bb10,clone,"barData * __thiscall clone(void)",false,1
+18000bbd0,clone,"barData * __thiscall clone(void)",false,1
+18000bc70,clone,"barData * __thiscall clone(void)",false,1
+18000bd00,code,"char * __thiscall code(void)",false,1
+18000bd10,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+18000bdc0,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+18000be30,FUN_18000be30,"undefined __fastcall FUN_18000be30(undefined8 param_1; void * param_2; ulonglong param_3)",false,3
+18000be70,FUN_18000be70,"undefined __fastcall FUN_18000be70(undefined8 param_1; void * param_2; longlong param_3)",false,3
+18000bec0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18000bee0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18000bff0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18000c100,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18000c160,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18000c230,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c240,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c250,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c260,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c270,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c280,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c290,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c2a0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c2b0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c2c0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c2d0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c2e0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c2f0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c310,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c320,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c330,Encode3To2,"int __thiscall Encode3To2(vector<unsigned_char;std::allocator<unsigned_char>_> * param_1; EncodationType param_2)",false,3
+18000c340,FindShortestCodeWordStream,"vector<unsigned_char;std::allocator<unsigned_char>_> * __thiscall FindShortestCodeWordStream(void)",false,1
+18000c350,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c360,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c370,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c380,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c390,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c3a0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c3b0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c3c0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c3d0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c3e0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c3f0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c400,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c410,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c420,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+18000c430,GetModuleSize,"int __thiscall GetModuleSize(void)",false,1
+18000c440,getCode,"void __thiscall getCode(char * param_1)",false,2
+18000c470,getCode,"void __thiscall getCode(char * param_1)",false,2
+18000c4e0,getGS1Force992,"bool __thiscall getGS1Force992(void)",false,1
+18000c4f0,getHeight,"bool __thiscall getHeight(int * param_1)",false,2
+18000c500,getHeight,"bool __thiscall getHeight(int * param_1)",false,2
+18000c510,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18000c880,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18000cc40,getSubType,"BarID __thiscall getSubType(void)",false,1
+18000cc60,setArtdec,"void __thiscall setArtdec(int param_1)",false,2
+18000cc70,setCdtyp,"void __thiscall setCdtyp(char param_1)",false,2
+18000cc80,setCledec,"void __thiscall setCledec(int param_1)",false,2
+18000cc90,setCode,"bool __thiscall setCode(char * param_1)",false,2
+18000cf50,setCode,"bool __thiscall setCode(char * param_1)",false,2
+18000d3f0,setHeight,"bool __thiscall setHeight(int param_1)",false,2
+18000d400,setHeight,"bool __thiscall setHeight(int param_1)",false,2
+18000d410,setLaedec,"void __thiscall setLaedec(int param_1)",false,2
+18000d420,setLaeduo,"void __thiscall setLaeduo(int param_1)",false,2
+18000d430,setModuleSize,"void __thiscall setModuleSize(int param_1)",false,2
+18000d440,setOffset,"void __thiscall setOffset(int param_1)",false,2
+18000d450,string,"char * __thiscall string(void)",false,1
+18000d460,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18000d480,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18000d5b0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18000d6e0,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18000d730,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18000d7d0,toHumanReadable,"void __thiscall toHumanReadable(char * param_1; char * param_2)",false,3
+18000d8f0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18000da90,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18000dbd0,FUN_18000dbd0,"char * __fastcall FUN_18000dbd0(longlong param_1)",false,1
+18000dbf0,FUN_18000dbf0,"undefined * __fastcall FUN_18000dbf0(void)",false,0
+18000dc00,FUN_18000dc00,"undefined __fastcall FUN_18000dc00(longlong * param_1; longlong * param_2)",false,2
+18000dc80,FUN_18000dc80,"undefined1 * __fastcall FUN_18000dc80(longlong * param_1; void * param_2; undefined1 * param_3)",false,3
+18000ddd0,FUN_18000ddd0,"undefined __fastcall FUN_18000ddd0(undefined8 param_1; undefined8 param_2; longlong * param_3)",false,3
+18000de90,FUN_18000de90,"undefined __fastcall FUN_18000de90(longlong * param_1; ulonglong param_2; short * param_3)",false,3
+18000e030,FUN_18000e030,"undefined __fastcall FUN_18000e030(longlong * param_1; ulonglong param_2)",false,2
+18000e140,FUN_18000e140,"undefined __fastcall FUN_18000e140(longlong * param_1; ulonglong param_2)",false,2
+18000e380,BarECC200,"undefined __thiscall BarECC200(BarECC200 * param_1)",false,2
+18000e410,BarECC200,"undefined __thiscall BarECC200(void)",false,1
+18000e480,GS1DataMatrixCode,"undefined __thiscall GS1DataMatrixCode(GS1DataMatrixCode * param_1)",false,2
+18000e4b0,GS1DataMatrixCode,"undefined __thiscall GS1DataMatrixCode(void)",false,1
+18000e570,FUN_18000e570,"undefined __fastcall FUN_18000e570(undefined8 * param_1)",false,1
+18000e5f0,FUN_18000e5f0,"undefined __fastcall FUN_18000e5f0(basic_streambuf<char;std::char_traits<char>_> * param_1)",false,1
+18000e6c0,FUN_18000e6c0,"undefined __fastcall FUN_18000e6c0(longlong * param_1)",false,1
+18000e720,FUN_18000e720,"undefined __fastcall FUN_18000e720(longlong * param_1)",false,1
+18000e7b0,~BarECC200,"void __thiscall ~BarECC200(void)",false,1
+18000e8d0,FUN_18000e8d0,"undefined __fastcall FUN_18000e8d0(undefined8 * param_1)",false,1
+18000e980,~GS1DataMatrixCode,"void __thiscall ~GS1DataMatrixCode(void)",false,1
+18000e990,operator=,"BarECC200 * __thiscall operator=(BarECC200 * param_1)",false,2
+18000ea10,operator=,"GS1DataMatrixCode * __thiscall operator=(GS1DataMatrixCode * param_1)",false,2
+18000ea30,operator==,"bool __thiscall operator==(BarECC200 * param_1)",false,2
+18000ead0,FUN_18000ead0,"undefined __fastcall FUN_18000ead0(longlong * param_1)",false,1
+18000eb2c,FUN_18000eb2c,"undefined __fastcall FUN_18000eb2c(longlong param_1; uint param_2)",false,2
+18000eb40,FUN_18000eb40,"BarECC200 * __fastcall FUN_18000eb40(BarECC200 * param_1; uint param_2)",false,2
+18000ebd0,FUN_18000ebd0,"BarECC200 * __fastcall FUN_18000ebd0(BarECC200 * param_1; uint param_2)",false,2
+18000ec70,FUN_18000ec70,"undefined8 * __fastcall FUN_18000ec70(undefined8 * param_1; uint param_2)",false,2
+18000ecc0,FUN_18000ecc0,"undefined8 * __fastcall FUN_18000ecc0(undefined8 * param_1; uint param_2)",false,2
+18000ed10,FUN_18000ed10,"basic_streambuf<char;std::char_traits<char>_> * __fastcall FUN_18000ed10(basic_streambuf<char;std::char_traits<char>_> * param_1; uint param_2)",false,2
+18000ed50,FUN_18000ed50,"basic_ios<char;std::char_traits<char>_> * __fastcall FUN_18000ed50(basic_ios<char;std::char_traits<char>_> * param_1; uint param_2)",false,2
+18000edf0,FUN_18000edf0,"undefined8 * __fastcall FUN_18000edf0(undefined8 * param_1; uint param_2)",false,2
+18000ee30,AddECC,"void __thiscall AddECC(vector<unsigned_char;std::allocator<unsigned_char>_> * param_1)",false,2
+18000f470,EncodeASCII,"int __thiscall EncodeASCII(vector<unsigned_char;std::allocator<unsigned_char>_> * param_1)",false,2
+18000f6f0,EncodeBitstream,"vector<unsigned_char;std::allocator<unsigned_char>_> * __thiscall EncodeBitstream(void)",false,1
+18000fc40,EncodeC40SymbolCharacter,"int __thiscall EncodeC40SymbolCharacter(uchar param_1; vector<unsigned_char;std::allocator<unsigned_char>_> * param_2)",false,3
+18000fe40,EncodeEDIFACTSymbolCharacter,"bool __thiscall EncodeEDIFACTSymbolCharacter(uchar param_1; vector<unsigned_char;std::allocator<unsigned_char>_> * param_2)",false,3
+18000fe90,EncodeTextSymbolCharacter,"int __thiscall EncodeTextSymbolCharacter(uchar param_1; vector<unsigned_char;std::allocator<unsigned_char>_> * param_2)",false,3
+180010130,EncodeX12SymbolCharacter,"bool __thiscall EncodeX12SymbolCharacter(uchar param_1; vector<unsigned_char;std::allocator<unsigned_char>_> * param_2)",false,3
+180010220,FUN_180010220,"ulonglong __fastcall FUN_180010220(longlong param_1; longlong param_2; char param_3)",false,3
+180010250,FillBitmap,"int __thiscall FillBitmap(void)",false,1
+180010470,GenerateBarcodePaths,"int __thiscall GenerateBarcodePaths(jobstr * param_1; List * param_2; int param_3; int param_4; int param_5)",false,6
+180010930,GenerateCodeString,"int __thiscall GenerateCodeString(void)",false,1
+1800109d0,GenerateMappingMatrix,"int __thiscall GenerateMappingMatrix(void)",false,1
+180010c90,GetActualSymbolSize,"int __thiscall GetActualSymbolSize(void)",false,1
+180010cc0,GetBarWidthReduction,"int __thiscall GetBarWidthReduction(void)",false,1
+180010cd0,GetCode,"char * __thiscall GetCode(void)",false,1
+180010ce0,GetSymbolSize,"int __thiscall GetSymbolSize(void)",false,1
+180010cf0,GetUTF8Code,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __thiscall GetUTF8Code(void)",false,1
+180010d10,InsertCorner1Pattern,"int __thiscall InsertCorner1Pattern(int param_1)",false,2
+180010ef0,InsertCorner2Pattern,"int __thiscall InsertCorner2Pattern(int param_1)",false,2
+1800110c0,InsertCorner3Pattern,"int __thiscall InsertCorner3Pattern(int param_1)",false,2
+180011290,InsertCorner4Pattern,"int __thiscall InsertCorner4Pattern(int param_1)",false,2
+180011480,InsertDataregion,"void __thiscall InsertDataregion(int param_1; int param_2; int param_3; int param_4; int param_5; int param_6; int param_7; int param_8)",false,9
+180011720,InsertModule,"void __thiscall InsertModule(int param_1; int param_2; int param_3; int param_4)",false,5
+1800117b0,InsertUtahPattern,"int __thiscall InsertUtahPattern(int param_1; int param_2; int param_3)",false,4
+1800118d0,SetBarWidthReduction,"void __thiscall SetBarWidthReduction(int param_1)",false,2
+1800118e0,SetClearArea,"void __thiscall SetClearArea(int param_1)",false,2
+1800118f0,SetEncodation,"void __thiscall SetEncodation(int param_1)",false,2
+180011900,SetModuleSize,"void __thiscall SetModuleSize(int param_1)",false,2
+180011910,SetSymbolSize,"void __thiscall SetSymbolSize(int param_1)",false,2
+180011930,SetUTF8Code,"void __thiscall SetUTF8Code(basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_1)",false,2
+180011c40,FUN_180011c40,"undefined __fastcall FUN_180011c40(longlong * param_1; longlong param_2; longlong param_3; longlong param_4)",false,4
+180011cd0,FUN_180011cd0,"undefined __fastcall FUN_180011cd0(void)",false,0
+180011cf0,FUN_180011cf0,"undefined __fastcall FUN_180011cf0(longlong param_1; char * param_2)",false,2
+180011d00,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+180011db0,FUN_180011db0,"undefined8 * __fastcall FUN_180011db0(longlong param_1)",false,1
+180011e20,FUN_180011e20,"undefined8 * __fastcall FUN_180011e20(longlong param_1)",false,1
+180011eb0,code,"char * __thiscall code(void)",false,1
+180012030,FUN_180012030,"undefined __fastcall FUN_180012030(longlong param_1; longlong param_2; cliboatyp * param_3)",false,3
+180012080,FUN_180012080,"undefined __fastcall FUN_180012080(undefined8 param_1; void * param_2; longlong param_3)",false,3
+1800120c0,deallocate,"undefined __fastcall deallocate(undefined8 param_1; void * param_2; longlong param_3)",false,3
+180012110,FUN_180012110,"undefined __fastcall FUN_180012110(longlong param_1)",false,1
+180012120,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180012260,FUN_180012260,"undefined __fastcall FUN_180012260(longlong param_1; fil * param_2; int param_3)",false,3
+180012460,FUN_180012460,"undefined8 __fastcall FUN_180012460(longlong param_1)",false,1
+180012480,FUN_180012480,"undefined8 __fastcall FUN_180012480(longlong param_1)",false,1
+1800124a0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+1800124c0,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+1800124e0,getCode,"void __thiscall getCode(char * param_1)",false,2
+1800125c0,FUN_1800125c0,"undefined __fastcall FUN_1800125c0(barData * param_1; vector<BarParameter;std::allocator<BarParameter>_> * param_2)",false,2
+180012a10,FUN_180012a10,"int __fastcall FUN_180012a10(basic_streambuf<char;std::char_traits<char>_> * param_1; int param_2)",false,2
+180012bd0,FUN_180012bd0,"int __fastcall FUN_180012bd0(basic_streambuf<char;std::char_traits<char>_> * param_1; int param_2)",false,2
+180012c60,randomize253State,"uchar __thiscall randomize253State(uchar param_1; int param_2)",false,3
+180012cb0,randomize255State,"uchar __thiscall randomize255State(uchar param_1; int param_2)",false,3
+180012d00,FUN_180012d00,"undefined __fastcall FUN_180012d00(longlong * param_1; ulonglong param_2)",false,2
+180012e00,FUN_180012e00,"ulonglong * __fastcall FUN_180012e00(basic_streambuf<char;std::char_traits<char>_> * param_1; ulonglong * param_2; longlong param_3; int param_4; byte param_5)",false,5
+180012fb0,FUN_180012fb0,"ulonglong * __fastcall FUN_180012fb0(basic_streambuf<char;std::char_traits<char>_> * param_1; ulonglong * param_2; longlong * param_3; uint param_4)",false,4
+180013100,setCode,"bool __thiscall setCode(char * param_1; bool param_2)",false,3
+180013210,setCode,"bool __thiscall setCode(char * param_1; bool param_2)",false,3
+180013290,FUN_180013290,"undefined __fastcall FUN_180013290(longlong param_1)",false,1
+1800132a0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+180013340,FUN_180013340,"undefined __fastcall FUN_180013340(longlong param_1; fil * param_2)",false,2
+180013560,FUN_180013560,"ulonglong __fastcall FUN_180013560(basic_streambuf<char;std::char_traits<char>_> * param_1)",false,1
+180013630,FUN_180013630,"undefined __fastcall FUN_180013630(longlong param_1; double param_2; double param_3; double param_4; double param_5)",false,5
+1800136b0,FUN_1800136b0,"undefined __fastcall FUN_1800136b0(longlong param_1; int param_2; longlong param_3)",false,3
+180013770,FUN_180013770,"undefined8 __fastcall FUN_180013770(List * param_1; List * param_2; int param_3)",false,3
+180013aa0,barCodeCheckOutlines,"bool __cdecl barCodeCheckOutlines(jobstr * param_1; Object * param_2)",false,2
+180013ed0,FUN_180013ed0,"basic_ostream<char;std::char_traits<char>_> * __fastcall FUN_180013ed0(basic_ostream<char;std::char_traits<char>_> * param_1; char * param_2)",false,2
+180014130,FUN_180014130,"undefined __fastcall FUN_180014130(undefined8 param_1; undefined8 param_2; longlong * param_3)",false,3
+1800141b0,FUN_1800141b0,"longlong * __fastcall FUN_1800141b0(longlong * param_1; longlong * param_2; longlong * param_3; int * param_4)",false,4
+180014490,crebarGS1DataBar<barGS1DataBarExpandedStackedType>,"undefined __thiscall crebarGS1DataBar<barGS1DataBarExpandedStackedType>(crebarGS1DataBar<class_barGS1DataBarExpandedStackedType> * param_1)",false,2
+180014550,crebarGS1DataBar<barGS1DataBarExpandedStackedType>,"undefined __thiscall crebarGS1DataBar<barGS1DataBarExpandedStackedType>(crebarGS1DataBar<class_barGS1DataBarExpandedStackedType> * param_1)",false,2
+180014600,crebarGS1DataBar<barGS1DataBarExpandedStackedType>,"undefined __thiscall crebarGS1DataBar<barGS1DataBarExpandedStackedType>(void)",false,1
+180014660,crebarGS1DataBar<barGS1DataBarExpandedType>,"undefined __thiscall crebarGS1DataBar<barGS1DataBarExpandedType>(crebarGS1DataBar<class_barGS1DataBarExpandedType> * param_1)",false,2
+180014710,crebarGS1DataBar<barGS1DataBarExpandedType>,"undefined __thiscall crebarGS1DataBar<barGS1DataBarExpandedType>(crebarGS1DataBar<class_barGS1DataBarExpandedType> * param_1)",false,2
+1800147b0,crebarGS1DataBar<barGS1DataBarExpandedType>,"undefined __thiscall crebarGS1DataBar<barGS1DataBarExpandedType>(void)",false,1
+1800147f0,QRBarData,"undefined __thiscall QRBarData(QRBarData * param_1)",false,2
+180014830,QRBarData,"undefined __thiscall QRBarData(void)",false,1
+180014880,FUN_180014880,"undefined __fastcall FUN_180014880(longlong * param_1)",false,1
+1800148b0,~crebarGS1DataBar<barGS1DataBarExpandedStackedType>,"void __thiscall ~crebarGS1DataBar<barGS1DataBarExpandedStackedType>(void)",false,1
+1800148c0,FUN_1800148c0,"undefined __fastcall FUN_1800148c0(longlong param_1)",false,1
+180014930,FUN_180014930,"undefined __fastcall FUN_180014930(longlong * param_1)",false,1
+180014960,FUN_180014960,"undefined __fastcall FUN_180014960(longlong * param_1)",false,1
+1800149b0,operator=,"crebarGS1DataBar<class_barGS1DataBarExpandedStackedType> * __thiscall operator=(crebarGS1DataBar<class_barGS1DataBarExpandedStackedType> * param_1)",false,2
+180014a20,operator=,"crebarGS1DataBar<class_barGS1DataBarExpandedStackedType> * __thiscall operator=(crebarGS1DataBar<class_barGS1DataBarExpandedStackedType> * param_1)",false,2
+180014a70,operator=,"QRBarData * __thiscall operator=(QRBarData * param_1)",false,2
+180014a90,FUN_180014a90,"undefined __fastcall FUN_180014a90(longlong * param_1)",false,1
+180014aec,FUN_180014aec,"undefined __fastcall FUN_180014aec(longlong param_1; uint param_2)",false,2
+180014b00,FUN_180014b00,"void * __fastcall FUN_180014b00(void * param_1; uint param_2)",false,2
+180014b90,FUN_180014b90,"QRBarData * __fastcall FUN_180014b90(QRBarData * param_1; uint param_2)",false,2
+180014c20,FUN_180014c20,"basic_ios<char;std::char_traits<char>_> * __fastcall FUN_180014c20(basic_ios<char;std::char_traits<char>_> * param_1; uint param_2)",false,2
+180014cc0,FUN_180014cc0,"Element * __fastcall FUN_180014cc0(Element * param_1; uint param_2)",false,2
+180014d00,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180014d60,GetBarCode,"BarQR * __thiscall GetBarCode(void)",false,1
+180014d70,GetCode,"char * __thiscall GetCode(void)",false,1
+180014d80,SetBarCode,"void __thiscall SetBarCode(BarQR * param_1)",false,2
+180014d90,FUN_180014d90,"longlong * __fastcall FUN_180014d90(longlong * param_1; longlong * param_2; longlong * param_3)",false,3
+180014ff0,FUN_180014ff0,"undefined __fastcall FUN_180014ff0(void)",false,0
+180015010,FUN_180015010,"ulonglong __fastcall FUN_180015010(undefined8 param_1; ulonglong param_2)",false,2
+180015090,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+1800150a0,clone,"barData * __thiscall clone(void)",false,1
+1800150e0,clone,"barData * __thiscall clone(void)",false,1
+180015130,FUN_180015130,"Element * __fastcall FUN_180015130(jobstr * param_1)",false,1
+180015b20,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+180015b30,getBarCodeID,"BarID __thiscall getBarCodeID(void)",false,1
+180015b40,FUN_180015b40,"undefined8 * __fastcall FUN_180015b40(undefined8 * param_1; longlong param_2)",false,2
+180016590,FUN_180016590,"longlong * __fastcall FUN_180016590(longlong param_1; longlong * param_2)",false,2
+180016690,FUN_180016690,"undefined8 * __fastcall FUN_180016690(longlong * param_1; undefined8 * param_2; int * param_3)",false,3
+180016790,barCreator,"undefined __thiscall barCreator(barCreator * param_1)",false,2
+180016810,FUN_180016810,"undefined __fastcall FUN_180016810(undefined8 * param_1)",false,1
+180016840,Copy,"Creator * __thiscall Copy(jobstr * param_1; cliboatyp * param_2)",false,3
+180016920,FUN_180016920,"undefined __fastcall FUN_180016920(jobstr * param_1; Text * param_2; Text * param_3; int param_4; int param_5; int * param_6; textyp * param_7; Text * param_8)",false,8
+180016b80,CopyCharactersInList,"void __cdecl CopyCharactersInList(jobstr * param_1; int param_2; Object * param_3; Object * param_4)",false,4
+180016db0,Delete,"void __thiscall Delete(void)",false,1
+180016df0,Equals,"bool __thiscall Equals(barCreator * param_1; bool param_2)",false,3
+180016e20,FindParameter,"bool __thiscall FindParameter(Object * param_1; int param_2)",false,3
+180016ea0,GetBarcodeFontAndSize,"void __cdecl GetBarcodeFontAndSize(jobstr * param_1; Object * param_2; int * param_3; int * param_4)",false,4
+180016f70,FUN_180016f70,"ushort __fastcall FUN_180016f70(jobstr * param_1; List * param_2)",false,2
+180016ff0,GetMagnification,"int __thiscall GetMagnification(void)",false,1
+180017010,GetParameters,"int __thiscall GetParameters(Object * param_1; set<int;std::less<int>;std::allocator<int>_> * param_2)",false,3
+180017080,GetSize,"pair<int;int> __thiscall GetSize(void)",false,1
+1800170a0,IsProtectedObject,"bool __thiscall IsProtectedObject(void)",false,1
+1800170b0,ParameterUpdate,"Object * __thiscall ParameterUpdate(Object * param_1; int param_2; bool param_3)",false,4
+180017370,ReadFromFile,"void __thiscall ReadFromFile(fil * param_1; creiotyp * param_2)",false,3
+180017490,SetMagnification,"bool __thiscall SetMagnification(int param_1)",false,2
+1800174b0,SetModified,"void __thiscall SetModified(void)",false,1
+180017690,UnlinkAllParameters,"bool __thiscall UnlinkAllParameters(Object * param_1)",false,2
+180017730,WriteToFile,"void __thiscall WriteToFile(fil * param_1; creiotyp * param_2)",false,3
+1800177a0,updateCreatorAfterTransformation,"void __thiscall updateCreatorAfterTransformation(Object * param_1; int param_2; int param_3; int param_4; int param_5; double param_6; double param_7; double param_8; double param_9; bool param_10)",false,11
+180017f90,CheckMagnification,"void __cdecl CheckMagnification(barCreator * param_1)",false,1
+180018290,MagnificationToString,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __cdecl MagnificationToString(int param_1)",false,1
+180018900,FUN_180018900,"undefined __fastcall FUN_180018900(undefined8 * param_1)",false,1
+180018c00,FUN_180018c00,"undefined __fastcall FUN_180018c00(uint param_1; undefined4 param_2)",false,2
+180018f00,StringToMagnification128,"int __cdecl StringToMagnification128(char * param_1; int * param_2; bool param_3)",false,3
+180019050,StringToMagnification,"int __cdecl StringToMagnification(char * param_1; int * param_2; bool param_3)",false,3
+180019610,StringToMagnificationBobst,"int __cdecl StringToMagnificationBobst(char * param_1; int * param_2; bool param_3)",false,3
+180019760,StringToMagnificationCip,"int __cdecl StringToMagnificationCip(char * param_1; int * param_2; bool param_3)",false,3
+1800198b0,StringToMagnificationCodabar,"int __cdecl StringToMagnificationCodabar(char * param_1; int * param_2; bool param_3)",false,3
+180019a00,StringToMagnificationItf,"int __cdecl StringToMagnificationItf(char * param_1; int * param_2; bool param_3)",false,3
+180019b50,StringToMagnificationLaetus,"int __cdecl StringToMagnificationLaetus(char * param_1; int * param_2; bool param_3; bool param_4; bool param_5)",false,5
+180019cb0,StringToMagnificationPlessey,"int __cdecl StringToMagnificationPlessey(char * param_1; int * param_2; bool param_3)",false,3
+180019e00,StringToMagnificationSick,"int __cdecl StringToMagnificationSick(char * param_1; int * param_2; bool param_3)",false,3
+180019f40,FUN_180019f40,"undefined8 * __fastcall FUN_180019f40(undefined8 param_1; undefined8 * param_2)",false,2
+180019f50,FUN_180019f50,"undefined8 * __fastcall FUN_180019f50(undefined8 param_1; undefined8 * param_2)",false,2
+180019f60,FUN_180019f60,"undefined __fastcall FUN_180019f60(void * param_1; char param_2)",false,2
+180019f70,FUN_180019f70,"undefined __fastcall FUN_180019f70(undefined8 param_1; basic_string<wchar_t;ArtSys::Core::uni16char_traits;std::allocator<wchar_t>_> * param_2)",false,2
+180019f80,FUN_180019f80,"undefined __fastcall FUN_180019f80(undefined8 param_1; basic_string<wchar_t;ArtSys::Core::uni16char_traits;std::allocator<wchar_t>_> * param_2)",false,2
+180019f90,FUN_180019f90,"TypeDescriptor * __fastcall FUN_180019f90(void)",false,0
+180019fa0,FUN_180019fa0,"TypeDescriptor * __fastcall FUN_180019fa0(void)",false,0
+180019fb0,barcodeHasMagnification,"bool __cdecl barcodeHasMagnification(BarID param_1)",false,1
+18001a010,snprintf,"int __fastcall snprintf(undefined8 param_1; undefined8 param_2; undefined8 param_3; undefined8 param_4)",false,4
+18001a1a0,FUN_18001a1a0,"ulonglong * __fastcall FUN_18001a1a0(ulonglong * param_1; longlong * param_2)",false,2
+18001a220,BarQR,"undefined __thiscall BarQR(BarQR * param_1)",false,2
+18001a2e0,BarQR,"undefined __thiscall BarQR(void)",false,1
+18001a370,~BarQR,"void __thiscall ~BarQR(void)",false,1
+18001a450,FUN_18001a450,"ulonglong * __fastcall FUN_18001a450(ulonglong * param_1; ulonglong * param_2)",false,2
+18001a590,operator=,"BarQR * __thiscall operator=(BarQR * param_1)",false,2
+18001a640,FUN_18001a640,"BarQR * __fastcall FUN_18001a640(BarQR * param_1; uint param_2)",false,2
+18001a6d0,AddBits,"uchar __thiscall AddBits(uchar * * param_1; uint param_2; uchar param_3; uchar param_4)",false,5
+18001a750,AddFormatInfo,"void __thiscall AddFormatInfo(int param_1)",false,2
+18001ad30,AddVersionInfo,"void __thiscall AddVersionInfo(void)",false,1
+18001aeb0,ApplyMask,"vector<unsigned_char;std::allocator<unsigned_char>_> __thiscall ApplyMask(vector<unsigned_char;class_std::allocator<unsigned_char>_> * param_1; vector<unsigned_char;class_std::allocator<unsigned_char>_> * param_2; int param_3)",false,4
+18001afc0,CalcBitmapIfNecessary,"void __thiscall CalcBitmapIfNecessary(int * param_1)",false,2
+18001b5f0,CalcDataBits,"uint __thiscall CalcDataBits(uchar * param_1)",false,2
+18001b8a0,CalcECC,"void __thiscall CalcECC(uchar * param_1; int param_2; uchar * param_3; int param_4)",false,5
+18001bb00,ChangeCode,"bool __thiscall ChangeCode(char * param_1)",false,2
+18001bbb0,ConvertCharToBits,"uchar __thiscall ConvertCharToBits(uchar * * param_1; uchar * * param_2; EncodingType param_3; uchar param_4)",false,5
+18001be70,EvaluateMatrix,"int __thiscall EvaluateMatrix(vector<unsigned_char;std::allocator<unsigned_char>_> * param_1)",false,2
+18001c1e0,FillData,"void __thiscall FillData(uchar * param_1; int param_2)",false,3
+18001c2a0,FillInLengthInfo,"uchar __thiscall FillInLengthInfo(uint param_1; uchar * * param_2; EncodingType param_3; uchar param_4)",false,5
+18001c3c0,ForceMask,"int __thiscall ForceMask(vector<unsigned_char;std::allocator<unsigned_char>_> * param_1; int param_2)",false,3
+18001c4c0,GenerateBarcodePaths,"int __thiscall GenerateBarcodePaths(jobstr * param_1; List * param_2; int param_3; int param_4; int param_5)",false,6
+18001c900,GetBarWidthReduction,"int __thiscall GetBarWidthReduction(void)",false,1
+18001c910,GetBitmapCell,"uchar __thiscall GetBitmapCell(int param_1; int param_2)",false,3
+18001c940,GetClearArea,"bool __thiscall GetClearArea(void)",false,1
+18001c950,GetClearAreaSize,"int __thiscall GetClearAreaSize(void)",false,1
+18001c960,GetECI,"uint __thiscall GetECI(void)",false,1
+18001c970,GetEncodingForByte,"EncodingType __thiscall GetEncodingForByte(uchar * param_1)",false,2
+18001c9d0,GetErrorCorrectionLevel,"ErrorCorrectionLevel __thiscall GetErrorCorrectionLevel(void)",false,1
+18001c9e0,GetInitialEncoding,"EncodingType __thiscall GetInitialEncoding(uchar * param_1; int param_2)",false,3
+18001cb50,GetModuleSize,"int __thiscall GetModuleSize(void)",false,1
+18001cb60,GetNextEncoding,"EncodingType __thiscall GetNextEncoding(uchar * param_1; EncodingType param_2; int param_3)",false,4
+18001cd70,GetSizeVersion,"char __thiscall GetSizeVersion(void)",false,1
+18001cd80,GetUTF8Code,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __thiscall GetUTF8Code(void)",false,1
+18001cdb0,Interleave,"void __thiscall Interleave(uchar * param_1; uchar * param_2; uchar * param_3; uchar * param_4; uchar * param_5; uchar * param_6)",false,7
+18001ceb0,IsBitmapCellReserved,"bool __thiscall IsBitmapCellReserved(uchar param_1)",false,2
+18001cec0,IsBitmapCellSet,"bool __thiscall IsBitmapCellSet(int param_1; int param_2)",false,3
+18001cef0,PlaceData,"void __thiscall PlaceData(int * param_1; int * param_2; bool * param_3; uchar param_4; int param_5)",false,6
+18001d1f0,PlaceFinalData,"void __thiscall PlaceFinalData(int * param_1; int * param_2; bool * param_3; int param_4)",false,5
+18001d450,PrepareMatrix,"void __thiscall PrepareMatrix(void)",false,1
+18001e4d0,SelectMask,"int __thiscall SelectMask(vector<unsigned_char;std::allocator<unsigned_char>_> * param_1)",false,2
+18001e880,SetBarWidthReduction,"void __thiscall SetBarWidthReduction(int param_1)",false,2
+18001e890,SetBitmapCell,"void __thiscall SetBitmapCell(int param_1; int param_2; uchar param_3)",false,4
+18001e8c0,SetClearArea,"void __thiscall SetClearArea(bool param_1)",false,2
+18001e8d0,SetClearAreaSize,"void __thiscall SetClearAreaSize(int param_1)",false,2
+18001e8e0,SetCode,"void __thiscall SetCode(char * param_1; bool param_2)",false,3
+18001ea70,SetECI,"void __thiscall SetECI(uint param_1)",false,2
+18001ea90,SetErrorCorrectionLevel,"void __thiscall SetErrorCorrectionLevel(ErrorCorrectionLevel param_1)",false,2
+18001eab0,SetModuleSize,"void __thiscall SetModuleSize(int param_1)",false,2
+18001eac0,SetSizeVersion,"void __thiscall SetSizeVersion(char param_1)",false,2
+18001eae0,SetUTF8Code,"void __thiscall SetUTF8Code(basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_1)",false,2
+18001ee40,FUN_18001ee40,"undefined __fastcall FUN_18001ee40(ulonglong * param_1; ulonglong param_2)",false,2
+18001eec0,code,"char * __thiscall code(void)",false,1
+18001f050,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18001f3a0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18001f610,FUN_18001f610,"undefined __fastcall FUN_18001f610(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+18001f6d0,FUN_18001f6d0,"undefined __fastcall FUN_18001f6d0(undefined8 param_1; undefined * param_2; longlong * param_3; undefined4 param_4)",false,4
+18001fd70,FUN_18001fd70,"undefined __fastcall FUN_18001fd70(undefined8 param_1; undefined * param_2; longlong * param_3; undefined4 param_4)",false,4
+18001ff50,FUN_18001ff50,"undefined __fastcall FUN_18001ff50(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020070,FUN_180020070,"undefined __fastcall FUN_180020070(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020230,FUN_180020230,"undefined __fastcall FUN_180020230(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020330,FUN_180020330,"undefined __fastcall FUN_180020330(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020490,FUN_180020490,"undefined __fastcall FUN_180020490(undefined8 param_1; undefined * param_2; longlong * param_3; undefined4 param_4)",false,4
+180020610,FUN_180020610,"undefined __fastcall FUN_180020610(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+1800206d0,FUN_1800206d0,"undefined __fastcall FUN_1800206d0(undefined8 param_1; undefined * param_2; longlong * param_3; undefined4 param_4)",false,4
+1800207d0,FUN_1800207d0,"undefined __fastcall FUN_1800207d0(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020a90,FUN_180020a90,"undefined __fastcall FUN_180020a90(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020c90,FUN_180020c90,"undefined __fastcall FUN_180020c90(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020d30,FUN_180020d30,"undefined __fastcall FUN_180020d30(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020dd0,FUN_180020dd0,"undefined __fastcall FUN_180020dd0(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020e70,FUN_180020e70,"undefined __fastcall FUN_180020e70(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180020fa0,FUN_180020fa0,"undefined __fastcall FUN_180020fa0(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180021040,FUN_180021040,"undefined __fastcall FUN_180021040(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+1800210e0,FUN_1800210e0,"undefined __fastcall FUN_1800210e0(undefined8 param_1; undefined * param_2; longlong * param_3; undefined4 param_4)",false,4
+1800211a0,FUN_1800211a0,"undefined __fastcall FUN_1800211a0(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180021240,FUN_180021240,"undefined __fastcall FUN_180021240(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+1800212e0,FUN_1800212e0,"undefined __fastcall FUN_1800212e0(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180021380,FUN_180021380,"undefined __fastcall FUN_180021380(undefined8 param_1; undefined * param_2; longlong * param_3; undefined4 param_4)",false,4
+180021480,FUN_180021480,"undefined __fastcall FUN_180021480(undefined8 param_1; undefined * param_2; longlong * param_3; undefined4 param_4)",false,4
+180021580,FUN_180021580,"undefined __fastcall FUN_180021580(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+1800216b0,FUN_1800216b0,"undefined __fastcall FUN_1800216b0(undefined8 param_1; undefined * param_2; barcoupTyp * param_3; undefined4 param_4)",false,4
+180021b70,FUN_180021b70,"undefined __fastcall FUN_180021b70(undefined8 param_1; undefined * param_2; barrss14Typ * param_3; undefined4 param_4)",false,4
+180021c50,FUN_180021c50,"undefined __fastcall FUN_180021c50(undefined8 param_1; undefined * param_2; barrssltdTyp * param_3; undefined4 param_4)",false,4
+180021d20,FUN_180021d20,"undefined __fastcall FUN_180021d20(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180021e40,FUN_180021e40,"undefined __fastcall FUN_180021e40(undefined8 param_1; undefined * UNRECOVERED_JUMPTABLE; longlong * param_3; undefined4 param_4)",false,4
+180021ee0,FUN_180021ee0,"undefined __fastcall FUN_180021ee0(undefined8 param_1; undefined * param_2; longlong * param_3; undefined4 param_4)",false,4
+180021fd0,FUN_180021fd0,"undefined __fastcall FUN_180021fd0(undefined8 param_1; undefined * param_2; barGS1DataBarExpandedStackedType * param_3; undefined4 param_4)",false,4
+1800220b0,FUN_1800220b0,"undefined __fastcall FUN_1800220b0(ulonglong * param_1; longlong * param_2; longlong param_3; ulonglong param_4)",false,4
+180022230,FUN_180022230,"longlong * __fastcall FUN_180022230(undefined8 * param_1; undefined8 * param_2; longlong param_3; undefined8 param_4)",false,4
+1800222f0,FUN_1800222f0,"undefined __fastcall FUN_1800222f0(longlong param_1; undefined1 * param_2)",false,2
+1800223b0,FUN_1800223b0,"undefined __fastcall FUN_1800223b0(undefined8 param_1; undefined8 param_2; longlong * param_3)",false,3
+180022410,FUN_180022410,"longlong * __fastcall FUN_180022410(longlong * param_1; longlong * param_2; longlong * param_3; ushort * param_4)",false,4
+1800226f0,FUN_1800226f0,"undefined8 * __fastcall FUN_1800226f0(undefined8 * param_1; undefined8 * param_2; ulonglong param_3; undefined1 * param_4; undefined1 * param_5)",false,5
+1800229c0,FUN_1800229c0,"undefined8 * __fastcall FUN_1800229c0(undefined8 * param_1; ulonglong param_2; undefined8 param_3; size_t param_4; void * param_5; size_t param_6)",false,6
+180022b70,FUN_180022b70,"undefined __fastcall FUN_180022b70(longlong * param_1; char * param_2)",false,2
+180022c70,FUN_180022c70,"undefined __fastcall FUN_180022c70(longlong * param_1; undefined8 * param_2; undefined8 * param_3; undefined8 * param_4; undefined8 * param_5)",false,5
+180023110,FUN_180023110,"undefined __fastcall FUN_180023110(longlong * param_1; undefined8 * param_2; undefined8 param_3; undefined8 * param_4)",false,4
+180023550,FUN_180023550,"undefined __fastcall FUN_180023550(longlong * param_1; longlong param_2; longlong * param_3; longlong * param_4)",false,4
+180023690,FUN_180023690,"longlong * __fastcall FUN_180023690(longlong * param_1; longlong * param_2; longlong * param_3; longlong * param_4)",false,4
+180023940,FUN_180023940,"undefined __fastcall FUN_180023940(longlong * param_1)",false,1
+1800239a0,FUN_1800239a0,"undefined __fastcall FUN_1800239a0(undefined8 * param_1)",false,1
+180023a80,FUN_180023a80,"undefined __fastcall FUN_180023a80(undefined8 * param_1)",false,1
+180023af0,FUN_180023af0,"undefined8 * __fastcall FUN_180023af0(undefined8 * param_1; uint param_2)",false,2
+180023b30,BarcodeCreatorToObject,"Object * __cdecl BarcodeCreatorToObject(barCreator * param_1; ushort param_2; int param_3; int param_4; CreatorMatrix * param_5)",false,5
+180025150,GenerateBarcodeObjects,"Object * __cdecl GenerateBarcodeObjects(jobstr * param_1; BarID param_2; barCode * param_3; int param_4; int param_5; double param_6; double param_7; double param_8; double param_9; ushort param_10; int param_11; int param_12; double param_13; double param_14; int param_15; int param_16; int param_17; int param_18; int param_19; int param_20; int param_21; int param_22; int param_23; int param_24)",false,24
+180025e70,FUN_180025e70,"undefined __fastcall FUN_180025e70(jobstr * param_1; List * param_2; int param_3; int param_4; undefined8 param_5; char * param_6; int param_7; int param_8; int param_9)",false,9
+180025fd0,FUN_180025fd0,"undefined __fastcall FUN_180025fd0(jobstr * param_1; List * param_2; int param_3; int param_4; int param_5; longlong * param_6; int param_7; int param_8; int param_9)",false,9
+180026220,GetBarcodeClearAreaHeight,"int __cdecl GetBarcodeClearAreaHeight(barCreator * param_1)",false,1
+180026300,GetBarcodeCode,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __cdecl GetBarcodeCode(barCreator * param_1)",false,1
+180026730,FUN_180026730,"int * __fastcall FUN_180026730(int * param_1; longlong param_2)",false,2
+1800282c0,GetBarcodeWidthReduction,"int __cdecl GetBarcodeWidthReduction(barCreator * param_1)",false,1
+180028390,GetGS1DataBarExpandedStackedRowWidth,"int __cdecl GetGS1DataBarExpandedStackedRowWidth(basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_1)",false,1
+180028630,GetNormalizedBarcodeCode,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __cdecl GetNormalizedBarcodeCode(barCreator * param_1; map<int;std::basic_string<char;std::char_traits<char>;std::allocator<char>_>;std::less<int>;std::allocator<std::pair<int_const_;std::basic_string<char;std::char_traits<char>;std::allocator<char>_>_>_>_> * param_2)",false,2
+180028de0,FUN_180028de0,"undefined __fastcall FUN_180028de0(undefined8 param_1; byte * param_2)",false,2
+180029190,FUN_180029190,"undefined __fastcall FUN_180029190(jobstr * param_1; int * param_2; undefined4 param_3)",false,3
+180029390,FUN_180029390,"undefined __fastcall FUN_180029390(longlong param_1; ulonglong param_2)",false,2
+180029570,FUN_180029570,"undefined __fastcall FUN_180029570(void)",false,0
+180029590,FUN_180029590,"int __fastcall FUN_180029590(int * param_1; int * param_2; int param_3; longlong param_4; double param_5; double param_6; int param_7; undefined4 param_8; uint param_9; undefined4 param_10; int param_11; int param_12)",false,12
+1800298f0,FUN_1800298f0,"undefined __fastcall FUN_1800298f0(jobstr * param_1; byte * param_2; undefined4 param_3)",false,3
+18002aca0,FUN_18002aca0,"undefined8 * __fastcall FUN_18002aca0(undefined8 * param_1; ulonglong param_2; void * param_3; ulonglong param_4)",false,4
+18002ad90,FUN_18002ad90,"ulonglong __fastcall FUN_18002ad90(char param_1)",false,1
+18002ae30,FUN_18002ae30,"undefined8 * __fastcall FUN_18002ae30(undefined8 * param_1; void * param_2; void * param_3)",false,3
+18002af70,FUN_18002af70,"undefined8 * __fastcall FUN_18002af70(undefined8 * param_1; undefined8 param_2)",false,2
+18002afd0,FUN_18002afd0,"undefined8 * __fastcall FUN_18002afd0(undefined8 * param_1; undefined8 param_2)",false,2
+18002b030,FUN_18002b030,"undefined8 * __fastcall FUN_18002b030(undefined8 * param_1; undefined8 param_2)",false,2
+18002b090,FUN_18002b090,"undefined8 * __fastcall FUN_18002b090(undefined8 * param_1; undefined8 param_2)",false,2
+18002b0f0,FUN_18002b0f0,"longlong * __fastcall FUN_18002b0f0(longlong param_1; undefined8 * param_2; longlong param_3; undefined8 param_4)",false,4
+18002b1b0,FUN_18002b1b0,"undefined __fastcall FUN_18002b1b0(longlong * param_1; undefined8 param_2)",false,2
+18002b230,FUN_18002b230,"undefined __fastcall FUN_18002b230(undefined8 param_1; undefined8 param_2; longlong * param_3)",false,3
+18002b290,FUN_18002b290,"undefined8 __fastcall FUN_18002b290(uint * param_1)",false,1
+18002b600,FUN_18002b600,"undefined4 * __fastcall FUN_18002b600(uint * param_1; undefined4 * param_2; longlong * param_3)",false,3
+18002ba30,FUN_18002ba30,"undefined __fastcall FUN_18002ba30(longlong * param_1)",false,1
+18002bad0,FUN_18002bad0,"undefined __fastcall FUN_18002bad0(void)",false,0
+18002bae0,FUN_18002bae0,"longlong * __fastcall FUN_18002bae0(longlong * param_1; longlong * param_2; undefined8 * param_3)",false,3
+18002bcc0,FUN_18002bcc0,"longlong * __fastcall FUN_18002bcc0(longlong * param_1; longlong param_2; longlong * param_3; undefined8 param_4)",false,4
+18002be50,FUN_18002be50,"undefined __fastcall FUN_18002be50(longlong * param_1; undefined8 * param_2)",false,2
+18002bed0,FUN_18002bed0,"undefined __fastcall FUN_18002bed0(void)",false,0
+18002bee0,FUN_18002bee0,"undefined __fastcall FUN_18002bee0(void)",false,0
+18002bef0,FUN_18002bef0,"undefined8 * __fastcall FUN_18002bef0(undefined8 * param_1; undefined8 param_2; undefined8 * param_3; undefined8 * param_4)",false,4
+18002c0f0,FUN_18002c0f0,"undefined8 * __fastcall FUN_18002c0f0(undefined8 * param_1; longlong * param_2; undefined8 param_3; undefined8 param_4)",false,4
+18002c4a0,FUN_18002c4a0,"undefined8 * __fastcall FUN_18002c4a0(undefined8 * param_1; longlong * param_2)",false,2
+18002c610,FUN_18002c610,"uint * __fastcall FUN_18002c610(uint * param_1; uint * param_2)",false,2
+18002c9e0,FUN_18002c9e0,"undefined __fastcall FUN_18002c9e0(longlong param_1)",false,1
+18002caa0,FUN_18002caa0,"undefined __fastcall FUN_18002caa0(longlong * param_1)",false,1
+18002cb20,FUN_18002cb20,"undefined __fastcall FUN_18002cb20(undefined8 * param_1)",false,1
+18002cb60,FUN_18002cb60,"undefined __fastcall FUN_18002cb60(ulonglong * param_1)",false,1
+18002cba0,FUN_18002cba0,"undefined __fastcall FUN_18002cba0(ulonglong * param_1)",false,1
+18002cbe0,FUN_18002cbe0,"undefined __fastcall FUN_18002cbe0(longlong param_1)",false,1
+18002cc10,FUN_18002cc10,"undefined __fastcall FUN_18002cc10(longlong * param_1)",false,1
+18002ccc0,FUN_18002ccc0,"undefined __fastcall FUN_18002ccc0(longlong param_1)",false,1
+18002cd10,FUN_18002cd10,"undefined __fastcall FUN_18002cd10(longlong * param_1)",false,1
+18002cd70,FUN_18002cd70,"undefined __fastcall FUN_18002cd70(longlong * param_1)",false,1
+18002ce40,FUN_18002ce40,"undefined __fastcall FUN_18002ce40(longlong * param_1)",false,1
+18002cea0,FUN_18002cea0,"undefined * __fastcall FUN_18002cea0(void)",false,0
+18002ceb0,FUN_18002ceb0,"undefined8 * __fastcall FUN_18002ceb0(undefined8 * param_1; ulonglong param_2)",false,2
+18002cf90,FUN_18002cf90,"undefined8 * __fastcall FUN_18002cf90(undefined8 * param_1; ulonglong param_2)",false,2
+18002cfc0,FUN_18002cfc0,"undefined8 * __fastcall FUN_18002cfc0(undefined8 * param_1; uint param_2)",false,2
+18002d010,FUN_18002d010,"undefined8 * __fastcall FUN_18002d010(undefined8 * param_1; uint param_2)",false,2
+18002d060,FUN_18002d060,"undefined8 * __fastcall FUN_18002d060(undefined8 * param_1; ulonglong param_2)",false,2
+18002d0c0,FUN_18002d0c0,"undefined8 * __fastcall FUN_18002d0c0(undefined8 * param_1; ulonglong param_2)",false,2
+18002d0f0,FUN_18002d0f0,"XMPlBarcode * __fastcall FUN_18002d0f0(XMPlBarcode * param_1; longlong param_2)",false,2
+18002d570,FUN_18002d570,"undefined8 __fastcall FUN_18002d570(int * param_1)",false,1
+18002d5d0,FUN_18002d5d0,"undefined __fastcall FUN_18002d5d0(jobstr * param_1; barCreator * param_2)",false,2
+18002daa0,FUN_18002daa0,"undefined __fastcall FUN_18002daa0(void)",false,0
+18002db40,FUN_18002db40,"undefined __fastcall FUN_18002db40(jobstr * param_1)",false,1
+18002dd90,GetBarCodeName,"basic_string<char;std::char_traits<char>;std::allocator<char>_> __cdecl GetBarCodeName(BarID param_1)",false,1
+18002ddf0,GetBarcodeFromJob,"barCreator * __cdecl GetBarcodeFromJob(jobstr * param_1; Object * * param_2)",false,2
+18002def0,GetReusedType,"BarID __cdecl GetReusedType(BarID param_1)",false,1
+18002df90,FUN_18002df90,"undefined __fastcall FUN_18002df90(int * param_1; undefined8 * * * * param_2)",false,2
+18002e340,FUN_18002e340,"undefined __fastcall FUN_18002e340(jobstr * param_1)",false,1
+18002ee00,InitializeBarcodes,"void __cdecl InitializeBarcodes(void)",false,0
+18002f940,FUN_18002f940,"undefined __fastcall FUN_18002f940(jobstr * param_1)",false,1
+18002f970,FUN_18002f970,"undefined8 * __fastcall FUN_18002f970(longlong param_1; undefined8 * param_2)",false,2
+18002f990,FUN_18002f990,"undefined8 * __fastcall FUN_18002f990(longlong param_1; undefined8 * param_2)",false,2
+18002f9b0,FUN_18002f9b0,"undefined8 * __fastcall FUN_18002f9b0(longlong param_1; undefined8 * param_2)",false,2
+18002f9d0,FUN_18002f9d0,"undefined8 * __fastcall FUN_18002f9d0(longlong param_1; undefined8 * param_2)",false,2
+18002f9f0,FUN_18002f9f0,"undefined8 * __fastcall FUN_18002f9f0(undefined8 param_1; undefined8 * param_2)",false,2
+18002fa00,FUN_18002fa00,"undefined8 * __fastcall FUN_18002fa00(undefined8 param_1; undefined8 * param_2)",false,2
+18002fa10,FUN_18002fa10,"undefined8 __fastcall FUN_18002fa10(longlong param_1; undefined8 param_2; undefined8 param_3)",false,3
+18002fa30,FUN_18002fa30,"undefined __fastcall FUN_18002fa30(longlong param_1; undefined8 param_2)",false,2
+18002fa40,FUN_18002fa40,"undefined __fastcall FUN_18002fa40(longlong param_1; undefined8 param_2)",false,2
+18002fa50,FUN_18002fa50,"barCreator * __fastcall FUN_18002fa50(undefined8 param_1; barCreator * param_2; map<int;std::basic_string<char;std::char_traits<char>;std::allocator<char>_>;std::less<int>;std::allocator<std::pair<int_const_;std::basic_string<char;std::char_traits<char>;std::allocator<char>_>_>_>_> * param_3)",false,3
+18002fa80,FUN_18002fa80,"undefined8 * __fastcall FUN_18002fa80(undefined8 param_1; undefined8 * param_2; longlong param_3)",false,3
+18002faf0,FUN_18002faf0,"longlong * __fastcall FUN_18002faf0(longlong * param_1; longlong * param_2)",false,2
+18002fe90,FUN_18002fe90,"undefined __fastcall FUN_18002fe90(longlong * param_1; longlong param_2)",false,2
+18002fef0,FUN_18002fef0,"undefined __fastcall FUN_18002fef0(longlong param_1; longlong * param_2)",false,2
+18002ff60,FUN_18002ff60,"undefined __fastcall FUN_18002ff60(longlong * param_1; longlong * param_2)",false,2
+18002ffc0,FUN_18002ffc0,"TypeDescriptor * __fastcall FUN_18002ffc0(void)",false,0
+18002ffd0,FUN_18002ffd0,"TypeDescriptor * __fastcall FUN_18002ffd0(void)",false,0
+18002ffe0,FUN_18002ffe0,"TypeDescriptor * __fastcall FUN_18002ffe0(void)",false,0
+18002fff0,FUN_18002fff0,"TypeDescriptor * __fastcall FUN_18002fff0(void)",false,0
+180030000,FUN_180030000,"TypeDescriptor * __fastcall FUN_180030000(void)",false,0
+180030010,FUN_180030010,"TypeDescriptor * __fastcall FUN_180030010(void)",false,0
+180030020,FUN_180030020,"undefined __fastcall FUN_180030020(longlong * param_1)",false,1
+1800300e0,FUN_1800300e0,"undefined __fastcall FUN_1800300e0(longlong param_1)",false,1
+1800301e0,FUN_1800301e0,"longlong * __fastcall FUN_1800301e0(longlong * param_1; longlong * param_2; longlong * param_3; undefined8 param_4)",false,4
+180030430,FUN_180030430,"undefined1 __fastcall FUN_180030430(longlong * param_1)",false,1
+180030840,FUN_180030840,"undefined __fastcall FUN_180030840(char * param_1)",false,1
+1800308e0,FUN_1800308e0,"undefined __fastcall FUN_1800308e0(undefined8 * param_1)",false,1
+180030900,FUN_180030900,"undefined __fastcall FUN_180030900(uint * param_1)",false,1
+180030cc0,FUN_180030cc0,"undefined __fastcall FUN_180030cc0(uint * param_1)",false,1
+180031040,FUN_180031040,"undefined __fastcall FUN_180031040(longlong param_1)",false,1
+180031080,FUN_180031080,"undefined __fastcall FUN_180031080(longlong param_1)",false,1
+1800310e0,FUN_1800310e0,"undefined __fastcall FUN_1800310e0(longlong param_1)",false,1
+180031110,FUN_180031110,"undefined __fastcall FUN_180031110(longlong param_1)",false,1
+180031120,FUN_180031120,"longlong __fastcall FUN_180031120(longlong param_1; longlong param_2)",false,2
+180031150,FUN_180031150,"longlong __fastcall FUN_180031150(longlong param_1; longlong param_2)",false,2
+180031180,FUN_180031180,"undefined8 __fastcall FUN_180031180(undefined8 param_1; longlong param_2)",false,2
+1800311a0,FUN_1800311a0,"undefined8 __fastcall FUN_1800311a0(undefined8 param_1; longlong param_2)",false,2
+1800311d0,FUN_1800311d0,"undefined __fastcall FUN_1800311d0(longlong param_1)",false,1
+1800311e0,FUN_1800311e0,"undefined __fastcall FUN_1800311e0(longlong * param_1; longlong * param_2; longlong * param_3; longlong * param_4)",false,4
+1800314b0,FUN_1800314b0,"undefined __fastcall FUN_1800314b0(longlong * param_1; longlong * param_2; int param_3)",false,3
+180031560,FUN_180031560,"undefined __fastcall FUN_180031560(ulonglong * param_1; ulonglong * param_2)",false,2
+180031600,FUN_180031600,"undefined __fastcall FUN_180031600(undefined8 * param_1; undefined8 * param_2; char param_3; longlong * param_4; uint param_5)",false,5
+180031920,FUN_180031920,"undefined __fastcall FUN_180031920(longlong * param_1; undefined8 * param_2; undefined8 param_3; undefined8 param_4)",false,4
+180031a70,FUN_180031a70,"undefined __fastcall FUN_180031a70(undefined8 * param_1; undefined8 * param_2)",false,2
+180031c10,FUN_180031c10,"undefined8 * __fastcall FUN_180031c10(longlong param_1; undefined8 * param_2)",false,2
+180031ca0,FUN_180031ca0,"undefined __fastcall FUN_180031ca0(void)",false,0
+180031cc0,FUN_180031cc0,"undefined __fastcall FUN_180031cc0(longlong param_1)",false,1
+180031cd0,FUN_180031cd0,"undefined __fastcall FUN_180031cd0(longlong * param_1; ulonglong param_2; int * param_3)",false,3
+180031e70,FUN_180031e70,"int __fastcall FUN_180031e70(bigint * param_1; longlong param_2; int param_3; uint param_4)",false,4
+180032000,FUN_180032000,"longlong * __fastcall FUN_180032000(longlong * param_1; ulonglong param_2; char * param_3)",false,3
+180032150,FUN_180032150,"int * __fastcall FUN_180032150(int * param_1; longlong * param_2; int param_3; int param_4; undefined1 param_5)",false,5
+1800322b0,crebarean13,"undefined __thiscall crebarean13(void)",false,1
+180032300,crebarean8,"undefined __thiscall crebarean8(void)",false,1
+180032340,FUN_180032340,"undefined __fastcall FUN_180032340(longlong * param_1)",false,1
+1800323a0,FUN_1800323a0,"undefined __fastcall FUN_1800323a0(longlong param_1)",false,1
+180032570,FUN_180032570,"longlong * __fastcall FUN_180032570(longlong * param_1; longlong * param_2; longlong param_3)",false,3
+1800325e0,FUN_1800325e0,"undefined8 * __fastcall FUN_1800325e0(undefined8 * param_1; ulonglong param_2)",false,2
+180032610,FUN_180032610,"undefined8 * __fastcall FUN_180032610(undefined8 * param_1; ulonglong param_2)",false,2
+180032640,FUN_180032640,"undefined8 * __fastcall FUN_180032640(undefined8 * param_1; ulonglong param_2)",false,2
+180032680,FUN_180032680,"undefined8 * __fastcall FUN_180032680(undefined8 * param_1; ulonglong param_2)",false,2
+1800326c0,FUN_1800326c0,"undefined8 * __fastcall FUN_1800326c0(undefined8 * param_1; ulonglong param_2)",false,2
+180032700,FUN_180032700,"undefined8 * __fastcall FUN_180032700(undefined8 * param_1; ulonglong param_2)",false,2
+180032730,FUN_180032730,"undefined8 * __fastcall FUN_180032730(undefined8 * param_1; ulonglong param_2)",false,2
+180032780,FUN_180032780,"undefined8 * __fastcall FUN_180032780(undefined8 * param_1; ulonglong param_2)",false,2
+1800327b0,FUN_1800327b0,"undefined8 * __fastcall FUN_1800327b0(undefined8 * param_1; ulonglong param_2)",false,2
+180032860,FUN_180032860,"undefined8 * __fastcall FUN_180032860(undefined8 * param_1; ulonglong param_2)",false,2
+1800328f0,FUN_1800328f0,"bool __fastcall FUN_1800328f0(int * param_1; longlong param_2)",false,2
+180032aa0,FUN_180032aa0,"bool __fastcall FUN_180032aa0(int * param_1; longlong * param_2)",false,2
+180032c90,FUN_180032c90,"undefined __fastcall FUN_180032c90(int * param_1)",false,1
+180033040,FUN_180033040,"undefined __fastcall FUN_180033040(int * param_1)",false,1
+180033260,FUN_180033260,"bool __fastcall FUN_180033260(int * param_1; byte * param_2; undefined8 param_3; undefined8 param_4; char param_5; char param_6)",false,6
+180033650,FUN_180033650,"bool __fastcall FUN_180033650(int * param_1)",false,1
+1800337a0,FUN_1800337a0,"undefined __fastcall FUN_1800337a0(int * param_1)",false,1
+1800339b0,FUN_1800339b0,"undefined8 * __fastcall FUN_1800339b0(undefined8 * param_1; wchar_t * param_2)",false,2
+180033a50,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033ae0,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033b70,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033c00,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033c80,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033d10,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033da0,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033e50,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033f00,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180033fa0,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180034020,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+1800340b0,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180034100,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180034190,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180034240,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+1800342c0,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180034340,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180034380,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+1800343c0,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180034450,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+1800344e0,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+180034560,FUN_180034560,"undefined __fastcall FUN_180034560(uint * param_1; uint param_2; int param_3)",false,3
+1800347a0,FUN_1800347a0,"bool __fastcall FUN_1800347a0(int * param_1; char param_2; int param_3)",false,3
+1800348a0,FUN_1800348a0,"undefined8 __fastcall FUN_1800348a0(uint * param_1; undefined8 param_2; uint * param_3)",false,3
+180034d80,FUN_180034d80,"char __fastcall FUN_180034d80(int * param_1; undefined8 param_2; int * param_3)",false,3
+180036a60,FUN_180036a60,"ulonglong __fastcall FUN_180036a60(int * param_1; undefined1 * param_2; int * param_3)",false,3
+180036d70,GetStringForParser,"bool __thiscall GetStringForParser(char * param_1; int * param_2; int * param_3)",false,4
+180036e40,GetStringForParser,"bool __thiscall GetStringForParser(char * param_1; int * param_2; int * param_3)",false,4
+180036f10,GetStringForParser,"bool __thiscall GetStringForParser(char * param_1; int * param_2; eTYPE param_3)",false,4
+180037010,GetStringForParser,"bool __thiscall GetStringForParser(char * param_1; int * param_2)",false,3
+1800370c0,FUN_1800370c0,"undefined __fastcall FUN_1800370c0(undefined8 param_1; undefined8 param_2; undefined8 param_3; undefined8 param_4)",false,4
+180037230,FUN_180037230,"undefined __fastcall FUN_180037230(uint param_1; uint param_2; undefined8 param_3; undefined8 param_4)",false,4
+180037390,FUN_180037390,"undefined __fastcall FUN_180037390(undefined8 * param_1; uint param_2; uint param_3)",false,3
+1800374f0,FUN_1800374f0,"undefined __fastcall FUN_1800374f0(uint param_1; undefined8 param_2; undefined8 param_3; undefined8 param_4)",false,4
+180037630,FUN_180037630,"undefined __fastcall FUN_180037630(uint param_1; uint param_2; undefined8 param_3; undefined8 param_4)",false,4
+180037790,FUN_180037790,"ulonglong __fastcall FUN_180037790(longlong * param_1; longlong * param_2; ulonglong param_3)",false,3
+1800379c0,FUN_1800379c0,"undefined __fastcall FUN_1800379c0(void)",false,0
+1800379e0,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+180037a30,ascii,"void __thiscall ascii(char * param_1; __uint64 param_2)",false,3
+180037a40,code,"char * __thiscall code(void)",false,1
+180037a50,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180037aa0,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180037bc0,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180037c90,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180037d20,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180037d90,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180037e70,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180037ef0,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180037f80,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038070,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038120,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038180,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038240,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038310,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038390,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038480,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038550,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038610,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+1800386c0,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038710,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038760,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038830,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+1800388e0,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180038970,deallocate,"undefined __fastcall deallocate(undefined8 param_1; void * param_2; longlong param_3)",false,3
+1800389c0,factory,"barData * __cdecl factory(BarID param_1)",false,1
+180039410,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+1800394c0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039570,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039590,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039650,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039670,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039690,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+1800396e0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039760,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+1800397c0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039aa0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039ac0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039ae0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039b00,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039b20,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039c60,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039d60,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039d80,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180039f10,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003a040,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003a1d0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003a2c0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003a420,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003a5b0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003a740,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003a8d0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003a980,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003ab30,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003ace0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003ae70,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003b000,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003b130,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003b260,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003b370,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003b4e0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003b670,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+18003b7e0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003b890,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003b8f0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003b9a0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003ba00,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003ba40,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003baa0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003bb50,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003bbb0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003bd50,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003be90,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003bed0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003bf80,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003bfe0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003c0b0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003c110,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003c1f0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003c2d0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+18003c380,getClearAreaHeight,"bool __thiscall getClearAreaHeight(int * param_1)",false,2
+18003c390,getClearAreaHeight,"bool __thiscall getClearAreaHeight(int * param_1)",false,2
+18003c3a0,getClearAreaHeight,"bool __thiscall getClearAreaHeight(int * param_1)",false,2
+18003c3b0,getClearAreaHeight,"bool __thiscall getClearAreaHeight(int * param_1)",false,2
+18003c3c0,getClearAreaHeight,"bool __thiscall getClearAreaHeight(int * param_1)",false,2
+18003c3d0,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c430,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c450,getCode,"void __thiscall getCode(char * param_1; int param_2)",false,3
+18003c4d0,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c520,getCode,"void __thiscall getCode(char * param_1; int param_2)",false,3
+18003c5e0,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c630,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c720,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c750,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c840,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c890,getCode,"void __thiscall getCode(char * param_1; int param_2)",false,3
+18003c900,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003c990,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003ca30,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003ca50,getCode,"void __thiscall getCode(char * param_1; int param_2; int param_3)",false,4
+18003caf0,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003cb20,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003cdb0,getCode,"void __thiscall getCode(char * param_1; int param_2)",false,3
+18003ce70,getCode,"void __thiscall getCode(char * param_1)",false,2
+18003cee0,getHeight,"bool __thiscall getHeight(int * param_1)",false,2
+18003cef0,getHeight,"bool __thiscall getHeight(int * param_1)",false,2
+18003cf00,getHeight,"bool __thiscall getHeight(int * param_1)",false,2
+18003cf10,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003d1e0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003d4a0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003d6a0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003db00,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003e020,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003e540,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003e9d0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003ede0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003f350,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003f810,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+18003ff30,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180040610,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180040a10,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180040f80,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180041500,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+1800419f0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180042170,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180042560,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180042950,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180042cc0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180043010,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+1800432d0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180043880,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180043dd0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180044270,getString,"void __thiscall getString(char * param_1)",false,2
+1800442c0,FUN_1800442c0,"undefined __fastcall FUN_1800442c0(uint param_1; char * param_2)",false,2
+1800443e0,FUN_1800443e0,"ulonglong __fastcall FUN_1800443e0(longlong param_1; int param_2; int param_3)",false,3
+180044670,FUN_180044670,"undefined __fastcall FUN_180044670(longlong * param_1; char * param_2)",false,2
+1800447f0,setClearAreaHeight,"bool __thiscall setClearAreaHeight(int param_1)",false,2
+180044800,setCode,"bool __thiscall setCode(char * param_1; bool param_2; bool param_3)",false,4
+180044940,setCode,"bool __thiscall setCode(char * param_1; bool param_2)",false,3
+180044c50,setCode,"bool __thiscall setCode(char * param_1; bool param_2; bool param_3)",false,4
+180044ed0,setCode,"bool __thiscall setCode(char * param_1; int param_2)",false,3
+1800450d0,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180045550,setCode,"bool __thiscall setCode(char * param_1; int param_2)",false,3
+180045d90,setCode,"bool __thiscall setCode(char * param_1)",false,2
+1800462a0,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180046440,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180046760,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180046c10,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180046ea0,setCode,"bool __thiscall setCode(char * param_1; int param_2)",false,3
+180047070,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180047320,setCode,"bool __thiscall setCode(char * param_1)",false,2
+1800475c0,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180047710,setCode,"bool __thiscall setCode(char * param_1; int param_2; int param_3)",false,4
+180048210,setCode,"bool __thiscall setCode(char * param_1; int param_2)",false,3
+180048230,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180048240,setCode,"bool __thiscall setCode(char * param_1)",false,2
+1800484d0,setCode,"bool __thiscall setCode(char * param_1)",false,2
+1800486e0,setCode,"bool __thiscall setCode(char * param_1; int param_2)",false,3
+1800489b0,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180048c50,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180049580,setHeight,"bool __thiscall setHeight(int param_1)",false,2
+180049590,setHeight,"bool __thiscall setHeight(int param_1)",false,2
+1800495a0,FUN_1800495a0,"undefined8 __fastcall FUN_1800495a0(byte * param_1; int param_2; byte * param_3)",false,3
+180049ee0,FUN_180049ee0,"undefined8 __fastcall FUN_180049ee0(byte * param_1; byte * param_2)",false,2
+18004a030,string,"char * __thiscall string(void)",false,1
+18004a040,getOfferCode,"char * __thiscall getOfferCode(void)",false,1
+18004a050,FUN_18004a050,"undefined __fastcall FUN_18004a050(undefined1 * param_1; longlong param_2)",false,2
+18004a280,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a340,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a400,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a420,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a4b0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a4d0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a4f0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a540,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a560,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a5d0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a5f0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a610,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a630,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a650,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a670,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a7c0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a8d0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004a8f0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004aa80,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004abd0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004ad90,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004ae80,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004b000,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004b1c0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004b340,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004b500,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004b5b0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004b790,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004b970,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004bb30,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004bcf0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004be40,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004bf90,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004c0c0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004c260,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004c420,toFile,"void __thiscall toFile(fil * param_1)",false,2
+18004c5c0,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004c5e0,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004c630,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004c6c0,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004c710,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004c740,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004c790,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004c830,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004c880,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004ca00,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004cb20,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004cb50,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004cbf0,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004cc40,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004cd00,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004cdc0,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004ce80,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+18004cf10,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004d050,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004d240,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004d3f0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004d570,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004d6b0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004d880,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004d9d0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004db40,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004dd20,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004deb0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004dff0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004e190,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004e340,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004e4a0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004e680,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004e830,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004e9e0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004eb70,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004ecb0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004edf0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004efb0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004f150,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+18004f2c0,FUN_18004f2c0,"undefined8 * __fastcall FUN_18004f2c0(undefined8 * param_1; ulonglong param_2; undefined8 param_3; void * param_4; size_t param_5)",false,5
+18004f450,FUN_18004f450,"undefined8 * __fastcall FUN_18004f450(undefined8 * param_1; ulonglong param_2; undefined8 param_3; undefined1 param_4)",false,4
+18004f5c0,FUN_18004f5c0,"undefined8 * __fastcall FUN_18004f5c0(undefined8 * param_1; undefined8 * param_2)",false,2
+18004f830,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+18004f8e0,FUN_18004f8e0,"undefined __fastcall FUN_18004f8e0(void)",false,0
+18004f9b0,FUN_18004f9b0,"undefined __fastcall FUN_18004f9b0(undefined8 * param_1)",false,1
+18004fbb0,FUN_18004fbb0,"longlong * __fastcall FUN_18004fbb0(longlong * param_1; void * param_2; ulonglong param_3)",false,3
+18004fc40,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+180050670,checkBarcode,"bool __thiscall checkBarcode(void)",false,1
+180050800,checkDat,"bool __thiscall checkDat(void)",false,1
+180050830,checkString,"bool __cdecl checkString(char * param_1; __uint64 param_2)",false,2
+180050890,code,"char * __thiscall code(void)",false,1
+1800508b0,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180050950,fromEan128,"bool __thiscall fromEan128(char * param_1)",false,2
+180050ba0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180050bf0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180050d70,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+180050e10,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+180050f50,getClearAreaHeight,"bool __thiscall getClearAreaHeight(int * param_1)",false,2
+180050f60,getCode,"void __thiscall getCode(char * param_1)",false,2
+180050fd0,getCodeSize,"int __thiscall getCodeSize(void)",false,1
+180050ff0,getEan13,"barean13Typ __thiscall getEan13(void)",false,1
+180051130,getExpDate,"void __thiscall getExpDate(char * param_1)",false,2
+180051160,getFamily,"char * __thiscall getFamily(void)",false,1
+180051170,getFamily,"void __thiscall getFamily(char * param_1)",false,2
+180051190,getFormat,"int __thiscall getFormat(void)",false,1
+1800511a0,getHousholdId,"char * __thiscall getHousholdId(void)",false,1
+1800511b0,getHousholdId,"void __thiscall getHousholdId(char * param_1)",false,2
+1800511f0,getNsc,"void __thiscall getNsc(char * param_1)",false,2
+180051200,getOfferCode,"void __thiscall getOfferCode(char * param_1)",false,2
+180051230,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+1800520a0,getString,"void __thiscall getString(char * param_1)",false,2
+180052130,getTyp,"BarID __thiscall getTyp(void)",false,1
+180052140,getUpcA,"barupcaTyp __thiscall getUpcA(void)",false,1
+180052260,getValue,"char * __thiscall getValue(void)",false,1
+180052270,getValue,"void __thiscall getValue(char * param_1)",false,2
+180052290,getVendor,"char * __thiscall getVendor(void)",false,1
+1800522a0,getVendor,"void __thiscall getVendor(char * param_1)",false,2
+1800522d0,isGS1Code,"bool __thiscall isGS1Code(char * param_1)",false,2
+180052440,lookupSaveValue,"bool __thiscall lookupSaveValue(basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_1; int param_2; basic_string<char;struct_std::char_traits<char>;class_std::allocator<char>_> * param_3; basic_string<char;std::char_traits<char>;std::allocator<char>_> * param_4; int param_5; int param_6)",false,7
+180052f50,parseGS1Code,"bool __thiscall parseGS1Code(char * param_1)",false,2
+180053b40,setClearAreaHeight,"bool __thiscall setClearAreaHeight(int param_1)",false,2
+180053b50,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180053db0,setExpDate,"bool __thiscall setExpDate(char * param_1)",false,2
+180053ee0,setFamily,"bool __thiscall setFamily(char * param_1)",false,2
+180053f00,setFormat,"bool __thiscall setFormat(int param_1)",false,2
+180053f50,setGS1Force992,"void __thiscall setGS1Force992(bool param_1)",false,2
+180054010,setHousholdId,"bool __thiscall setHousholdId(char * param_1)",false,2
+180054060,setNsc,"bool __thiscall setNsc(char * param_1)",false,2
+1800540b0,setOfferCode,"bool __thiscall setOfferCode(char * param_1)",false,2
+180054100,setStr,"bool __cdecl setStr(char * param_1; char * param_2; int param_3; bool param_4)",false,4
+180054460,setTyp,"bool __thiscall setTyp(BarID param_1)",false,2
+180054490,setValue,"bool __thiscall setValue(char * param_1)",false,2
+1800544b0,setVendor,"bool __thiscall setVendor(char * param_1)",false,2
+1800544d0,string,"char * __thiscall string(void)",false,1
+1800544f0,toEan128,"void __thiscall toEan128(char * param_1)",false,2
+180054630,toFile,"void __thiscall toFile(fil * param_1)",false,2
+180054700,toFile,"void __thiscall toFile(fil * param_1)",false,2
+180054880,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+180054920,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+180054a30,toHumanReadable,"void __thiscall toHumanReadable(char * param_1)",false,2
+180054d10,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+180054e80,FUN_180054e80,"basic_ostream<char;std::char_traits<char>_> * __fastcall FUN_180054e80(basic_ostream<char;std::char_traits<char>_> * param_1; char * param_2; ulonglong param_3)",false,3
+1800550d0,FUN_1800550d0,"undefined8 * __fastcall FUN_1800550d0(undefined8 * param_1; undefined1 param_2)",false,2
+1800551f0,FUN_1800551f0,"longlong * __fastcall FUN_1800551f0(longlong * param_1; int * param_2)",false,2
+180055300,FUN_180055300,"ulonglong __fastcall FUN_180055300(undefined8 param_1; uint param_2; int param_3)",false,3
+180055450,FUN_180055450,"char __fastcall FUN_180055450(longlong param_1; longlong param_2)",false,2
+1800554e0,FUN_1800554e0,"undefined8 __fastcall FUN_1800554e0(longlong param_1)",false,1
+180055560,FUN_180055560,"longlong __fastcall FUN_180055560(longlong param_1)",false,1
+180055740,FUN_180055740,"undefined8 __fastcall FUN_180055740(longlong param_1; int param_2)",false,2
+1800557c0,FUN_1800557c0,"char __fastcall FUN_1800557c0(longlong param_1)",false,1
+1800567f0,FUN_1800567f0,"ulonglong __fastcall FUN_1800567f0(longlong param_1; uint param_2)",false,2
+180056950,FUN_180056950,"undefined __fastcall FUN_180056950(longlong param_1)",false,1
+1800574c0,FUN_1800574c0,"undefined __fastcall FUN_1800574c0(longlong param_1; undefined1 param_2)",false,2
+1800574d0,FUN_1800574d0,"undefined __fastcall FUN_1800574d0(undefined8 param_1)",false,1
+180057500,FUN_180057500,"undefined4 * __fastcall FUN_180057500(undefined4 * param_1; uint param_2)",false,2
+1800575a0,FUN_1800575a0,"int __fastcall FUN_1800575a0(longlong param_1; int param_2)",false,2
+1800576a0,FUN_1800576a0,"undefined4 __fastcall FUN_1800576a0(longlong param_1; int param_2)",false,2
+180057750,Equals,"bool __thiscall Equals(barData * param_1; bool param_2)",false,3
+1800577d0,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+180057860,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+180057880,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+1800579f0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180057e90,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+180058320,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180058340,setCode,"bool __thiscall setCode(char * param_1)",false,2
+180058360,FUN_180058360,"byte __fastcall FUN_180058360(longlong param_1; byte param_2; void * param_3; undefined8 param_4)",false,4
+1800589a0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+1800589c0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+180058b40,toFile,"void __thiscall toFile(fil * param_1)",false,2
+180058cc0,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+180058e40,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+180058fc0,~QRBarData,"void __thiscall ~QRBarData(void)",false,1
+180058fe0,changeCode,"bool __thiscall changeCode(char * param_1)",false,2
+180058ff0,clone,"barData * __thiscall clone(void)",false,1
+180059060,copy,"void __thiscall copy(barData * param_1; cliboatyp * param_2)",false,3
+1800590b0,fromFile,"void __thiscall fromFile(fil * param_1)",false,2
+1800590c0,fromFileExtra,"void __thiscall fromFileExtra(fil * param_1; int param_2)",false,3
+1800591b0,getParameters,"void __thiscall getParameters(vector<BarParameter;std::allocator<BarParameter>_> * param_1)",false,2
+1800596a0,toFile,"void __thiscall toFile(fil * param_1)",false,2
+1800596b0,toFileExtra,"void __thiscall toFileExtra(fil * param_1)",false,2
+1800597a0,updateCreatorDataAfterTransformation,"void __thiscall updateCreatorDataAfterTransformation(double param_1; double param_2; double param_3; double param_4)",false,5
+180059870,updpar,"void __thiscall updpar(jobstr * param_1; barData * param_2)",false,3
+180059930,FUN_180059930,"undefined4 * __fastcall FUN_180059930(longlong * param_1; void * param_2; undefined4 * param_3)",false,3
+180059ad0,FUN_180059ad0,"undefined8 * __fastcall FUN_180059ad0(longlong * param_1; void * param_2; undefined8 * param_3)",false,3
+180059c70,FUN_180059c70,"undefined8 * __fastcall FUN_180059c70(undefined8 * param_1)",false,1
+180059ca0,FID_conflict:~vector<CHN*___ptr64;std::allocator<CHN*___ptr64>_>,"void __thiscall FID_conflict:~vector<CHN*___ptr64;std::allocator<CHN*___ptr64>_>(void)",false,1
+180059d10,FUN_180059d10,"undefined __fastcall FUN_180059d10(longlong param_1; longlong param_2; longlong param_3; longlong param_4; longlong param_5)",false,5
+18005a380,FUN_18005a380,"undefined __fastcall FUN_18005a380(longlong param_1; longlong param_2; longlong param_3)",false,3
+18005a9d0,FUN_18005a9d0,"undefined __fastcall FUN_18005a9d0(longlong param_1; int param_2; int param_3; int param_4; int param_5; char param_6)",false,6
+18005acd0,FUN_18005acd0,"undefined __fastcall FUN_18005acd0(longlong param_1; longlong param_2)",false,2
+18005ae20,FUN_18005ae20,"undefined __fastcall FUN_18005ae20(longlong param_1; undefined8 * param_2)",false,2
+18005bce0,FUN_18005bce0,"undefined8 __fastcall FUN_18005bce0(longlong param_1; longlong param_2)",false,2
+18005bf50,FUN_18005bf50,"undefined __fastcall FUN_18005bf50(longlong param_1; int param_2)",false,2
+18005c060,FUN_18005c060,"undefined __fastcall FUN_18005c060(longlong param_1; int param_2)",false,2
+18005c100,FUN_18005c100,"int __fastcall FUN_18005c100(longlong param_1; longlong * param_2)",false,2
+18005c360,FUN_18005c360,"undefined8 * __fastcall FUN_18005c360(longlong param_1; undefined8 * param_2; longlong * param_3)",false,3
+18005ccb0,FUN_18005ccb0,"int __fastcall FUN_18005ccb0(longlong param_1; int param_2)",false,2
+18005ccf0,FUN_18005ccf0,"undefined1 * __fastcall FUN_18005ccf0(undefined8 param_1; int param_2)",false,2
+18005cd80,FUN_18005cd80,"char __fastcall FUN_18005cd80(longlong param_1)",false,1
+18005cd90,FUN_18005cd90,"uint __fastcall FUN_18005cd90(longlong param_1; int param_2)",false,2
+18005cdc0,FUN_18005cdc0,"undefined4 __fastcall FUN_18005cdc0(longlong param_1; int param_2)",false,2
+18005ced0,FUN_18005ced0,"undefined1 __fastcall FUN_18005ced0(longlong param_1; int param_2)",false,2
+18005cef0,FUN_18005cef0,"undefined4 __fastcall FUN_18005cef0(longlong param_1; int param_2)",false,2
+18005cfd0,FUN_18005cfd0,"ulonglong __fastcall FUN_18005cfd0(longlong param_1; int param_2)",false,2
+18005d040,deallocate,"undefined __fastcall deallocate(undefined8 param_1; void * param_2; longlong param_3)",false,3
+18005d090,FUN_18005d090,"undefined __fastcall FUN_18005d090(undefined8 param_1; undefined8 param_2; longlong * param_3)",false,3
+18005d0f0,BarCode,"undefined __thiscall BarCode(UsedBarcodesListItem * param_1)",false,2
+18005d110,BarCode,"undefined __thiscall BarCode(BarCode * param_1)",false,2
+18005d130,BarCodesController,"undefined __thiscall BarCodesController(void)",false,1
+18005d160,EventParameter,"undefined __thiscall EventParameter(EventParameter * param_1)",false,2
+18005d1a0,EventParameter,"undefined __thiscall EventParameter(BarCode * param_1)",false,2
+18005d1e0,Iterator,"undefined __thiscall Iterator(int param_1)",false,2
+18005d250,FUN_18005d250,"undefined __fastcall FUN_18005d250(longlong * param_1)",false,1
+18005d2b0,FUN_18005d2b0,"undefined __fastcall FUN_18005d2b0(longlong * param_1)",false,1
+18005d310,FUN_18005d310,"undefined __fastcall FUN_18005d310(longlong * param_1)",false,1
+18005d370,FUN_18005d370,"undefined __fastcall FUN_18005d370(longlong * param_1)",false,1
+18005d3d0,~BarCode,"void __thiscall ~BarCode(void)",false,1
+18005d440,~BarCodesController,"void __thiscall ~BarCodesController(void)",false,1
+18005d450,~EventParameter,"void __thiscall ~EventParameter(void)",false,1
+18005d460,FUN_18005d460,"undefined __fastcall FUN_18005d460(ContentChangesTracker * param_1)",false,1
+18005d4f0,operator=,"Iterator * __thiscall operator=(Iterator * param_1)",false,2
+18005d500,operator->,"BarCode * __thiscall operator->(void)",false,1
+18005d530,operator++,"Iterator * __thiscall operator++(void)",false,1
+18005d560,FUN_18005d560,"BarCode * __fastcall FUN_18005d560(BarCode * param_1; uint param_2)",false,2
+18005d5f0,FUN_18005d5f0,"EventDispatcher * __fastcall FUN_18005d5f0(EventDispatcher * param_1; uint param_2)",false,2
+18005d680,FUN_18005d680,"EventParameter * __fastcall FUN_18005d680(EventParameter * param_1; uint param_2)",false,2
+18005d710,FUN_18005d710,"ContentChangesTracker * __fastcall FUN_18005d710(ContentChangesTracker * param_1; uint param_2)",false,2
+18005d750,FUN_18005d750,"SoftmaskObjectsVisitor * __fastcall FUN_18005d750(SoftmaskObjectsVisitor * param_1; uint param_2)",false,2
+18005d790,FUN_18005d790,"SoftmaskVisitor * __fastcall FUN_18005d790(SoftmaskVisitor * param_1; uint param_2)",false,2
+18005d7d0,FUN_18005d7d0,"undefined __fastcall FUN_18005d7d0(longlong param_1; longlong param_2; longlong param_3)",false,3
+18005d870,FUN_18005d870,"undefined __fastcall FUN_18005d870(ContentChangesTracker * param_1; ulonglong param_2)",false,2
+18005d8a0,FUN_18005d8a0,"undefined4 __fastcall FUN_18005d8a0(undefined8 * param_1)",false,1
+18005dae0,FUN_18005dae0,"undefined __fastcall FUN_18005dae0(ContentChangesTracker * param_1; jobstr * param_2)",false,2
+18005ded0,GetBarCode,"BarCode * __thiscall GetBarCode(void)",false,1
+18005dee0,GetBarCodeObject,"Object * __thiscall GetBarCodeObject(void)",false,1
+18005def0,GetBarWidthReduction,"optional<ArtSys::Metric> __thiscall GetBarWidthReduction(void)",false,1
+18005dfa0,GetBegin,"Iterator __thiscall GetBegin(void)",false,1
+18005dfb0,GetCode,"basic_string<wchar_t;ArtSys::Core::uni16char_traits;std::allocator<wchar_t>_> __thiscall GetCode(void)",false,1
+18005dfd0,FUN_18005dfd0,"void * * __fastcall FUN_18005dfd0(undefined8 * param_1; void * * param_2)",false,2
+18005e130,GetEnd,"Iterator __thiscall GetEnd(void)",false,1
+18005e140,FUN_18005e140,"undefined * __fastcall FUN_18005e140(void)",false,0
+18005e200,GetMagnification,"optional<ArtSys::Metric> __thiscall GetMagnification(void)",false,1
+18005e2c0,GetType,"basic_string<wchar_t;ArtSys::Core::uni16char_traits;std::allocator<wchar_t>_> __thiscall GetType(void)",false,1
+18005e3a0,Instance,"BarCodesController * __cdecl Instance(void)",false,0
+18005e430,FUN_18005e430,"undefined __fastcall FUN_18005e430(longlong param_1; longlong param_2; longlong param_3)",false,3
+18005e650,SelectBarCode,"Object * __thiscall SelectBarCode(jobstr * param_1; BarCode * param_2)",false,3
+18005e6a0,SetBarCodeObject,"void __thiscall SetBarCodeObject(Object * param_1)",false,2
+18005e6b0,FUN_18005e6b0,"undefined __fastcall FUN_18005e6b0(longlong param_1; longlong param_2; char param_3)",false,3
+18005e9f0,FUN_18005e9f0,"undefined __fastcall FUN_18005e9f0(ContentChangesTracker * param_1; jobstr * param_2)",false,2
+18005f0e0,UpdateList,"void __thiscall UpdateList(jobstr * param_1)",false,2
+18005f110,FUN_18005f110,"ulonglong __fastcall FUN_18005f110(longlong param_1; Object * param_2)",false,2
+18005f1b0,FUN_18005f1b0,"ulonglong __fastcall FUN_18005f1b0(longlong param_1; Object * param_2)",false,2
+18005f250,FUN_18005f250,"undefined8 * __fastcall FUN_18005f250(longlong param_1; undefined8 * param_2)",false,2
+18005f270,FUN_18005f270,"undefined8 * __fastcall FUN_18005f270(longlong param_1; undefined8 * param_2)",false,2
+18005f290,FUN_18005f290,"undefined __fastcall FUN_18005f290(longlong param_1; undefined8 * param_2; undefined8 param_3; undefined8 param_4)",false,4
+18005f2b0,FUN_18005f2b0,"undefined __fastcall FUN_18005f2b0(longlong param_1; Error * param_2)",false,2
+18005f2c0,FUN_18005f2c0,"TypeDescriptor * __fastcall FUN_18005f2c0(void)",false,0
+18005f2d0,FUN_18005f2d0,"TypeDescriptor * __fastcall FUN_18005f2d0(void)",false,0
+18005f2e0,advance,"void __thiscall advance(int param_1)",false,2
+18005f330,FUN_18005f330,"ulonglong __fastcall FUN_18005f330(undefined8 param_1; ulonglong param_2)",false,2
+18005f3b0,equal,"bool __thiscall equal(Iterator * param_1)",false,2
+18005f3c0,FUN_18005f3c0,"int __fastcall FUN_18005f3c0(jobstr * param_1; longlong * param_2; longlong * param_3)",false,3
+18005f550,increment,"void __thiscall increment(void)",false,1
+18005f580,FUN_18005f580,"undefined __fastcall FUN_18005f580(void)",false,0
+18005f5b6,VisitObject,"bool __thiscall VisitObject(Object * param_1)",true,2
+18005f5bc,VisitCompound,"bool __thiscall VisitCompound(Sequence * param_1)",true,2
+18005f5c2,VisitSoftMask,"void __thiscall VisitSoftMask(Object * param_1; pattyp * param_2)",true,3
+18005f5c8,VisitCompound,"bool __thiscall VisitCompound(Sequence * param_1)",true,2
+18005f5ce,VisitObject,"bool __thiscall VisitObject(Object * param_1)",true,2
+18005f5da,GetBoxForPicture,"int __thiscall GetBoxForPicture(int param_1)",true,2
+18005f5e0,getCurrentUndoLevel,"int __thiscall getCurrentUndoLevel(void)",true,1
+18005f5e6,VectorizeText,"Object * __thiscall VectorizeText(Text * param_1)",true,2
+18005f5f2,isAttribute,"bool __thiscall isAttribute(void)",true,1
+18005f5f8,isCharData,"bool __thiscall isCharData(void)",true,1
+18005f5fe,isDtd,"bool __thiscall isDtd(void)",true,1
+18005f604,isDocument,"bool __thiscall isDocument(void)",true,1
+18005f60a,isElement,"bool __thiscall isElement(void)",true,1
+18005f610,setDtd,"void __thiscall setDtd(Dtd * param_1)",true,2
+18005f616,clone,"Object * __thiscall clone(void)",true,1
+18005f61c,toString,"basic_string<char;std::char_traits<char>;std::allocator<char>_> * __thiscall toString(void)",true,1
+18005f622,write,"void __thiscall write(OutStream * param_1)",true,2
+18005f62e,addReference,"void __thiscall addReference(void)",true,1
+18005f634,deleteReference,"void __thiscall deleteReference(void)",true,1
+18005f63a,InvalidateWhenPartsAreChanged,"bool __thiscall InvalidateWhenPartsAreChanged(void)",true,1
+18005f640,invalidate,"void __thiscall invalidate(Object * param_1)",true,2
+18005f646,revalidate,"void __thiscall revalidate(Object * param_1)",true,2
+18005f64c,toString,"char * __thiscall toString(char * param_1)",true,2
+18005f652,OnObjectRemove,"void __thiscall OnObjectRemove(Object * param_1)",true,2
+18005f66a,EndVisitObject,"void __thiscall EndVisitObject(Object * param_1)",true,2
+18005f670,VisitList,"bool __thiscall VisitList(List * param_1)",true,2
+18005f676,EndVisitList,"void __thiscall EndVisitList(List * param_1)",true,2
+18005f67c,EndVisitCompound,"void __thiscall EndVisitCompound(Sequence * param_1)",true,2
+18005f682,EndVisitGroup,"void __thiscall EndVisitGroup(Sequence * param_1)",true,2
+18005f688,VisitLayer,"bool __thiscall VisitLayer(Layer * param_1)",true,2
+18005f68e,EndVisitLayer,"void __thiscall EndVisitLayer(Layer * param_1)",true,2
+18005f694,VisitSpa,"bool __thiscall VisitSpa(SpatialTree * param_1)",true,2
+18005f69a,EndVisitSpa,"void __thiscall EndVisitSpa(SpatialTree * param_1)",true,2
+18005f6a0,VisitPath,"bool __thiscall VisitPath(Path * param_1)",true,2
+18005f6a6,EndVisitPath,"void __thiscall EndVisitPath(Path * param_1)",true,2
+18005f6ac,EndVisitText,"void __thiscall EndVisitText(Text * param_1)",true,2
+18005f6b2,VisitTip,"bool __thiscall VisitTip(Sequence * param_1)",true,2
+18005f6b8,EndVisitTip,"void __thiscall EndVisitTip(Sequence * param_1)",true,2
+18005f6be,VisitTop,"bool __thiscall VisitTop(Sequence * param_1)",true,2
+18005f6c4,EndVisitTop,"void __thiscall EndVisitTop(Sequence * param_1)",true,2
+18005f6ca,VisitTup,"bool __thiscall VisitTup(Sequence * param_1)",true,2
+18005f6d0,EndVisitTup,"void __thiscall EndVisitTup(Sequence * param_1)",true,2
+18005f6e8,_Xlength_error,"void __cdecl _Xlength_error(char * param_1)",true,1
+18005f6ee,_Xbad_function_call,"void __cdecl _Xbad_function_call(void)",true,0
+18005f6f4,_Xout_of_range,"void __cdecl _Xout_of_range(char * param_1)",true,1
+18005f6fa,imbue,"void __thiscall imbue(locale * param_1)",true,2
+18005f700,sync,"int __thiscall sync(void)",true,1
+18005f706,setbuf,"basic_streambuf<char;struct_std::char_traits<char>_> * __thiscall setbuf(char * param_1; __int64 param_2)",true,3
+18005f70c,xsputn,"__int64 __thiscall xsputn(char * param_1; __int64 param_2)",true,3
+18005f712,xsgetn,"__int64 __thiscall xsgetn(char * param_1; __int64 param_2)",true,3
+18005f718,uflow,"int __thiscall uflow(void)",true,1
+18005f71e,showmanyc,"__int64 __thiscall showmanyc(void)",true,1
+18005f724,_Unlock,"void __thiscall _Unlock(void)",true,1
+18005f72a,_Lock,"void __thiscall _Lock(void)",true,1
+18005f730,uncaught_exceptions,"int __cdecl uncaught_exceptions(void)",true,0
+18005f736,_Xinvalid_argument,"void __cdecl _Xinvalid_argument(char * param_1)",true,1
+18005f740,FUN_18005f740,"longlong __fastcall FUN_18005f740(undefined1[32] * param_1; undefined1[32] * param_2; char param_3)",false,3
+18005f834,`eh_vector_destructor_iterator',"void __cdecl `eh_vector_destructor_iterator'(void * param_1; __uint64 param_2; __uint64 param_3; _func_void_void_ptr * param_4)",false,4
+18005f8a0,__ArrayUnwind,"void __cdecl __ArrayUnwind(void * param_1; __uint64 param_2; __uint64 param_3; _func_void_void_ptr * param_4)",false,4
+18005f904,FUN_18005f904,"undefined __fastcall FUN_18005f904(size_t param_1)",false,1
+18005f940,free,"void __cdecl free(void * _Memory)",true,1
+18005f948,thunk_FUN_18005f904,"undefined __fastcall thunk_FUN_18005f904(size_t param_1)",true,1
+18005f950,free,"void __cdecl free(void * _Memory)",true,1
+18005f958,__GSHandlerCheck,"undefined8 __fastcall __GSHandlerCheck(undefined8 param_1; undefined8 param_2; undefined8 param_3; longlong param_4)",false,4
+18005f978,__GSHandlerCheckCommon,"ulonglong __fastcall __GSHandlerCheckCommon(undefined8 param_1; longlong param_2)",false,2
+18005f9d4,FID_conflict:__GSHandlerCheck_EH,"undefined __fastcall FID_conflict:__GSHandlerCheck_EH(longlong param_1; undefined8 param_2; undefined8 param_3; longlong param_4)",false,4
+18005fa70,__security_check_cookie,"void __cdecl __security_check_cookie(uintptr_t _StackCookie)",false,1
+18005fa90,FUN_18005fa90,"undefined8 * __fastcall FUN_18005fa90(undefined8 * param_1; ulonglong param_2)",false,2
+18005fabc,__scrt_acquire_startup_lock,"undefined8 __fastcall __scrt_acquire_startup_lock(void)",false,0
+18005faf8,__scrt_dllmain_after_initialize_c,"undefined8 __fastcall __scrt_dllmain_after_initialize_c(BarECC200 * param_1; vector<unsigned_char;std::allocator<unsigned_char>_> * param_2; EncodationType param_3)",false,3
+18005fb2c,FUN_18005fb2c,"bool __fastcall FUN_18005fb2c(void)",false,0
+18005fb44,FUN_18005fb44,"undefined1 __fastcall FUN_18005fb44(barCreator * param_1)",false,1
+18005fb6c,FUN_18005fb6c,"undefined1 __fastcall FUN_18005fb6c(barCreator * param_1)",false,1
+18005fb84,__scrt_dllmain_exception_filter,"undefined __fastcall __scrt_dllmain_exception_filter(undefined8 param_1; int param_2; undefined8 param_3; undefined * param_4; undefined4 param_5; undefined8 param_6)",false,6
+18005fbe4,__scrt_dllmain_uninitialize_c,"undefined __fastcall __scrt_dllmain_uninitialize_c(BarECC200 * param_1)",false,1
+18005fc14,FUN_18005fc14,"undefined __fastcall FUN_18005fc14(void)",false,0
+18005fc28,FUN_18005fc28,"longlong __fastcall FUN_18005fc28(barCreator * param_1)",false,1
+18005fc64,FUN_18005fc64,"undefined8 __fastcall FUN_18005fc64(uint param_1)",false,1
+18005fcf0,FUN_18005fcf0,"ulonglong __fastcall FUN_18005fcf0(longlong param_1)",false,1
+18005fd88,__scrt_release_startup_lock,"undefined __fastcall __scrt_release_startup_lock(char param_1)",false,1
+18005fdac,__scrt_uninitialize_crt,"undefined1 __fastcall __scrt_uninitialize_crt(barCreator * param_1; char param_2)",false,2
+18005fdd8,_onexit,"_onexit_t __cdecl _onexit(_onexit_t _Func)",false,1
+18005fe14,atexit,"int __cdecl atexit(_func_5014 * param_1)",false,1
+18005fe2c,FUN_18005fe2c,"undefined __fastcall FUN_18005fe2c(undefined4 * param_1)",false,1
+18005fe68,_Init_thread_footer,"undefined __fastcall _Init_thread_footer(int * param_1)",false,1
+18005fed4,FUN_18005fed4,"undefined __fastcall FUN_18005fed4(int * param_1)",false,1
+18005ff60,__chkstk,"undefined __fastcall __chkstk(void)",false,0
+18005ffb0,__raise_securityfailure,"undefined __fastcall __raise_securityfailure(_EXCEPTION_POINTERS * param_1)",false,1
+18005ffe4,FUN_18005ffe4,"undefined __fastcall FUN_18005ffe4(void)",false,0
+1800600b8,FUN_1800600b8,"undefined __fastcall FUN_1800600b8(void)",false,0
+1800600cc,FUN_1800600cc,"undefined __fastcall FUN_1800600cc(undefined4 param_1)",false,1
+180060168,capture_current_context,"undefined __fastcall capture_current_context(PCONTEXT param_1)",false,1
+1800601d8,capture_previous_context,"undefined __fastcall capture_previous_context(PCONTEXT param_1)",false,1
+18006024c,FUN_18006024c,"ulonglong __fastcall FUN_18006024c(barCreator * param_1; int param_2; longlong param_3)",false,3
+18006029c,FUN_18006029c,"undefined8 __fastcall FUN_18006029c(undefined8 param_1; undefined8 param_2; EncodationType param_3)",false,3
+1800603b4,FUN_1800603b4,"undefined1 __fastcall FUN_1800603b4(BarECC200 * param_1)",false,1
+180060434,dllmain_dispatch,"int __cdecl dllmain_dispatch(HINSTANCE__ * param_1; ulong param_2; void * param_3)",false,3
+180060568,entry,"undefined __fastcall entry(HINSTANCE__ * param_1; ulong param_2; void * param_3)",false,3
+1800605a8,FUN_1800605a8,"undefined8 __fastcall FUN_1800605a8(void)",false,0
+180060754,FUN_180060754,"undefined8 * __fastcall FUN_180060754(undefined8 * param_1)",false,1
+180060774,FUN_180060774,"undefined __fastcall FUN_180060774(void)",false,0
+180060794,free,"void __cdecl free(void * _Memory)",true,1
+18006079c,__scrt_is_ucrt_dll_in_use,"bool __fastcall __scrt_is_ucrt_dll_in_use(void)",false,0
+1800607a8,FUN_1800607a8,"undefined __fastcall FUN_1800607a8(void)",false,0
+1800607b0,FUN_1800607b0,"undefined __fastcall FUN_1800607b0(undefined4 param_1)",false,1
+1800608f8,__security_init_cookie,"void __cdecl __security_init_cookie(void)",false,0
+1800609a4,DllMain,"undefined8 __fastcall DllMain(HMODULE param_1; int param_2)",false,2
+1800609c8,FUN_1800609c8,"undefined __fastcall FUN_1800609c8(void)",false,0
+1800609d8,FUN_1800609d8,"undefined __fastcall FUN_1800609d8(void)",false,0
+1800609e4,FUN_1800609e4,"undefined * __fastcall FUN_1800609e4(void)",false,0
+1800609ec,FUN_1800609ec,"undefined __fastcall FUN_1800609ec(void)",false,0
+180060a08,FUN_180060a08,"undefined * __fastcall FUN_180060a08(void)",false,0
+180060a10,FUN_180060a10,"undefined __fastcall FUN_180060a10(void)",false,0
+180060a4c,FUN_180060a4c,"undefined __fastcall FUN_180060a4c(void)",false,0
+180060a90,_purecall,"undefined _purecall()",true,0
+180060a9c,__std_exception_copy,"undefined __std_exception_copy()",true,0
+180060aa2,__std_exception_destroy,"undefined __std_exception_destroy()",true,0
+180060aa8,_CxxThrowException,"void __stdcall _CxxThrowException(void * pExceptionObject; ThrowInfo * pThrowInfo)",true,2
+180060aae,__CxxFrameHandler4,"undefined __CxxFrameHandler4()",true,0
+180060ab4,memcmp,"int __cdecl memcmp(void * _Buf1; void * _Buf2; size_t _Size)",true,3
+180060aba,memcpy,"void * __cdecl memcpy(void * _Dst; void * _Src; size_t _Size)",true,3
+180060ac0,memmove,"void * __cdecl memmove(void * _Dst; void * _Src; size_t _Size)",true,3
+180060ac6,__RTDynamicCast,"undefined __RTDynamicCast()",true,0
+180060acc,memset,"void * __cdecl memset(void * _Dst; int _Val; size_t _Size)",true,3
+180060ad2,strchr,"char * __cdecl strchr(char * _Str; int _Val)",true,2
+180060ad8,memchr,"void * __cdecl memchr(void * _Buf; int _Val; size_t _MaxCount)",true,3
+180060ade,__std_type_info_compare,"undefined __std_type_info_compare()",true,0
+180060ae4,__current_exception,"undefined __current_exception()",true,0
+180060aea,__current_exception_context,"undefined __current_exception_context()",true,0
+180060af6,__std_type_info_destroy_list,"undefined __std_type_info_destroy_list()",true,0
+180060afc,ceil,"double __cdecl ceil(double _X)",true,1
+180060b02,floor,"double __cdecl floor(double _X)",true,1
+180060b08,pow,"double __cdecl pow(double _X; double _Y)",true,2
+180060b0e,sqrt,"double __cdecl sqrt(double _X)",true,1
+180060b14,terminate,"undefined terminate()",true,0
+180060b1a,_callnewh,"int __cdecl _callnewh(size_t _Size)",true,1
+180060b20,malloc,"void * __cdecl malloc(size_t _Size)",true,1
+180060b26,_seh_filter_dll,"undefined _seh_filter_dll()",true,0
+180060b2c,_configure_narrow_argv,"undefined _configure_narrow_argv()",true,0
+180060b32,_initialize_narrow_environment,"undefined _initialize_narrow_environment()",true,0
+180060b38,_initialize_onexit_table,"undefined _initialize_onexit_table()",true,0
+180060b3e,_register_onexit_function,"undefined _register_onexit_function()",true,0
+180060b44,_execute_onexit_table,"undefined _execute_onexit_table()",true,0
+180060b4a,_crt_atexit,"undefined _crt_atexit()",true,0
+180060b50,_cexit,"void __cdecl _cexit(void)",true,0
+180060b56,_initterm,"undefined _initterm()",true,0
+180060b5c,_initterm_e,"undefined _initterm_e()",true,0
+180060b62,free,"void __cdecl free(void * _Memory)",true,1
+180060b80,_guard_dispatch_icall,"undefined __fastcall _guard_dispatch_icall(void)",false,0
+180060ba0,_guard_dispatch_icall,"undefined __fastcall _guard_dispatch_icall(void)",true,0
+180060bb0,FUN_180060bb0,"undefined __fastcall FUN_180060bb0(undefined8 param_1; longlong param_2)",false,2
+180060cb0,FUN_180060cb0,"undefined __fastcall FUN_180060cb0(undefined8 param_1; longlong param_2)",false,2
+180060cd0,FUN_180060cd0,"undefined __fastcall FUN_180060cd0(undefined8 param_1; longlong param_2)",false,2
+180060d50,FUN_180060d50,"undefined __fastcall FUN_180060d50(undefined8 param_1; longlong param_2)",false,2
+180060d70,FUN_180060d70,"undefined __fastcall FUN_180060d70(undefined8 param_1; longlong param_2)",false,2
+180060dd0,FUN_180060dd0,"undefined __fastcall FUN_180060dd0(undefined8 param_1; longlong param_2)",false,2
+180060e00,FUN_180060e00,"undefined __fastcall FUN_180060e00(undefined8 param_1; longlong param_2)",false,2
+180060e30,FUN_180060e30,"undefined __fastcall FUN_180060e30(undefined8 param_1; longlong param_2)",false,2
+180060e60,FUN_180060e60,"undefined __fastcall FUN_180060e60(undefined8 param_1; longlong param_2)",false,2
+180060f10,FUN_180060f10,"undefined __fastcall FUN_180060f10(undefined8 param_1; longlong param_2)",false,2
+180060f80,FUN_180060f80,"undefined8 __fastcall FUN_180060f80(undefined8 param_1; longlong param_2)",false,2
+180061250,FUN_180061250,"undefined __fastcall FUN_180061250(undefined8 param_1; longlong param_2)",false,2
+1800612a0,FUN_1800612a0,"undefined __fastcall FUN_1800612a0(undefined8 param_1; longlong param_2)",false,2
+1800612c0,FUN_1800612c0,"undefined __fastcall FUN_1800612c0(undefined8 param_1; longlong param_2)",false,2
+1800612e0,FUN_1800612e0,"undefined __fastcall FUN_1800612e0(undefined8 param_1; longlong param_2)",false,2
+180061320,FUN_180061320,"undefined __fastcall FUN_180061320(undefined8 param_1; longlong param_2)",false,2
+180061390,FUN_180061390,"undefined __fastcall FUN_180061390(undefined8 param_1; longlong param_2)",false,2
+1800613f0,FUN_1800613f0,"undefined __fastcall FUN_1800613f0(undefined8 param_1; longlong param_2)",false,2
+180061430,FUN_180061430,"undefined __fastcall FUN_180061430(undefined8 param_1; longlong param_2)",false,2
+180061480,FUN_180061480,"undefined __fastcall FUN_180061480(undefined8 param_1; longlong param_2)",false,2
+180061510,FUN_180061510,"undefined __fastcall FUN_180061510(undefined8 param_1; longlong param_2)",false,2
+180061590,FUN_180061590,"undefined __fastcall FUN_180061590(undefined8 param_1; longlong param_2)",false,2
+180061660,FUN_180061660,"undefined __fastcall FUN_180061660(undefined8 param_1; longlong param_2)",false,2
+1800616d0,FUN_1800616d0,"undefined __fastcall FUN_1800616d0(undefined8 param_1; iterator_facade<class_BarCodesController::Iterator;class_BarCode;struct_boost::iterators::forward_traversal_tag;class_BarCode&___ptr64;__int64> * param_2)",false,2
+1800617a0,FUN_1800617a0,"undefined __fastcall FUN_1800617a0(undefined8 param_1; longlong param_2)",false,2
+1800617f0,FUN_1800617f0,"undefined __fastcall FUN_1800617f0(undefined8 param_1; longlong param_2)",false,2
+180061850,FUN_180061850,"undefined __fastcall FUN_180061850(void)",false,0
+180061870,FUN_180061870,"undefined __fastcall FUN_180061870(undefined8 param_1; longlong param_2)",false,2
+1800618c0,FUN_1800618c0,"undefined __fastcall FUN_1800618c0(undefined8 param_1; longlong param_2)",false,2
+180061920,FUN_180061920,"undefined __fastcall FUN_180061920(undefined8 param_1; longlong param_2)",false,2
+180061950,FUN_180061950,"undefined __fastcall FUN_180061950(undefined8 param_1; longlong param_2)",false,2
+180061a20,FUN_180061a20,"undefined __fastcall FUN_180061a20(undefined8 param_1; longlong param_2)",false,2
+180061a50,FUN_180061a50,"undefined __fastcall FUN_180061a50(undefined8 param_1; longlong param_2)",false,2
+180061ab0,FUN_180061ab0,"undefined __fastcall FUN_180061ab0(undefined8 param_1; longlong param_2)",false,2
+180061ad0,FUN_180061ad0,"undefined __fastcall FUN_180061ad0(undefined8 param_1; longlong param_2)",false,2
+180061b70,FUN_180061b70,"undefined __fastcall FUN_180061b70(undefined8 param_1; longlong param_2)",false,2
+180061ba0,FUN_180061ba0,"undefined __fastcall FUN_180061ba0(undefined8 param_1; longlong param_2)",false,2
+180061c60,FUN_180061c60,"undefined __fastcall FUN_180061c60(undefined8 param_1; longlong param_2)",false,2
+180061c80,FUN_180061c80,"undefined __fastcall FUN_180061c80(undefined8 param_1; longlong param_2)",false,2
+180061dc0,FUN_180061dc0,"undefined __fastcall FUN_180061dc0(undefined8 param_1; longlong param_2)",false,2
+180061e20,FUN_180061e20,"undefined __fastcall FUN_180061e20(undefined8 param_1; longlong param_2)",false,2
+180061e50,FUN_180061e50,"undefined __fastcall FUN_180061e50(undefined8 param_1; longlong param_2)",false,2
+180061f20,FUN_180061f20,"undefined __fastcall FUN_180061f20(undefined8 param_1; longlong param_2)",false,2
+180061f40,FUN_180061f40,"undefined __fastcall FUN_180061f40(undefined8 param_1; longlong param_2)",false,2
+180062000,FUN_180062000,"undefined __fastcall FUN_180062000(undefined8 param_1; longlong param_2)",false,2
+18006206c,FUN_18006206c,"undefined __fastcall FUN_18006206c(undefined8 param_1; longlong param_2)",false,2
+180062098,FUN_180062098,"undefined4 __fastcall FUN_180062098(undefined8 param_1; longlong param_2)",false,2
+1800620f7,FUN_1800620f7,"bool __fastcall FUN_1800620f7(undefined8 * param_1)",false,1
+18006210f,FUN_18006210f,"undefined __fastcall FUN_18006210f(undefined8 param_1; longlong param_2)",false,2
+180062126,FUN_180062126,"undefined __fastcall FUN_180062126(undefined8 param_1; longlong param_2)",false,2
+18006213f,FUN_18006213f,"undefined __fastcall FUN_18006213f(void)",false,0
+180062153,FUN_180062153,"undefined __fastcall FUN_180062153(undefined8 * param_1; longlong param_2)",false,2
+1800621e0,FUN_1800621e0,"undefined __fastcall FUN_1800621e0(void)",false,0
+180062250,FUN_180062250,"undefined __fastcall FUN_180062250(void)",false,0
+1800622d0,FUN_1800622d0,"undefined __fastcall FUN_1800622d0(void)",false,0
+180062310,FUN_180062310,"undefined __fastcall FUN_180062310(void)",false,0
+180062350,FUN_180062350,"undefined __fastcall FUN_180062350(void)",false,0
+1800623c0,FUN_1800623c0,"undefined __fastcall FUN_1800623c0(void)",false,0
+180062430,FUN_180062430,"undefined __fastcall FUN_180062430(void)",false,0
+180062450,FUN_180062450,"undefined __fastcall FUN_180062450(void)",false,0
+1800624d0,FUN_1800624d0,"undefined __fastcall FUN_1800624d0(void)",false,0

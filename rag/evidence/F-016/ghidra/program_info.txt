@@ -1,0 +1,21 @@
+Program: DocumentVariableData.dll
+ExecutablePath: /C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/DocumentVariableData.dll
+ExecutableFormat: Portable Executable (PE)
+ImageBase: 180000000
+Language: x86:LE:64:default
+CompilerSpec: windows
+PointerSize: 8
+
+Sections:
+  Headers    180000000 size=0x400 exec=false write=false initialized=true
+  .text      180001000 size=0xCA000 exec=true write=false initialized=true
+  .rdata     1800cb000 size=0x55000 exec=false write=false initialized=true
+  .data      180120000 size=0x24000 exec=false write=true initialized=true
+  .pdata     180144000 size=0xA000 exec=false write=false initialized=true
+  .rsrc      18014e000 size=0x1000 exec=false write=false initialized=true
+  .reloc     18014f000 size=0x4000 exec=false write=false initialized=true
+  tdb        ff00000000 size=0x1850 exec=false write=true initialized=true
+
+FunctionCount: 4140
+SymbolCount(all): 33066
+DataTypeCount: 958

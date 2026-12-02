@@ -1,0 +1,44 @@
+# DocumentPlacedArt.dll (ArtPro+ v24.03.10017) - strings filtradas (39 linhas)
+# SHA-256 610EBB5D5429BAA2154AE2C941D28B5D4273C1758911CBAC57E0EBDD977FE119
+# Fonte: strings64 -n 8 -> DocumentPlacedArt_v240.strings.raw.txt (744 linhas)
+# Filtro: remove mangled names, RTTI type descriptors, cadeia de certificado/CRL, imports de runtime/API do sistema e ruido de disassembly.
+#
+Unknown exception
+bad array new length
+string too long
+map/set too long
+bad cast
+call to empty boost::function
+boost::bad_any_cast: failed conversion using boost::any_cast
+unknown boost::container exception
+embedded
+PlacedArt
+list too long
+vector too long
+get_next_capacity, allocator's max size reached
+BleedBox
+MediaBox
+Esko_PlacedArt
+LastModified
+Cropping
+Unrecognized page box
+Placed Art module
+abcdefghijklmnopqrstuvwxyz
+Unknown error (%d)
+No message text available for error %d
+Already open
+End of file
+Element not found
+The descriptor does not fit into the select call's fd_set
+asio.misc error
+Placed Art
+[name1][ext1]
+[path1][name1][ext1]
+File path to the first placed art
+File name of the first placed art
+File extension of the first placed art
+File path to the first linked image
+File name of the first linked image
+File extension of the first linked image
+bad allocation
+terminate

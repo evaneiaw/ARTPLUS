@@ -1,0 +1,26 @@
+# DocumentBarCode.dll -- decompile targets (F-019)
+18000da80  # BarCode::BarCode (ctor, 3 params)
+18000dc30  # BarCode::BarCode (ctor, 2 params)
+18000dcc0  # BarCode::BarCode (ctor, 3 params variant)
+18000e340  # BarCode::~BarCode
+18001f060  # Create (factory candidate)
+18001eac0  # BarCodeModule::BarCodeModule
+18001f120  # BarCodeModule::IsBarCodeTypeSupported
+18000fd40  # BarCode::GetMulticolorSeparations
+18000fe40  # BarCode::SetMulticolorSeparations
+1800304a0  # SetMulticolorSeparations (content variant)
+180030280  # SetMulticolorAll
+180030390  # SetMulticolorOverprint
+180047340  # ParametersAction::ConvertMulticolorSeparationsSelf
+180030700  # GetNarrowBarRatio
+180030790  # GetNarrowBarWidth
+180030940  # SetNarrowBarRatio (BarCode&)
+1800311f0  # SetNarrowBarWidthAndRatio
+180028b40  # ConvertToBarCode
+180046e20  # AddBarcode
+180006460  # AddBarCodeAction::AddBarCodeAction
+1800089b0  # AddBarCodeAction::GetBarCode
+18005b7f0  # Regenerate
+18005c920  # AddCheckDigit
+18002b7f0  # GetQRErrorCorrection
+18005db90  # GetDataMatrixSymbolSize

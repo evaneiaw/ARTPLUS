@@ -1,0 +1,111 @@
+StringAddr,Value,FromAddr,FromFunction,RefType
+18001e588,"Esko_DimensionObject",18001e578,-,DATA
+18001e5a0,"Dimensions module",18000dc08,GetName,READ
+18001ea40,"Arrowhead",1800105fb,FUN_1800103d0,READ
+18001ea40,"Arrowhead",1800164a1,FUN_1800162d0,DATA
+18001ea40,"Arrowhead",180010e39,FUN_1800103d0,DATA
+18001eb68,"Unsupported Unit",1800125a7,FUN_180011840,DATA
+18001eb68,"Unsupported Unit",1800125ae,FUN_180011840,DATA
+18001eb88,"dimension.bounds",180012175,FUN_180011840,DATA
+18001eba0,"[width] [unit]",1800121f2,FUN_180011840,DATA
+18001ebb0,"[height] [unit]",18001221c,FUN_180011840,DATA
+18001ebc8,"decimals",1800123a3,FUN_180011840,DATA
+18001ebd8,"mindecimals",1800123e5,FUN_180011840,DATA
+18001ec08,"Unsupported Font",180013e66,FUN_180013ae0,DATA
+18001ec08,"Unsupported Font",180013e6d,FUN_180013ae0,DATA
+18001ec20,"Unsupported Arrowhead Size",180012a7a,FUN_180012620,DATA
+18001ec20,"Unsupported Arrowhead Size",180012a81,FUN_180012620,DATA
+18001ec20,"Unsupported Arrowhead Size",180012a96,FUN_180012620,DATA
+18001ec20,"Unsupported Arrowhead Size",180012a9d,FUN_180012620,DATA
+18001ec20,"Unsupported Arrowhead Size",180012a42,FUN_180012620,DATA
+18001ec20,"Unsupported Arrowhead Size",180012a49,FUN_180012620,DATA
+18001ec40,"Unsupported Arrowhead Style",180012a5e,FUN_180012620,DATA
+18001ec40,"Unsupported Arrowhead Style",180012a65,FUN_180012620,DATA
+18001ec78,"Dimensions",18001556f,FUN_180015460,READ
+18001ec78,"Dimensions",180015747,FUN_180015460,READ
+18001ec78,"Dimensions",180012bba,FUN_180012ac0,DATA
+18001ec78,"Dimensions",180012bc1,FUN_180012ac0,DATA
+18001ec88,"Import Profile without line attributes for 'Dimensions' group",180012dff,FUN_180012ac0,DATA
+18001ec88,"Import Profile without line attributes for 'Dimensions' group",180012e06,FUN_180012ac0,DATA
+18001f1d0,"mindecimals:0;",180016c5c,FUN_180016bf0,DATA
+18001f1d0,"mindecimals:0;",180017243,FUN_180016bf0,READ
+18001f1d0,"mindecimals:0;",18001724a,FUN_180016bf0,PARAM
+18001f1e8,"decimals:",180017109,FUN_180016bf0,DATA
+18001f1e8,"decimals:",18001712b,FUN_180016bf0,DATA
+18001f1f4,"unit:",180016fb8,FUN_180016bf0,DATA
+18001f1f4,"unit:",180016fdc,FUN_180016bf0,DATA
+18001f200,"] [unit] ",180016e82,FUN_180016bf0,DATA
+18001f200,"] [unit] ",180016ea4,FUN_180016bf0,DATA
+18001f220,"id:dimension.bounds; ",180016dba,FUN_180016bf0,READ
+18001f268,"Dimensions and text",1800155da,FUN_180015460,READ
+1800242d4,"DocumentDimensions.dll",180023ffc,-,DATA
+1800242eb,"??0?$ConstVisitor@VBox@DocumentDimensions@@@ArtDoc@@QEAA@AEBV01@@Z",180024130,-,DATA
+18002432e,"??0?$ConstVisitor@VBox@DocumentDimensions@@@ArtDoc@@QEAA@XZ",180024134,-,DATA
+18002436a,"??0?$Visitor@VBox@DocumentDimensions@@@ArtDoc@@QEAA@AEBV01@@Z",180024138,-,DATA
+1800243a8,"??0?$Visitor@VBox@DocumentDimensions@@@ArtDoc@@QEAA@XZ",18002413c,-,DATA
+1800243df,"??0Box@DocumentDimensions@@IEAA@AEBV01@AEAVCloneStrategy@ArtDoc@@@Z",180024140,-,DATA
+180024423,"??0Box@DocumentDimensions@@QEAA@VPrivateKey@01@AEBUBoxProperties@1@@Z",180024144,-,DATA
+180024469,"??0DimensionsModule@DocumentDimensions@@QEAA@XZ",180024148,-,DATA
+180024499,"??0Factory@Box@DocumentDimensions@@QEAA@$$QEAV012@@Z",18002414c,-,DATA
+1800244ce,"??0Factory@Box@DocumentDimensions@@QEAA@AEBVDocument@ArtDoc@@AEBUBoxProperties@2@@Z",180024150,-,DATA
+180024522,"??0RowsAndColumnsCorrectedError@DocumentDimensions@@QEAA@AEBV01@@Z",180024154,-,DATA
+180024565,"??0RowsAndColumnsCorrectedError@DocumentDimensions@@QEAA@XZ",180024158,-,DATA
+1800245a1,"??1?$ConstVisitor@VBox@DocumentDimensions@@@ArtDoc@@MEAA@XZ",18002415c,-,DATA
+1800245dd,"??1?$Visitor@VBox@DocumentDimensions@@@ArtDoc@@MEAA@XZ",180024160,-,DATA
+180024614,"??1Box@DocumentDimensions@@UEAA@XZ",180024164,-,DATA
+180024637,"??1DimensionsModule@DocumentDimensions@@UEAA@XZ",180024168,-,DATA
+180024667,"??1Factory@Box@DocumentDimensions@@QEAA@XZ",18002416c,-,DATA
+180024692,"??1RowsAndColumnsCorrectedError@DocumentDimensions@@UEAA@XZ",180024170,-,DATA
+1800246ce,"??4?$ConstVisitor@VBox@DocumentDimensions@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z",180024174,-,DATA
+180024717,"??4?$Visitor@VBox@DocumentDimensions@@@ArtDoc@@QEAAAEAV01@AEBV01@@Z",180024178,-,DATA
+18002475b,"??4RowsAndColumnsCorrectedError@DocumentDimensions@@QEAAAEAV01@AEBV01@@Z",18002417c,-,DATA
+1800247a4,"??_7?$ConstVisitor@VBox@DocumentDimensions@@@ArtDoc@@6B@",180024180,-,DATA
+1800247dd,"??_7?$Visitor@VBox@DocumentDimensions@@@ArtDoc@@6B@",180024184,-,DATA
+180024811,"??_7Box@DocumentDimensions@@6B?$ListItem@VContentObject@ArtDoc@@@Detail@ArtDoc@@@",180024188,-,DATA
+180024863,"??_7Box@DocumentDimensions@@6BVisitable@ArtDoc@@@",18002418c,-,DATA
+180024895,"??_7DimensionsModule@DocumentDimensions@@6B@",180024190,-,DATA
+1800248c2,"??_7RowsAndColumnsCorrectedError@DocumentDimensions@@6B@",180024194,-,DATA
+1800248fb,"??_8DimensionsModule@DocumentDimensions@@7B@",180024198,-,DATA
+180024928,"??_DDimensionsModule@DocumentDimensions@@QEAAXXZ",18002419c,-,DATA
+180024959,"?Accept@Box@DocumentDimensions@@UEAAXAEAVVisitorBase@ArtDoc@@@Z",1800241a0,-,DATA
+180024999,"?Accept@Box@DocumentDimensions@@UEBAXAEAVConstVisitorBase@ArtDoc@@@Z",1800241a4,-,DATA
+1800249de,"?AddDimensionArrow@Factory@Box@DocumentDimensions@@AEBAXAEBV?$PointBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@0AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@5@1_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",1800241a8,-,DATA
+180024ad1,"?AddGridLine@Factory@Box@DocumentDimensions@@AEBAXAEBV?$PointBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@0@Z",1800241ac,-,DATA
+180024b40,"?Clone@Box@DocumentDimensions@@UEBAPEAV12@AEAVCloneStrategy@ArtDoc@@@Z",1800241b0,-,DATA
+180024b87,"?Clone@RowsAndColumnsCorrectedError@DocumentDimensions@@UEBAPEAV12@XZ",1800241b4,-,DATA
+180024bcd,"?Create@DimensionsModule@DocumentDimensions@@SA?AV?$unique_ptr@VModule@ArtDoc@@U?$default_delete@VModule@ArtDoc@@@std@@@std@@XZ",1800241b8,-,DATA
+180024c4d,"?EndVisit@?$ConstVisitor@VBox@DocumentDimensions@@@ArtDoc@@UEAAXAEBVBox@DocumentDimensions@@@Z",1800241bc,-,DATA
+180024cac,"?EndVisit@?$Visitor@VBox@DocumentDimensions@@@ArtDoc@@UEAAXAEAVBox@DocumentDimensions@@@Z",1800241c0,-,DATA
+180024d06,"?GetBoxProperties@Box@DocumentDimensions@@QEBAAEBUBoxProperties@2@XZ",1800241c4,-,DATA
+180024d4b,"?GetDistanceString@Factory@Box@DocumentDimensions@@AEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@_N@Z",1800241c8,-,DATA
+180024e05,"?GetName@DimensionsModule@DocumentDimensions@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",1800241cc,-,DATA
+180024e7a,"?GetResult@Factory@Box@DocumentDimensions@@QEAA?AV?$unique_ptr@VBox@DocumentDimensions@@U?$default_delete@VBox@DocumentDimensions@@@std@@@std@@XZ",1800241d0,-,DATA
+180024f0c,"?SetArrowHead@Factory@Box@DocumentDimensions@@QEAAAEAV123@W4ArrowHead@3@@Z",1800241d4,-,DATA
+180024f57,"?SetBottomClearDistance@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",1800241d8,-,DATA
+180024fdc,"?SetBottomMargin@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",1800241dc,-,DATA
+18002505a,"?SetBoxOrigin@Factory@Box@DocumentDimensions@@QEAAAEAV123@W4BoxOrigin@3@@Z",1800241e0,-,DATA
+1800250a5,"?SetColumnWidths@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$vector@V?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@V?$allocator@V?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@std@@@std@@@Z",1800241e4,-,DATA
+180025181,"?SetDimension@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$DimensionBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",1800241e8,-,DATA
+1800251fb,"?SetDoMarkBottomSide@Factory@Box@DocumentDimensions@@QEAAAEAV123@_N@Z",1800241ec,-,DATA
+180025241,"?SetDoMarkLeftSide@Factory@Box@DocumentDimensions@@QEAAAEAV123@_N@Z",1800241f0,-,DATA
+180025285,"?SetDoMarkRightSide@Factory@Box@DocumentDimensions@@QEAAAEAV123@_N@Z",1800241f4,-,DATA
+1800252ca,"?SetDoMarkTopSide@Factory@Box@DocumentDimensions@@QEAAAEAV123@_N@Z",1800241f8,-,DATA
+18002530d,"?SetFont@Factory@Box@DocumentDimensions@@QEAAAEAV123@V?$shared_ptr@$$CBVFont@ArtFont@@@std@@@Z",1800241fc,-,DATA
+18002536c,"?SetFontSize@Factory@Box@DocumentDimensions@@QEAAAEAV123@N@Z",180024200,-,DATA
+1800253a9,"?SetLeftClearDistance@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",180024204,-,DATA
+18002542c,"?SetLeftMargin@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",180024208,-,DATA
+1800254a8,"?SetLineStyle@Factory@Box@DocumentDimensions@@QEAAAEAV123@W4LineStyle@3@@Z",18002420c,-,DATA
+1800254f3,"?SetLineWidth@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",180024210,-,DATA
+18002556e,"?SetPrecision@Factory@Box@DocumentDimensions@@QEAAAEAV123@_K@Z",180024214,-,DATA
+1800255ad,"?SetRemoveZeros@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEB_N@Z",180024218,-,DATA
+1800255f1,"?SetRepresentationRectangle@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$RectangleBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",18002421c,-,DATA
+180025679,"?SetRightClearDistance@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",180024220,-,DATA
+1800256fd,"?SetRightMargin@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",180024224,-,DATA
+18002577a,"?SetRowHeights@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$vector@V?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@V?$allocator@V?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@std@@@std@@@Z",180024228,-,DATA
+180025854,"?SetSeparationName@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",18002422c,-,DATA
+1800258d7,"?SetTopClearDistance@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",180024230,-,DATA
+180025959,"?SetTopMargin@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBV?$CoordinateBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@Z",180024234,-,DATA
+1800259d4,"?SetUnit@Factory@Box@DocumentDimensions@@QEAAAEAV123@AEBVUnit@Localization@@@Z",180024238,-,DATA
+180025a23,"?Visit@?$ConstVisitor@VBox@DocumentDimensions@@@ArtDoc@@UEAA_NAEBVBox@DocumentDimensions@@@Z",18002423c,-,DATA
+180025a80,"?Visit@?$Visitor@VBox@DocumentDimensions@@@ArtDoc@@UEAA_NAEAVBox@DocumentDimensions@@@Z",180024240,-,DATA
+180025ad8,"?kModuleID@DimensionsModule@DocumentDimensions@@2HB",180024244,-,DATA

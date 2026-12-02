@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArtPlus - pipeline /auto (tempo real)</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --fg:#e6edf3;
+           --dim:#8b949e; --acc:#58a6ff; --ok:#3fb950; --warn:#d29922; --bad:#f85149; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:24px; background:var(--bg); color:var(--fg);
+          font:14px/1.5 "Cascadia Mono", Consolas, ui-monospace, monospace; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  h2 { font-size:12px; margin:18px 0 8px; color:var(--dim); text-transform:uppercase;
+        letter-spacing:1px; }
+  .sub { color:var(--dim); font-size:12px; margin-bottom:18px; }
+  .top { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px;
+           padding:14px 16px; flex:1; min-width:160px; }
+  .card .k { color:var(--dim); font-size:11px; text-transform:uppercase; letter-spacing:1px; }
+  .card .v { font-size:24px; font-weight:600; margin-top:6px; }
+  .card .n { color:var(--dim); font-size:11px; margin-top:4px; }
+  .bar { height:14px; background:#21262d; border:1px solid var(--line);
+          border-radius:8px; overflow:hidden; margin:10px 0 4px; }
+  .bar > i { display:block; height:100%; width:40%;
+              background:linear-gradient(90deg,#1f6feb,var(--ok)); transition:width .4s ease; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; margin:8px 0 18px;
+             color:var(--dim); font-size:11px; }
+  .legend span { display:flex; align-items:center; gap:6px; }
+  .dot { width:10px; height:10px; border-radius:50%; display:inline-block; }
+  .stages { display:flex; flex-direction:column; gap:10px; }
+  .stage { display:flex; align-items:center; gap:14px; background:var(--card);
+            border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .light { width:16px; height:16px; border-radius:50%; flex-shrink:0; }
+  .pulse { animation:pulse 1.2s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { transform:scale(1); opacity:1 }
+                      50% { transform:scale(1.35); opacity:.7 } }
+  .info { flex:1; min-width:0; }
+  .label { font-weight:600; }
+  .agent { color:var(--acc); font-size:11px; }
+  .desc { color:var(--dim); font-size:11px; }
+  .detail { color:var(--warn); font-size:11px; margin-top:4px; }
+  .badge { font-size:11px; font-weight:600; padding:4px 8px; border:1px solid;
+            border-radius:6px; white-space:nowrap; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:10px; }
+  .feature { background:var(--card); border:1px solid var(--line); border-left:4px solid;
+              border-radius:8px; padding:10px 12px; cursor:pointer; }
+  .feature.live { outline:2px solid var(--warn); }
+  .feature.selected { outline:2px solid var(--acc); }
+  .fhead { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .fid { font-weight:700; }
+  .flabel { font-size:10px; font-weight:700; letter-spacing:.5px; }
+  .fnote { color:var(--dim); font-size:10px; margin-top:6px; line-height:1.35; }
+  .logbox { background:var(--card); border:1px solid var(--line); border-radius:10px;
+             padding:12px 14px; max-height:200px; overflow:auto; }
+  .logline { font-size:11px; margin:2px 0; }
+  .logline .t { color:var(--dim); margin-right:8px; }
+  .logline.dim { color:var(--dim); font-style:italic; }
+  footer { color:var(--dim); font-size:11px; margin-top:18px; }
+  .empty { color:var(--dim); font-style:italic; padding:12px; }
+  .detail-panel { background:var(--card); border:1px solid var(--line); border-radius:12px;
+                  padding:16px; margin-top:14px; }
+  .detail-head { display:flex; justify-content:space-between; align-items:center; gap:12px;
+                 margin-bottom:10px; flex-wrap:wrap; }
+  .detail-title { font-size:22px; font-weight:700; margin:0; }
+  .detail-state { font-size:12px; font-weight:700; padding:4px 10px; border-radius:8px; border:1px solid; }
+  .detail-back { background:none; border:1px solid var(--line); color:var(--fg); padding:6px 12px;
+                 border-radius:8px; cursor:pointer; font:inherit; }
+  .detail-back:hover { border-color:var(--acc); color:var(--acc); }
+  .detail-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:10px; margin-top:10px; }
+  .detail-k { color:var(--dim); font-size:11px; }
+  .detail-k b { color:var(--fg); display:block; font-size:12px; margin-top:2px; word-break:break-word; }
+  .detail-h2 { font-size:11px; margin:14px 0 6px; color:var(--dim); text-transform:uppercase; letter-spacing:1px; }
+  .detail-list { font-size:12px; margin:4px 0; word-break:break-word; }
+</style>
+<script>
+var FEATURES = [{"id": "F-001", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "Evidência v240 (37 `.md`, hash `E47328BD…4B3C0FA102`), `CutMarkTests` 1/1 passed. Laudo F-001 stale.", "pending": "testado", "next_action": "Evidência v240 (37 `.md`, hash `E47328BD…4B3C0FA102`), `CutMarkTests` 1/1 passed. Laudo F-001 stale.", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentMarks.dll", "sha256": "E47328BD25B01B6EB36E54D8E5AA5D799F088AFC772D4FE06ED0F14B3C0FA102", "estatico": ["GHIDRA-DocumentMarks-0x1801344E0", "GHIDRA-DocumentMarks-0x180136190", "GHIDRA-DocumentMarks-0x180134B00", "GHIDRA-DocumentMarks-0x180172100", "GHIDRA-DocumentMarks-0x180135160", "GHIDRA-DocumentMarks-0x1800AA1B0", "GHIDRA-DocumentMarks-0x1800A9FB0", "GHIDRA-DocumentMarks-0x180134F60", "GHIDRA-DocumentMarks-0x180135670", "GHIDRA-DocumentMarks-0x180135660", "GHIDRA-DocumentMarks-0x18010E0F0", "GHIDRA-DocumentMarks-0x180051F90", "GHIDRA-DocumentMarks-0x180052950", "GHIDRA-DocumentMarks-0x180052470", "GHIDRA-DocumentMarks-0x180052700", "GHIDRA-DocumentMarks-0x180243EC0", "GHIDRA-DocumentMarks-0x180245380", "GHIDRA-DocumentMarks-0x180134880", "GHIDRA-DocumentMarks-0x180135930", "GHIDRA-DocumentMarks-0x180135CB0", "GHIDRA-DocumentMarks-0x180134830", "GHIDRA-DocumentMarks-0x18012A130", "GHIDRA-DocumentMarks-0x1801683E0", "GHIDRA-Document-0x1800FAE70"], "comportamental": ["CAP-20261119-01"], "bloqueios": ["GHIDRA-DocumentMarks-0x18013A8B0 e endereco da v25.03.116, nao da v24.03.10017; na v240 a funcao equivalente e DocumentMarks::PDFPlusCutMark::PDFPlusCutMark em 0x1801344E0 (ver DocumentMarks__0x18013A8B0.md e DocumentMarks__0x1801344E0.md).", "GHIDRA-DocumentMarks-0x18013EE90 e endereco da v25.03.116; na v240 a equivalente e DocumentMarks::PDFPlusCutMark::regenerateMarkImp em 0x180136190.", "GHIDRA-DocumentMarks-0x18013CB50 e endereco da v25.03.116; na v240 a equivalente e DocumentMarks::PDFPlusCutMark::GetReferenceBox em 0x180134B00.", "GHIDRA-DocumentMarks-0x18017C5D0 e endereco da v25.03.116; na v240 a equivalente e o parser PDF+ FUN_180172100 em 0x180172100.", "GHIDRA-DocumentMarks-0x180111410 e endereco da v25.03.116; na v240 a equivalente e o dispatch legado FUN_18010E0F0 em 0x18010E0F0.", "GHIDRA-DocumentMarks-0x180052CA0 e endereco da v25.03.116; na v240 a equivalente e DocumentMarks::CutMark::regenerateMarkImp em 0x180052950.", "Spec F-001 R2 cita Orientation=1, Repetition=2 e LineTypes=[0] no construtor; o construtor v240 (0x1801344E0) nao escreve esses campos e o layout usa +0x7C0/+0x838. A tabela de R2 precisa de revalidacao para a v240.", "Spec F-001 R11/E1/E2/E3 descrevem AllStructuralDesignStations, Orientation, Repetition e LineTypes no parser; esses literais nao existem no binario v240 e o parser v240 (0x180172100) le apenas Position, Reference, ReferenceID e Offset.", "Spec F-001 R7 espera 1 GroupObject com 8 PathObject; na v240 regenerateMarkImp (0x180136190) copia o conteudo do FormPaint de origem para um Group por posicao de dm::MarkPositionVector. A contagem de posicoes/caminhos nao foi medida nesta extracao.", "GetPageBox (Document.dll 0x1800FAE70) foi revalidado na v240; o conteudo da tabela de fallback DAT_1802EF6D8 (qual caixa substitui a ausente) nao foi decodificado.", "A evidencia identifica o binario por caminho e SHA-256; a versao 24.03.10017 vem da regra do projeto (docs/agents/REFERENCE_VERSION.md), pois o DLL nao carrega FileVersion."], "adr": "ADR-001-cut-mark.md", "audit_files": ["F-001-audit-2.md", "F-001-audit-20261121.md", "F-001-audit-20261122.md", "F-001-audit-20261122b.md", "F-001-audit-20261123.md", "F-001-audit-20261124-final.md", "F-001-audit-20261124-final2.md", "F-001-audit-20261124-final3.md", "F-001-audit-20261124-final4.md", "F-001-audit-20261124-final5.md", "F-001-audit-20261124-prev.md", "F-001-audit-20261124.md", "F-001-audit.md"], "spec": "F-001.md", "live": false, "stage_done": 10}, {"id": "F-002", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "Evidência v240 (13 IDs), `MarkSetProcessor` 19/19 passed. Laudo F-002 stale.", "pending": "testado", "next_action": "Evidência v240 (13 IDs), `MarkSetProcessor` 19/19 passed. Laudo F-002 stale.", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentMarks.dll", "sha256": "E47328BD25B01B6EB36E54D8E5AA5D799F088AFC772D4FE06ED0F14B3C0FA102", "estatico": ["GHIDRA-DocumentMarks-0x1800147F0", "GHIDRA-DocumentMarks-0x180014A00", "GHIDRA-DocumentMarks-0x18001A340", "GHIDRA-DocumentMarks-0x1800426F0", "GHIDRA-DocumentMarks-0x180045C70", "GHIDRA-DocumentMarks-0x180243EC0", "GHIDRA-DocumentMarks-0x180243F40", "GHIDRA-DocumentMarks-0x180244A50", "GHIDRA-DocumentMarks-0x180245380", "GHIDRA-DocumentMarks-0x180246C70", "GHIDRA-DocumentMarks-0x180248720", "GHIDRA-DocumentMarks-0x180248D30", "GHIDRA-DocumentMarks-0x180249210"], "comportamental": ["CAP-20261121-03"], "bloqueios": ["CAP-20261118-03 nao resolve: nao existe rag/evidence/F-002/behavior/ nem qualquer artefato CAP em docs/behavior/. docs/behavior/MarkSets.md registra BLOQUEIO (2026-11-19): nenhuma captura foi gerada para F-002 e CAP-20261119-03 tambem nao foi emitido. Captura comportamental da v24.03.10017 pendente (GUI unica / dialogo de licenciamento).", "13 IDs historicos aposentados de estatico (nao sao entradas de funcao na v240, prova em rag/evidence/F-002/ghidra/): 0x18001A2C0, 0x18001A2D0, 0x18001A2E0, 0x18001A2F0, 0x18001A300, 0x18001A310, 0x18001A320, 0x18001A330 e 0x18001A350 sao offsets internos de DocumentMarks::BarcodeMark::Accept (0x18001A240); 0x18024D3E0, 0x18024D460, 0x18024E9B0 e 0x180251790 sao exports do layout v25 (equivalentes v240: 0x180243EC0, 0x180243F40, 0x180245380, 0x180248720).", "spec F-002 cita enderecos/helpers que nao existem na v240: ?ReadMarkSetFile em 0x18024e460 (real 0x180248D30), ?ApplyMarkSetToPage em 0x18024d70 (real 0x180014A00), PrepareMarksCache em 0x1454 (real 0x180246C70 e sobrecarga 0x1802475E0). Reapontar a spec pertence ao orquestrador/documentacao.", "ReadMarkSetFile (0x180248D30) nao valida versao do mark set no proprio corpo: kVersionTooOld e kVersionTooNew existem como strings no DocumentMarks.dll v240 mas nao sao referenciadas nessa funcao. O produtor dessas mensagens nao foi localizado nesta passada.", "CAP-BLOCKED-20261121-01 (Mark Set nao localizada) esta SUPERADO por CAP-20261121-03: Mark Set existe na v24.03.10017 em painel Document > Marks > engrenagem (Load Mark Set... / Save/Delete Mark Set...). O arquivo CAP-BLOCKED fica preservado como historico da tentativa."], "adr": "ADR-001-cut-mark.md", "audit_files": ["F-002-audit-20261121.md", "F-002-audit-20261122.md", "F-002-audit-20261122b.md", "F-002-audit-20261122c.md", "F-002-audit-20261123.md", "F-002-audit-20261124-final.md", "F-002-audit-20261124-final2.md", "F-002-audit-20261124-final3.md", "F-002-audit-20261124-final4.md", "F-002-audit-20261124-final5.md", "F-002-audit-20261124-prev.md", "F-002-audit-20261124.md", "F-002-audit.md"], "spec": "F-002.md", "live": false, "stage_done": 10}, {"id": "F-003", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "`BearerBarTests` 11/11 passed. Laudo F-003 stale.", "pending": "testado", "next_action": "`BearerBarTests` 11/11 passed. Laudo F-003 stale.", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentMarks.dll", "sha256": "E47328BD25B01B6EB36E54D8E5AA5D799F088AFC772D4FE06ED0F14B3C0FA102", "estatico": ["GHIDRA-DocumentMarks-0x18001E3C0", "GHIDRA-DocumentMarks-0x18001E350", "GHIDRA-DocumentMarks-0x18001EDA0", "GHIDRA-DocumentMarks-0x18001F870", "GHIDRA-DocumentMarks-0x180020950", "GHIDRA-DocumentMarks-0x18001FDB0", "GHIDRA-DocumentMarks-0x18012FAA0", "GHIDRA-DocumentMarks-0x180132A70", "GHIDRA-DocumentMarks-0x180131C40", "GHIDRA-DocumentMarks-0x180131DC0", "GHIDRA-DocumentMarks-0x180131E30", "GHIDRA-DocumentMarks-0x180131FE0", "GHIDRA-DocumentMarks-0x180179DA0", "GHIDRA-DocumentMarks-0x180170C20", "GHIDRA-DocumentMarks-0x18016F250", "GHIDRA-DocumentMarks-0x1800AA260", "GHIDRA-DocumentMarks-0x1800AA3C0", "GHIDRA-DocumentMarks-0x1800AA520", "GHIDRA-DocumentMarks-0x180111410", "GHIDRA-DocumentMarks-0x18001C200", "GHIDRA-DocumentMarks-0x18001C270", "GHIDRA-DocumentMarks-0x18001CC10", "GHIDRA-DocumentMarks-0x18001D8E0", "GHIDRA-DocumentMarks-0x18001DE30", "GHIDRA-DocumentMarks-0x18001E9A0", "GHIDRA-DocumentMarks-0x1800A8860", "GHIDRA-DocumentMarks-0x1800A89D0", "GHIDRA-DocumentMarks-0x1800A8B40", "GHIDRA-DocumentMarks-0x18010E0F0", "GHIDRA-DocumentMarks-0x18012C640", "GHIDRA-DocumentMarks-0x18012E7D0", "GHIDRA-DocumentMarks-0x18012E950", "GHIDRA-DocumentMarks-0x18012E9C0", "GHIDRA-DocumentMarks-0x18012EB70", "GHIDRA-DocumentMarks-0x18012F6E0", "GHIDRA-DocumentMarks-0x1801652B0", "GHIDRA-DocumentMarks-0x18016FA10"], "comportamental": ["CAP-20261119-02", "CAP-20261123-01", "CAP-20261123-02", "CAP-20261123-03"], "bloqueios": ["deslocamento v25 -> v240: 0x180170C20 -> NAO CONFIRMADO (cai em FUN_180170540, sem equivalente provado)", "desvio de layout v25 -> v240 (classe legada BearerBar): os campos que a spec descreve ficam em +0x750/+0x758/+0x768/+0x778/+0x780 na v240; o ctor legado 0x18001C270 grava 14173,228346456694 mp (= 5,000 mm) em +0x758", "desvio de layout v25 -> v240 (classe PDFPlusBearerBar): os campos ficam em +0x758/+0x768/+0x770/+0x778/+0x7f8 e o objeto e alocado com 0x858 bytes (fabricante 0x1801652B0), nao com os 0x790/0x788 que a spec cita", "R5 invertida na v240: 0x18012E950 DocumentMarks::PDFPlusBearerBar::UpdateSizeReference zera SizeReference 1..4 quando Direction == 0 e 5..8 quando Direction == 1 - o inverso do que a R5 da spec afirma; a spec nao foi alterada nesta passada", "GHIDRA-DocumentMarks-0x180170C20 sem equivalente confirmado na v240: o endereco cai em FUN_180170540 e nenhuma funcao de parser de tamanho do PDF+ foi provada; evidencia gravada com confianca media", "fluxo de criação da Bearer Bar Mark NÃO capturado em v24 (CAP-20261123-04 inexistente): sessão v24 de 2026-11-23 capturou apenas abertura do aplicativo e do PDF (CAP-20261123-01/02/03). CAP-20261119-02 mantido como histórico (v25.03.116), não como especificação v24."], "adr": "ADR-002-bearer-bar.md", "audit_files": ["F-003-audit-20261121.md", "F-003-audit-20261122.md", "F-003-audit-20261122b.md", "F-003-audit-20261122c.md", "F-003-audit-20261123.md", "F-003-audit-20261124-final.md", "F-003-audit-20261124-final2.md", "F-003-audit-20261124-final3.md", "F-003-audit-20261124-final4.md", "F-003-audit-20261124-final5.md", "F-003-audit-20261124-final6.md", "F-003-audit-20261124.md", "F-003-audit-20261130-r1.md", "F-003-audit.md"], "spec": "F-003.md", "live": false, "stage_done": 10}, {"id": "F-004", "state": "fora-do-escopo-v24", "light": "#f85149", "label": "FORA DO ESCOPO v24", "detail": "Nao existe na v24.03.10017", "note": "CAP-20261121-02 confirma ausência na v24. UI existente baseia-se em v25.", "pending": "fora-do-escopo-v24", "next_action": "CAP-20261121-02 confirma ausência na v24. UI existente baseia-se em v25.", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\PDFObjectActions.dll", "sha256": "8F6A23C1533E45AF657D91E62C18379AF3FE5B59C947C04A068A42E43573184D", "estatico": ["GHIDRA-PDFObjectActions-0x1800940d0", "GHIDRA-PDFObjectActions-0x1801303e0", "GHIDRA-PDFObjectActions-0x180133230", "GHIDRA-PDFObjectActions-0x18022c220", "GHIDRA-PDFObjectActions-0x180276230", "GHIDRA-PDFObjectActions-0x1802770d0", "GHIDRA-PDFObjectActions-0x180277140", "GHIDRA-PDFObjectActions-0x18028c310", "GHIDRA-PDFObjectActions-0x18028c410", "GHIDRA-PDFObjectActions-0x18028d3b0", "GHIDRA-PDFObjectActions-0x18028df80", "GHIDRA-PDFObjectActions-0x18030b240", "GHIDRA-PDFObjectActions-0x180341480"], "comportamental": ["CAP-20261121-02"], "bloqueios": ["CONCLUSAO NEGATIVA DA UI (CAP-20261121-02, v24.03.10017, executavel ArtPro+.exe): a acao 'Selection Mark' NAO existe na UI da versao-alvo pelos caminhos medidos. Nao existe menu 'Marks' na barra (literal: File Edit Object Select Prepress View Window Help); nao ha item 'Selection Mark' em File (22 itens), Object (25), Select (9) nem Prepress (20); nao ha rotulo 'Selection Mark' entre os 16 rotulos do ribbon. O atalho Ctrl+Shift+S que docs/behavior/SelectionMark.md atribui a Selection Mark esta atribuido no menu File a 'Save As...'. Evidence: docs/behavior/F-004-selection-mark.md, rag/evidence/F-004/behavior/CAP-20261121-02.md, shots 01-09.", "UI NAO MEDIDA (escopo restante): menus View, Window, Edit e Help nao foram abertos, e a toolbar de contexto do objeto ativo (aba Object Browser, onde a descricao historica situa o icone 'proximo ao botao Select') nao foi inspecionada porque nenhum objeto foi selecionado. A ausencia de Selection Mark nesses locais NAO esta comprovada. Alem disso Ctrl+Shift+S nao foi acionado (evitou abrir o dialogo de gravacao): a atribuicao a Save As... e leitura de menu, nao efeito testado.", "docs/behavior/SelectionMark.md declara 'Versao: 25.0' (historica, fora do fluxo ativo, sem CAP e sem artefato) e a UI que descreve (icone na toolbar, Ctrl+Shift+S, status 'Selection Mark ativo') nao se reproduz na v24.03.10017 nos caminhos medidos. O que o PDFObjectActions.dll v240 implementa sao operadores genericos de selecao/transformacao (GOVSelectHitElement, GOVSelectOverlapping*, GOVChangeScaleSelection, GOVChangeRotateSelection, GOVChangeFlipSelection, GOVCloneSelection), sem nome de produto e sem string de UI.", "Este DLL nao contem a UI de Selection Mark: busca exata em 37006 strings (strings64 -n 6) nao encontra 'SelectionMark', 'Selection Mark' nem 'Selection mark'; nao ha string de toolbar/atalho. Coerente com a conclusao negativa da captura CAP-20261121-02, que tambem nao encontrou a acao na UI.", "Os 16 IDs do manifest anterior foram descartados: 0x1802a6e30, 0x1802a6ed0, 0x1802a7690 e 0x1802a7780 sao enderecos da v25 (construtores de GOVSelectOverlapping/GOVSelectOverlappingObjects no projeto PDFObjectActions_New, executableSHA256 73ab2d7b...); 0x1802a7060 e 0x1802a79e0 caem no meio de funcoes; os outros 10 (0x1806dc21e, 0x1806dc254, 0x1806dc287, 0x1806dc2c4, 0x18068447e, 0x1806844b4, 0x180688437, 0x1806ac7c5, 0x1806e8f62, 0x1807015ed) apontam para o interior de nomes mangled na .rdata do v240, nao para funcoes. Deslocamento v25 -> v240 registrado em ghidra/PDFObjectActions__identity.md secao 8.", "Evidencia anterior era de outro modulo: rag/evidence/F-004/ghidra/ continha ColorManipulationLayer__0x*.md/.json, ColorManipulationLayer.import.log, alem de strings64.txt/exports.txt/imports.txt/die.json do ColorManipulationLayer.dll. Movida para rag/evidence/F-004/_quarantine_color/ e substituida por medicao nova do PDFObjectActions.dll.", "docs/reverse-engineering/PDFObjectActions_AUTO_TRIAGE.md esta rotulada como v240 mas descreve o binario da v25: declara tamanho 8299560 e sha256 73ab2d7b7df5ea73272eb5bdafb3408a90f6d471680300d3debf0b2294273bf4, enquanto o v240 real tem 8004528 bytes e sha256 8F6A23C1... Nao corrigido nesta passada (docs/ fora do escopo).", "Titulos literais dos operadores nao provados: GOVChangeScaleSelection::GetTitle (0x180133940) chama GStringPool::GetString(0x73faa) e GOVSelectOverlappingObjects::GetTitle (0x18028d6d0) chama GStringPool::GetString(0x63254); a tabela do GStringPool nao foi localizada, entao o texto exato do titulo e inferido da existencia das strings 'Scale selection'/'Select ...' no binario, nao provado por referencia direta.", "R4 da spec nao vinculada a Selection Mark: as strings WhatWithCropBox, 'CropBox size ...' e 'CropBox rectangle ...' existem no binario (verificado), mas nenhuma funcao desta passada as referencia; os atributos ?cAttr_*Resize@GOVChangePageBox indicam que o resize de caixa de pagina pertence ao operador GOVChangePageBox (inferencia pelo nome do atributo).", "GOVChangeFlipSelection::Change (0x1800940d0): o Ghidra nao recupera com fidelidade os doubles movidos em registradores nesta funcao (sequencias CONCAT44), portanto a forma exata da matriz de espelhamento nao foi afirmada; ficou registrado apenas que a matriz e criada por GOVChangeMatrix com id 0x3ea e gravada em +0x1f8.", "GOVSelectHitElement tem 4 sobrecargas de Select (0x1802759e0, 0x180275df0, 0x180276230, 0x180276bc0); apenas a sobrecarga de GOElement (0x180276230) foi analisada em detalhe. As demais foram extraidas em _raw/ mas nao entraram no manifest por falta de revisao."], "adr": "ADR-004-selection-mark.md", "audit_files": ["F-004-audit-20261121-232835.md", "F-004-audit-20261122-001500.md", "F-004-audit-20261122.md", "F-004-audit.md"], "spec": "F-004.md", "live": false, "stage_done": 0}, {"id": "F-005", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "R1–R9 restaurados na UI nova (dispatcher único, rota por m_dispatcher.open, título U+2013, relayout). Laudo r1 APROVADO COM RESSALVAS (token 731D48A8...6821B, rc0). Ressalvas: Ctrl+O vs ADR R1, legenda Open vs Open File, spec cita TODO inex", "pending": "auditado", "next_action": "R1–R9 restaurados na UI nova (dispatcher único, rota por m_dispatcher.open, título U+2013, relayout). Laudo r1 APROVADO COM RESSALVAS (token 731D48A8...6821B, rc0). Ressalvas: Ctrl+O vs ADR R1, legenda Open vs Open File, spec cita TODO inex", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\Document.dll", "sha256": "DA91E28574C877D392D3E6BEF9CCBB7C4DCF3117EBD03655DE89834FC8FA9E21", "estatico": ["GHIDRA-Document-0x1802160B0", "GHIDRA-Document-0x180216270", "GHIDRA-Document-0x1800A2E40", "GHIDRA-Document-0x180094E10", "GHIDRA-Document-0x18008F590", "GHIDRA-Document-0x180093D60", "GHIDRA-Document-0x180097960", "GHIDRA-Document-0x180097AB0", "GHIDRA-Document-0x180083F80", "GHIDRA-Document-0x1800973A0", "GHIDRA-Document-0x1800973D0", "GHIDRA-Document-0x1800A1230", "GHIDRA-Document-0x180094F40", "GHIDRA-Document-0x1800A0EC0"], "comportamental": ["CAP-20261121-01"], "bloqueios": ["IDs historicos GHIDRA-PDFAccessLayer-0x e GHIDRA-PDFObjectLayer-0x da spec antiga pertencem a outros modulos (PDFAccessLayer.dll e PDFObjectLayer.dll) e nao sao evidencia deste manifest, cujo alvo e Document.dll v240.", "Registro do handler de PDF nao observado no Document.dll: a string \"application/pdf\" (0x1802eaae8) so tem xref de dados; o parse do PDF e delegado a PDFOBJECTLAYER.DLL::GODocument, importado pelo construtor Document::Document.", "0x180094F40 pertence ao fluxo de Document::Save (montagem de GADocEncryptionParams), nao ao caminho de abertura; foi registrado para separar leitura de criptografia (Document::Document) de gravacao."], "adr": "ADR-005-open-document.md", "audit_files": ["F-005-audit-20261121.md", "F-005-audit-20261121b.md", "F-005-audit-20261122.md", "F-005-audit-20261122b.md", "F-005-audit-20261123.md", "F-005-audit-20261123b.md", "F-005-audit-20261123c.md", "F-005-audit-20261124-final.md", "F-005-audit-20261124-final2.md", "F-005-audit-20261124-final3.md", "F-005-audit-20261124-final4.md", "F-005-audit-20261124-final5.md", "F-005-audit-20261124.md", "F-005-audit-20261130.md", "F-005-audit-20261201-r1.md", "F-005-audit-20261201-r2.md", "F-005-audit-20261201-r3.md", "F-005-audit-20261201-r4.md", "F-005-audit-20261201-r5.md", "F-005-audit.md"], "spec": "F-005.md", "live": false, "stage_done": 10}, {"id": "F-006", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "E10 corrigido (QSaveFile + saveToDevice) e provado (30 slots, E10 executado sob ctest); auditoria r2 APROVADO COM RESSALVAS (token 18F8C447...CF75CF67) e --stage audit rc0. Ressalva A: UI reescrita descarta SaveResult e nao avisa falha de I", "pending": "auditado", "next_action": "E10 corrigido (QSaveFile + saveToDevice) e provado (30 slots, E10 executado sob ctest); auditoria r2 APROVADO COM RESSALVAS (token 18F8C447...CF75CF67) e --stage audit rc0. Ressalva A: UI reescrita descarta SaveResult e nao avisa falha de I", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\Document.dll", "sha256": "DA91E28574C877D392D3E6BEF9CCBB7C4DCF3117EBD03655DE89834FC8FA9E21", "estatico": ["GHIDRA-Document-0x180016730", "GHIDRA-Document-0x180099690", "GHIDRA-Document-0x180099710", "GHIDRA-Document-0x1800a20e0", "GHIDRA-Document-0x1800a2110", "GHIDRA-Document-0x18013f240", "GHIDRA-Document-0x1801954e0", "GHIDRA-Document-0x180195c10", "GHIDRA-Document-0x18023b8e0", "GHIDRA-Document-0x1802ad561", "GHIDRA-Document-0x1802ad5eb", "GHIDRA-NDLModel-0x1800208f0", "GHIDRA-NDLModel-0x180020920", "GHIDRA-NDLModel-0x180021990", "GHIDRA-NDLModel-0x1800428b0", "GHIDRA-NDLModel-0x180042900", "GHIDRA-NDLModel-0x180042a40", "GHIDRA-NDLModel-0x180042b80", "GHIDRA-NDLModel-0x180042bb0", "GHIDRA-NDLModel-0x18004b420", "GHIDRA-NDLModel-0x1800508d0"], "comportamental": ["CAP-20261124-01"], "bloqueios": ["BLO-005: build/testes e criptografia de Save Document em aberto (docs/agents/BLOQUEIOS.md)"], "adr": "ADR-006-save-document.md", "audit_files": ["F-006-audit-2.md", "F-006-audit-20261124.md", "F-006-audit-20261124b.md", "F-006-audit-20261124c.md", "F-006-audit-20261124d.md", "F-006-audit-20261124e.md", "F-006-audit-20261124f.md", "F-006-audit-20261127b.md", "F-006-audit-20261127c.md", "F-006-audit-20261128.md", "F-006-audit-20261130-r2.md", "F-006-audit-20261130.md", "F-006-audit.md"], "spec": "F-006.md", "live": false, "stage_done": 10}, {"id": "F-007", "state": "bloqueado", "light": "#f85149", "label": "BLOQUEADO", "detail": "Bloqueio ativo (BLO-xxx)", "note": "**Aceito pelo proprietário (2026-12-01):** dependência de módulo/licença não adquirida. `LayoutEngine.dll` não tem UI/diálogo; parâmetros reais vivem no Grid Inspector (`GRID INSPECTOR/*`), e a string de licença exige ArtPro+ Advanced/Layou", "pending": "bloqueado", "next_action": "**Aceito pelo proprietário (2026-12-01):** dependência de módulo/licença não adquirida. `LayoutEngine.dll` não tem UI/diálogo; parâmetros reais vivem no Grid Inspector (`GRID INSPECTOR/*`), e a string de licença exige ArtPro+ Advanced/Layou", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\LayoutEngine.dll", "sha256": "7BB0ACD6CFE3AC669CBCCD4B99A634687F0B660608A244070FEEED15016497A5", "estatico": ["GHIDRA-LayoutEngine-0x180013d00", "GHIDRA-LayoutEngine-0x18002d570", "GHIDRA-LayoutEngine-0x18001d5a0", "GHIDRA-LayoutEngine-0x180028490", "GHIDRA-LayoutEngine-0x180022600", "GHIDRA-LayoutEngine-0x18000c1f0", "GHIDRA-LayoutEngine-0x180025820", "GHIDRA-LayoutEngine-0x1800261f0", "GHIDRA-LayoutEngine-0x18002d610", "GHIDRA-LayoutEngine-0x180009fc0", "GHIDRA-LayoutEngine-0x1800094e0", "GHIDRA-LayoutEngine-0x18000c410", "GHIDRA-LayoutEngine-0x18000baf0", "GHIDRA-LayoutEngine-0x18000bb40", "GHIDRA-LayoutEngine-0x18000b4d0", "GHIDRA-LayoutEngine-0x18000b010", "GHIDRA-LayoutEngine-0x18000bdf0", "GHIDRA-LayoutEngine-0x18000c7f0", "GHIDRA-LayoutParameters-0x180001000", "GHIDRA-LayoutParameters-0x1800024b0", "GHIDRA-LayoutParameters-0x180002310", "GHIDRA-LayoutParameters-0x180002f20", "GHIDRA-LayoutParameters-0x1800010c0", "GHIDRA-LayoutParameters-0x1800010f0", "GHIDRA-LayoutParameters-0x180001120", "GHIDRA-LayoutParameters-0x180001130", "GHIDRA-LayoutParameters-0x180001140", "GHIDRA-LayoutParameters-0x180001150", "GHIDRA-LayoutParameters-0x180001160", "GHIDRA-LayoutParameters-0x180001170", "GHIDRA-LayoutParameters-0x180001180", "GHIDRA-LayoutParameters-0x180001190", "GHIDRA-LayoutParameters-0x1800011a0", "GHIDRA-LayoutParameters-0x1800011b0", "GHIDRA-LayoutParameters-0x1800011c0", "GHIDRA-LayoutParameters-0x1800011d0", "GHIDRA-LayoutParameters-0x180001220", "GHIDRA-LayoutParameters-0x180001270", "GHIDRA-LayoutParameters-0x180001280", "GHIDRA-LayoutParameters-0x180001290", "GHIDRA-LayoutParameters-0x1800012a0", "GHIDRA-LayoutParameters-0x1800012b0", "GHIDRA-LayoutParameters-0x1800012c0", "GHIDRA-LayoutParameters-0x1800012d0", "GHIDRA-LayoutParameters-0x1800012e0", "GHIDRA-LayoutParameters-0x1800012f0", "GHIDRA-DocumentLayout-0x18002c440", "GHIDRA-DocumentLayout-0x180040d80", "GHIDRA-DocumentLayout-0x180041120", "GHIDRA-DocumentLayout-0x180047e40"], "comportamental": ["CAP-20261124-01"], "bloqueios": ["BLO-008: campos do dialogo Make Grid NAO medidos — o comando Prepress > Step & Repeat > Make Grid (Ctrl+Alt+G) foi despachado 3x com 1 objeto selecionado e a janela nao repintou (tela branca; capturas shot-14/shot-15/shot-17 identicas, sha256 2FA301EC5EB78A5B4496F145BA265C91DB9DDEAA506E405DECA74C5CC3C08917). Documento permaneceu nao modificado (titulo sem asterisco). Bloqueio de captura de campos, nao de existencia."], "adr": "ADR-017-layoutengine.md", "audit_files": [], "spec": null, "live": false, "stage_done": 0}, {"id": "F-008", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "`ColorManagement` 28 funções/121 asserções passed. Laudo F-008 stale.", "pending": "testado", "next_action": "`ColorManagement` 28 funções/121 asserções passed. Laudo F-008 stale.", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\ColorManipulationLayer.dll", "sha256": "A8C26801F3102F09911614DE1947B6668D71D2F70231D0D797C71CD799376B34", "estatico": ["GHIDRA-ColorManipulationLayer-0x180014b80", "GHIDRA-ColorManipulationLayer-0x1800132f0", "GHIDRA-ColorManipulationLayer-0x180014980", "GHIDRA-ColorManipulationLayer-0x180012bf0", "GHIDRA-ColorManipulationLayer-0x18000a2f0"], "comportamental": ["CAP-20261122-02"], "bloqueios": [], "adr": "ADR-008-lcms2-pantone-dependency.md", "audit_files": ["F-008-audit-20261122b.md", "F-008-audit-20261123.md", "F-008-audit-20261124-final.md", "F-008-audit-20261124-final2.md", "F-008-audit-20261124-final3.md", "F-008-audit-20261124-final4.md", "F-008-audit-20261124-final5.md", "F-008-audit-20261124.md", "F-008-audit-20261124b.md", "F-008-audit-20261124c.md", "F-008-audit-20261201-r1.md", "F-008-audit.md"], "spec": "F-008.md", "live": false, "stage_done": 10}, {"id": "F-009", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "R1–R5 implementados (R1 escopos/targetLayer, R5 applyProperties transacional); ObjectManagerTests 23 slots verdes; auditoria r2 APROVADO COM RESSALVAS (token 8B1D43BD...DA20D, --stage audit rc0). Ressalvas: spec §175-176 cita integração ine", "pending": "auditado", "next_action": "R1–R5 implementados (R1 escopos/targetLayer, R5 applyProperties transacional); ObjectManagerTests 23 slots verdes; auditoria r2 APROVADO COM RESSALVAS (token 8B1D43BD...DA20D, --stage audit rc0). Ressalvas: spec §175-176 cita integração ine", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\ArtPro+.exe", "sha256": "9D33166126305F25C50349BB881F7D9ACDC996F3C0C9181D0BE61295D70B0F03", "estatico": ["GHIDRA-Document-0x180017220", "GHIDRA-Document-0x1800196B0", "GHIDRA-Document-0x1800197E0", "GHIDRA-Document-0x180019900", "GHIDRA-Document-0x18001A2B0", "GHIDRA-Document-0x18003A7F0", "GHIDRA-Document-0x18003BB50"], "comportamental": ["CAP-20261125-01", "CAP-20261125-02", "CAP-20261125-03", "CAP-20261125-04"], "bloqueios": [], "adr": "ADR-016-gerenciamento-objetos.md", "audit_files": ["F-009-audit-20261127.md", "F-009-audit-20261128.md", "F-009-audit-20261130-r1.md", "F-009-audit-20261130-r2.md", "F-009-audit-20261130.md"], "spec": "F-009.md", "live": false, "stage_done": 10}, {"id": "F-010", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "Backend Info/XMP corrigido (D1 token, D4 XMP por valor, D5 /Info preservado) e coberto por 4 testes reais (18 slots); controle Trapping habilitado/ligado; laudo r3 APROVADO COM RESSALVAS (token 33F76A13...7AB0, rc0). Ressalvas: diálogo real", "pending": "auditado", "next_action": "Backend Info/XMP corrigido (D1 token, D4 XMP por valor, D5 /Info preservado) e coberto por 4 testes reais (18 slots); controle Trapping habilitado/ligado; laudo r3 APROVADO COM RESSALVAS (token 33F76A13...7AB0, rc0). Ressalvas: diálogo real", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\PDFObjectLayer.dll", "sha256": "AF0C0638EF445010BA2771091F0925DBA9A371A60D92128E6B67A445F43AD8E0", "estatico": ["GHIDRA-PDFObjectLayer-0x18001bf40", "GHIDRA-PDFObjectLayer-0x18001bf80", "GHIDRA-PDFObjectLayer-0x1800f4ce0", "GHIDRA-PDFObjectLayer-0x180062ee0", "GHIDRA-PDFObjectLayer-0x180069de0", "GHIDRA-PDFObjectLayer-0x18005fd00", "GHIDRA-PDFObjectLayer-0x18005fd70"], "comportamental": ["CAP-20261127-01", "CAP-20261130-04"], "bloqueios": [], "adr": "ADR-015-trapping.md", "audit_files": ["F-010-audit-20261126.md", "F-010-audit-20261127.md", "F-010-audit-20261127b.md", "F-010-audit-20261128.md", "F-010-audit-20261130-r1.md", "F-010-audit-20261130.md", "F-010-audit-20261201-r2.md", "F-010-audit-20261201-r3.md", "F-010-audit-20261201-r4.md", "F-010-audit-20261201-r5.md"], "spec": "F-010.md", "live": false, "stage_done": 10}, {"id": "F-011", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "`AutomationEngineTests` 1/1 passed; gate `--stage audit` verde em 2026-11-30 após build única em `src/build`.", "pending": "auditado", "next_action": "`AutomationEngineTests` 1/1 passed; gate `--stage audit` verde em 2026-11-30 após build única em `src/build`.", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentAutomationEngine.dll", "sha256": "1B2EE5A2D239089B61B277A4BD60C0CD3BB3EC485B8605D42DCC8493C6E5579C", "estatico": ["GHIDRA-DocumentAutomationEngine-0x18000a8b0", "GHIDRA-DocumentAutomationEngine-0x18000b880", "GHIDRA-DocumentAutomationEngine-0x18000bbb0", "GHIDRA-DocumentAutomationEngine-0x180014310", "GHIDRA-DocumentAutomationEngine-0x180065b30", "GHIDRA-DocumentAutomationEngine-0x180065c50", "GHIDRA-DocumentAutomationEngine-0x180065d60", "GHIDRA-DocumentAutomationEngine-0x180065dd0", "GHIDRA-DocumentAutomationEngine-0x1800666a0", "GHIDRA-DocumentAutomationEngine-0x180066700", "GHIDRA-DocumentAutomationEngine-0x180053f00", "GHIDRA-DocumentAutomationEngine-0x180065ce0", "GHIDRA-DocumentAutomationEngine-0x180012c80", "GHIDRA-DocumentAutomationEngine-0x1800618a0", "GHIDRA-DocumentAutomationEngine-0x1800618d0", "GHIDRA-DocumentAutomationEngine-0x180061920", "GHIDRA-DocumentAutomationEngine-0x180061940", "GHIDRA-DocumentAutomationEngine-0x180065b90", "GHIDRA-DocumentAutomationEngine-0x1800143f0", "GHIDRA-DocumentAutomationEngine-0x180014400", "GHIDRA-DocumentAutomationEngine-0x1800542b0", "GHIDRA-DocumentAutomationEngine-0x1800546f0", "GHIDRA-DocumentAutomationEngine-0x180054de0", "GHIDRA-DocumentAutomationEngine-0x180065a40"], "comportamental": ["CAP-20261126-01"], "bloqueios": [], "adr": "ADR-017-automation-engine.md", "audit_files": ["F-011-audit-20261127.md", "F-011-audit-20261129.md", "F-011-audit-20261201-r1.md", "F-011-audit-20261201-r2.md"], "spec": "F-011.md", "live": false, "stage_done": 10}, {"id": "F-012", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "R1–R8 implementados conforme spec revista; teste real 7 slots (DocumentEditF012Tests) e build rc0; auditoria r3 APROVADO COM RESSALVAS (token 99C00E4A...BF6D, --stage audit rc0). Ressalvas: paint CMYK sem evidência, build incremental, deter", "pending": "auditado", "next_action": "R1–R8 implementados conforme spec revista; teste real 7 slots (DocumentEditF012Tests) e build rc0; auditoria r3 APROVADO COM RESSALVAS (token 99C00E4A...BF6D, --stage audit rc0). Ressalvas: paint CMYK sem evidência, build incremental, deter", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentEdit.dll", "sha256": "BDA1C88A79C903561018E4351CCFD7FB0DDA47AE7FF821BDBFED2A02AB346C54", "estatico": ["GHIDRA-DocumentEdit-0x1800b6630", "GHIDRA-DocumentEdit-0x18000f780", "GHIDRA-DocumentEdit-0x18000f9f0", "GHIDRA-DocumentEdit-0x1800b7310", "GHIDRA-DocumentEdit-0x1800b75b0", "GHIDRA-DocumentEdit-0x1800c2940", "GHIDRA-DocumentEdit-0x1800c5880", "GHIDRA-DocumentEdit-0x180038f00", "GHIDRA-DocumentEdit-0x1800132d0", "GHIDRA-DocumentEdit-0x180041d20"], "comportamental": ["CAP-20261126-01"], "bloqueios": [], "adr": "ADR-016-trim-marks-ui-integration.md", "audit_files": ["F-012-audit-20261126-152025.md", "F-012-audit-20261126-162000.md", "F-012-audit-20261126-novo.md", "F-012-audit-20261126.md", "F-012-audit-20261130-r1.md", "F-012-audit-20261130-r2.md", "F-012-audit-20261130-r3.md", "F-012-audit-20261130.md", "F-012-audit.md"], "spec": "F-012.md", "live": false, "stage_done": 10}, {"id": "F-013", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "Gate: evidence/spec/adr/code/test/audit ok (estado comprovado auditado). Nota de registro: feature rastreada fora da tabela historica; incluir nos relatorios.", "pending": "auditado", "next_action": "Gate: evidence/spec/adr/code/test/audit ok (estado comprovado auditado). Nota de registro: feature rastreada fora da tabela historica; incluir nos relatorios.", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentMarks.dll", "sha256": "E47328BD25B01B6EB36E54D8E5AA5D799F088AFC772D4FE06ED0F14B3C0FA102", "estatico": ["GHIDRA-DocumentMarks-0x18001ccc0", "GHIDRA-DocumentMarks-0x180052340", "GHIDRA-DocumentMarks-0x18013ee90", "GHIDRA-DocumentMarks-0x180172100", "GHIDRA-DocumentMarks-0x18010E0F0", "GHIDRA-DocumentMarks-0x180249b90"], "comportamental": ["CAP-20261127-01"], "bloqueios": [], "adr": "ADR-015-trim-marks-regenerate.md", "audit_files": ["F-013-audit.md"], "spec": "F-013.md", "live": false, "stage_done": 10}, {"id": "F-014", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "Teste real F014TrimMarksUITests (8 slots); Trapping ligado (sinal/save/open sync) e ColorManipulationLayer inicializado; laudo r3 APROVADO COM RESSALVAS (token 95729198...48DA, --stage audit rc0). Ressalvas: ADR-017 ainda com texto pré-corr", "pending": "auditado", "next_action": "Teste real F014TrimMarksUITests (8 slots); Trapping ligado (sinal/save/open sync) e ColorManipulationLayer inicializado; laudo r3 APROVADO COM RESSALVAS (token 95729198...48DA, --stage audit rc0). Ressalvas: ADR-017 ainda com texto pré-corr", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\ArtPro+.exe", "sha256": "9D33166126305F25C50349BB881F7D9ACDC996F3C0C9181D0BE61295D70B0F03", "estatico": ["GHIDRA-ColorManipulationLayer-0x180014b80", "GHIDRA-ColorManipulationLayer-0x1800132f0", "GHIDRA-PDFObjectLayer-0x18001bf40", "GHIDRA-PDFObjectLayer-0x18001bf80", "GHIDRA-DocumentAutomationEngine-0x18000a8b0", "GHIDRA-DocumentAutomationEngine-0x18000b880"], "comportamental": ["CAP-20261121-01", "CAP-20261121-02", "CAP-20261126-01", "CAP-20261127-01"], "bloqueios": [], "adr": "ADR-016-trim-marks-ui-integration.md", "audit_files": ["F-014-audit-20261128.md", "F-014-audit-20261201-r1.md", "F-014-audit-20261201-r2.md", "F-014-audit-20261201-r3.md", "F-014-audit-20261201-r4.md", "F-014-audit-20261201-r5.md", "F-014-audit-20261201-r6.md", "F-014-audit.md"], "spec": "F-014.md", "live": false, "stage_done": 10}, {"id": "F-015", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "R1 implementado (ActionType 75/76/77, Group/Ungroup corrigidos) e 39 slots reais; falhas honestas em play/playAction/ActionImpl; CAP real CAP-20261201-02; laudo r3 APROVADO COM RESSALVAS (token 22A6EDD7...B13A, rc0). Ressalvas: R2/R4/UI, R3", "pending": "auditado", "next_action": "R1 implementado (ActionType 75/76/77, Group/Ungroup corrigidos) e 39 slots reais; falhas honestas em play/playAction/ActionImpl; CAP real CAP-20261201-02; laudo r3 APROVADO COM RESSALVAS (token 22A6EDD7...B13A, rc0). Ressalvas: R2/R4/UI, R3", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentAutomationEngine.dll", "sha256": "1B2EE5A2D239089B61B277A4BD60C0CD3BB3EC485B8605D42DCC8493C6E5579C", "estatico": ["GHIDRA-DocumentAutomationEngine-0x18000a8b0", "GHIDRA-DocumentAutomationEngine-0x18000b880"], "comportamental": ["CAP-20261201-02"], "bloqueios": [], "adr": "ADR-017-action-list-integration.md", "audit_files": ["F-015-audit-20261201-r1.md", "F-015-audit-20261201-r2.md", "F-015-audit-20261201-r3.md", "F-015-audit-20261201-r4.md", "F-015-audit-20261201-r5.md", "F-015-audit.md"], "spec": "F-015.md", "live": false, "stage_done": 10}, {"id": "F-016", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "Backend `variable_data.h/.cpp` (contrato D3) e 25 slots reais; CAP positivo (CAP-20261201-03/04/05) da UI original; paineis Variable Data nao existem no clone (UI nao tocada). Laudo r1 APROVADO COM RESSALVAS (token 59700414...7351, rc0). Re", "pending": "auditado", "next_action": "Backend `variable_data.h/.cpp` (contrato D3) e 25 slots reais; CAP positivo (CAP-20261201-03/04/05) da UI original; paineis Variable Data nao existem no clone (UI nao tocada). Laudo r1 APROVADO COM RESSALVAS (token 59700414...7351, rc0). Re", "binario": "C:\\\\Esko\\\\bg_prog_artpro+_v240\\\\ArtPro+.app\\\\Contents\\\\Windows\\\\DocumentVariableData.dll", "sha256": "C168206B41FBA0DC36B05510ADA8B3DA027255624BF31B7AC5B25E39C1C684CC", "estatico": ["GHIDRA-DocumentVariableData-0x18000BB80", "GHIDRA-DocumentVariableData-0x18000BB90", "GHIDRA-DocumentVariableData-0x18000BBA0", "GHIDRA-DocumentVariableData-0x18000BBB0", "GHIDRA-DocumentVariableData-0x18000C7A0", "GHIDRA-DocumentVariableData-0x18000C990", "GHIDRA-DocumentVariableData-0x18000CE90", "GHIDRA-DocumentVariableData-0x18000CEA0", "GHIDRA-DocumentVariableData-0x18000CEB0", "GHIDRA-DocumentVariableData-0x18000CEC0", "GHIDRA-DocumentVariableData-0x18000D660", "GHIDRA-DocumentVariableData-0x18000F3E0", "GHIDRA-DocumentVariableData-0x18000FC20", "GHIDRA-DocumentVariableData-0x18000FCA0", "GHIDRA-DocumentVariableData-0x18000FCC0", "GHIDRA-DocumentVariableData-0x18000FCE0", "GHIDRA-DocumentVariableData-0x1800100F0", "GHIDRA-DocumentVariableData-0x180015900", "GHIDRA-DocumentVariableData-0x1800160F0", "GHIDRA-DocumentVariableData-0x1800163B0", "GHIDRA-DocumentVariableData-0x180019490", "GHIDRA-DocumentVariableData-0x1800194A0", "GHIDRA-DocumentVariableData-0x1800195A0", "GHIDRA-DocumentVariableData-0x1800197A0", "GHIDRA-DocumentVariableData-0x1800198E0", "GHIDRA-DocumentVariableData-0x1800198F0", "GHIDRA-DocumentVariableData-0x180019A40", "GHIDRA-DocumentVariableData-0x18001BBA0", "GHIDRA-DocumentVariableData-0x18001BDC0", "GHIDRA-DocumentVariableData-0x18001BDF0", "GHIDRA-DocumentVariableData-0x18001BE20", "GHIDRA-DocumentVariableData-0x18001BE50", "GHIDRA-DocumentVariableData-0x18001BE90", "GHIDRA-DocumentVariableData-0x18001BF00", "GHIDRA-DocumentVariableData-0x18001BF40", "GHIDRA-DocumentVariableData-0x18001BF60", "GHIDRA-DocumentVariableData-0x18001BF80", "GHIDRA-DocumentVariableData-0x18001BFA0", "GHIDRA-DocumentVariableData-0x18001BFC0", "GHIDRA-DocumentVariableData-0x180020B20", "GHIDRA-DocumentVariableData-0x1800213F0", "GHIDRA-DocumentVariableData-0x180021570", "GHIDRA-DocumentVariableData-0x1800218B0", "GHIDRA-DocumentVariableData-0x1800244C0", "GHIDRA-DocumentVariableData-0x180029730", "GHIDRA-DocumentVariableData-0x180033CC0", "GHIDRA-DocumentVariableData-0x180034E80", "GHIDRA-DocumentVariableData-0x180042480", "GHIDRA-DocumentVariableData-0x180043840", "GHIDRA-DocumentVariableData-0x18004B1D0"], "comportamental": ["CAP-20261201-03", "CAP-20261201-04", "CAP-20261201-05"], "bloqueios": [], "adr": "ADR-016-variable-data.md", "audit_files": ["F-016-audit-20261201-r1.md"], "spec": "F-016.md", "live": false, "stage_done": 10}, {"id": "F-017", "state": "bloqueado", "light": "#f85149", "label": "BLOQUEADO", "detail": "Bloqueio ativo (BLO-xxx)", "note": "Stubs honestos (bool -> false; Load nao valida; sem falso sucesso); LayoutEngineF017Tests 5 slots; spec corrigida (7 IDs sao enderecos de secao; 7 nomes sao scaffolding). Laudo r2 APROVADO COM RESSALVAS (token C8CE863A...5909, --stage audit", "pending": "bloqueado", "next_action": "Stubs honestos (bool -> false; Load nao valida; sem falso sucesso); LayoutEngineF017Tests 5 slots; spec corrigida (7 IDs sao enderecos de secao; 7 nomes sao scaffolding). Laudo r2 APROVADO COM RESSALVAS (token C8CE863A...5909, --stage audit", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\LayoutEngine.dll", "sha256": "7BB0ACD6CFE3AC669CBCCD4B99A634687F0B660608A244070FEEED15016497A5", "estatico": ["GHIDRA-LayoutEngine-0x180000000", "GHIDRA-LayoutEngine-0x180001000", "GHIDRA-LayoutEngine-0x180063000", "GHIDRA-LayoutEngine-0x18007c000", "GHIDRA-LayoutEngine-0x18007e000", "GHIDRA-LayoutEngine-0x180082000", "GHIDRA-LayoutEngine-0x180083000"], "comportamental": ["CAP-20261129-01"], "bloqueios": [], "adr": "ADR-017-layoutengine.md", "audit_files": ["F-017-audit-20261201-r1.md", "F-017-audit-20261201-r2.md"], "spec": "F-017.md", "live": false, "stage_done": 0}, {"id": "F-018", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "Backend Gvv* honesto (UpdateGraph/load/save -> false + TODO; m_enabled=false); 22 slots (VariablesF018Tests); CAP-20261201-06 real (12 shots do ArtPro+: Variables sem UI nos caminhos varridos; Variable Data = F-016); laudo r3 APROVADO COM R", "pending": "auditado", "next_action": "Backend Gvv* honesto (UpdateGraph/load/save -> false + TODO; m_enabled=false); 22 slots (VariablesF018Tests); CAP-20261201-06 real (12 shots do ArtPro+: Variables sem UI nos caminhos varridos; Variable Data = F-016); laudo r3 APROVADO COM R", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\VariablesViewLayer.dll", "sha256": "39EA6C7F5A24992348C3B193EE6DAA80F0EEC2E12B00A11619B588209EEBF061", "estatico": ["GHIDRA-VariablesViewLayer-0x1800065a0", "GHIDRA-VariablesViewLayer-0x1800070d0", "GHIDRA-VariablesViewLayer-0x1800082d0", "GHIDRA-VariablesViewLayer-0x1800085a0", "GHIDRA-VariablesViewLayer-0x18000ce00", "GHIDRA-VariablesViewLayer-0x18000cf20", "GHIDRA-VariablesViewLayer-0x18000cf40", "GHIDRA-VariablesViewLayer-0x18000d1a0", "GHIDRA-VariablesViewLayer-0x18000d710", "GHIDRA-VariablesViewLayer-0x18000da40", "GHIDRA-VariablesViewLayer-0x18000dd20", "GHIDRA-VariablesViewLayer-0x1800121e0", "GHIDRA-VariablesViewLayer-0x180012ab0", "GHIDRA-VariablesViewLayer-0x180031c20", "GHIDRA-VariablesViewLayer-0x1800374e0", "GHIDRA-VariablesViewLayer-0x180038340", "GHIDRA-VariablesViewLayer-0x1800387a0", "GHIDRA-VariablesViewLayer-0x1800395a0", "GHIDRA-VariablesViewLayer-0x180039f50", "GHIDRA-VariablesViewLayer-0x18003a590", "GHIDRA-VariablesViewLayer-0x18003abe0", "GHIDRA-VariablesViewLayer-0x180049360", "GHIDRA-VariablesViewLayer-0x18004a280", "GHIDRA-VariablesViewLayer-0x18004bca0", "GHIDRA-VariablesViewLayer-0x18004bd20", "GHIDRA-VariablesViewLayer-0x18004c2a0", "GHIDRA-VariablesViewLayer-0x18004c340"], "comportamental": ["CAP-20261201-06"], "bloqueios": [], "adr": "ADR-016-variable-data.md", "audit_files": ["F-018-audit-20261129.md", "F-018-audit-20261201-r1.md", "F-018-audit-20261201-r2.md", "F-018-audit-20261201-r3.md"], "spec": "F-018.md", "live": false, "stage_done": 10}, {"id": "F-019", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "Backend EAN-13 + Code128 Set B (`barcode.h/.cpp`), check digit, grupo Path+Text, metadata e undo; `Add Barcode`/Ctrl+Shift+B e toolbar ligados; `Convert to Barcode` segue desabilitado; 13 slots; CAP-20261201-07; laudo r1 APROVADO COM RESSAL", "pending": "auditado", "next_action": "Backend EAN-13 + Code128 Set B (`barcode.h/.cpp`), check digit, grupo Path+Text, metadata e undo; `Add Barcode`/Ctrl+Shift+B e toolbar ligados; `Convert to Barcode` segue desabilitado; 13 slots; CAP-20261201-07; laudo r1 APROVADO COM RESSAL", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentBarCode.dll", "sha256": "8DFA89CE2150766A0E9AE48403EF1BA39EBDD0794DA81B52BBD7643CE694CB8E", "estatico": ["GHIDRA-DocumentBarCode-0x18000da80", "GHIDRA-DocumentBarCode-0x18000dc30", "GHIDRA-DocumentBarCode-0x18000dcc0", "GHIDRA-DocumentBarCode-0x18000e340", "GHIDRA-DocumentBarCode-0x18000fd40", "GHIDRA-DocumentBarCode-0x18000fe40", "GHIDRA-DocumentBarCode-0x18001eac0", "GHIDRA-DocumentBarCode-0x18001f060", "GHIDRA-DocumentBarCode-0x18001f120", "GHIDRA-DocumentBarCode-0x180006460", "GHIDRA-DocumentBarCode-0x1800089b0", "GHIDRA-DocumentBarCode-0x180028b40", "GHIDRA-DocumentBarCode-0x18002b7f0", "GHIDRA-DocumentBarCode-0x180030280", "GHIDRA-DocumentBarCode-0x180030390", "GHIDRA-DocumentBarCode-0x1800304a0", "GHIDRA-DocumentBarCode-0x180030700", "GHIDRA-DocumentBarCode-0x180030790", "GHIDRA-DocumentBarCode-0x180030940", "GHIDRA-DocumentBarCode-0x1800311f0", "GHIDRA-DocumentBarCode-0x180046e20", "GHIDRA-DocumentBarCode-0x180047340", "GHIDRA-DocumentBarCode-0x18005b7f0", "GHIDRA-DocumentBarCode-0x18005c920", "GHIDRA-DocumentBarCode-0x18005db90", "GHIDRA-ArtProBarcodes-0x18002ee00", "GHIDRA-ArtProBarcodes-0x18002dd90", "GHIDRA-ArtProBarcodes-0x180025150", "GHIDRA-ArtProBarcodes-0x180023b30", "GHIDRA-ArtProBarcodes-0x180010470", "GHIDRA-ArtProBarcodes-0x18001c4c0", "GHIDRA-ArtProBarcodes-0x18000f470", "GHIDRA-ArtProBarcodes-0x18000f6f0", "GHIDRA-ArtProBarcodes-0x18000c330", "GHIDRA-ArtProBarcodes-0x180050670", "GHIDRA-ArtProBarcodes-0x180050950", "GHIDRA-ArtProBarcodes-0x180050ff0", "GHIDRA-ArtProBarcodes-0x180014d60", "GHIDRA-ArtProBarcodes-0x180014d80", "GHIDRA-ArtProBarcodes-0x180004c80", "GHIDRA-ArtProBarcodes-0x1800049d0", "GHIDRA-ArtProBarcodes-0x18005d0f0", "GHIDRA-ArtProBarcodes-0x18005d130", "GHIDRA-ArtProBarcodes-0x18005e650", "GHIDRA-ArtProBarcodes-0x180003050"], "comportamental": ["CAP-20261201-07"], "bloqueios": [], "adr": "ADR-019-barcode.md", "audit_files": ["F-019-audit-20261201-r1.md", "F-019-audit-20261201-r2.md"], "spec": "F-019.md", "live": false, "stage_done": 10}, {"id": "F-020", "state": "auditado", "light": "#3fb950", "label": "AUDITADO", "detail": "Todos os gates verdes + laudo aprovado", "note": "`src/prepress/dimensions.h/.cpp`: caixa de cotas (Path+Text), marca do TrimBox (210/297 mm), metadata `metadata.Dimensions` e undo; `Add Dimensions` (Ctrl+Shift+L) e `Add Dimensions Mark` ligados; 20 casos (DimensionsF020Tests); CAP-2026120", "pending": "auditado", "next_action": "`src/prepress/dimensions.h/.cpp`: caixa de cotas (Path+Text), marca do TrimBox (210/297 mm), metadata `metadata.Dimensions` e undo; `Add Dimensions` (Ctrl+Shift+L) e `Add Dimensions Mark` ligados; 20 casos (DimensionsF020Tests); CAP-2026120", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentDimensions.dll", "sha256": "C3B59A54DB18513934619ACC4EA732694A6A6504C1238A104CBB370B11F01DFB", "estatico": ["GHIDRA-DocumentDimensions-0x18000a290", "GHIDRA-DocumentDimensions-0x18000a390", "GHIDRA-DocumentDimensions-0x18000a6d0", "GHIDRA-DocumentDimensions-0x18000a820", "GHIDRA-DocumentDimensions-0x18000adb0", "GHIDRA-DocumentDimensions-0x18000af10", "GHIDRA-DocumentDimensions-0x18000b0d0", "GHIDRA-DocumentDimensions-0x18000b360", "GHIDRA-DocumentDimensions-0x18000b3b0", "GHIDRA-DocumentDimensions-0x18000b3c0", "GHIDRA-DocumentDimensions-0x18000b630", "GHIDRA-DocumentDimensions-0x18000d340", "GHIDRA-DocumentDimensions-0x18000d370", "GHIDRA-DocumentDimensions-0x18000d390", "GHIDRA-DocumentDimensions-0x18000d3d0", "GHIDRA-DocumentDimensions-0x18000d4f0", "GHIDRA-DocumentDimensions-0x18000d540", "GHIDRA-DocumentDimensions-0x18000d560", "GHIDRA-DocumentDimensions-0x18000d5b0", "GHIDRA-DocumentDimensions-0x18000d5f0", "GHIDRA-DocumentDimensions-0x18000d640", "GHIDRA-DocumentDimensions-0x18000d930", "GHIDRA-DocumentDimensions-0x18000db60", "GHIDRA-DocumentDimensions-0x18000dbd0", "GHIDRA-DocumentDimensions-0x180011840", "GHIDRA-DocumentDimensions-0x180012620", "GHIDRA-DocumentDimensions-0x180015460", "GHIDRA-DocumentDimensions-0x180016bf0"], "comportamental": ["CAP-20261201-08"], "bloqueios": [], "adr": "ADR-020-dimensions.md", "audit_files": ["F-020-audit-20261201-r1.md", "F-020-audit-20261201-r2.md"], "spec": "F-020.md", "live": false, "stage_done": 10}, {"id": "F-021", "state": "spec", "light": "#ce9178", "label": "SPEC", "detail": "Spec escrita, aguardando evidencia", "note": "", "pending": "", "next_action": "", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentWarp.dll", "sha256": "8E52E6C0413BEE7FC213ADACA42CA8ACC0ED6F7E7DCACB5ED47B2872E657C5C3", "estatico": ["GHIDRA-DocumentWarp-0x18006D960", "GHIDRA-DocumentWarp-0x18006C780", "GHIDRA-DocumentWarp-0x18006F1E0", "GHIDRA-DocumentWarp-0x1800657D0", "GHIDRA-DocumentWarp-0x180029B70", "GHIDRA-DocumentWarp-0x18005EAD0", "GHIDRA-DocumentWarp-0x180028960", "GHIDRA-DocumentWarp-0x18003A8F0", "GHIDRA-DocumentWarp-0x1800219A0", "GHIDRA-DocumentWarp-0x180029A20", "GHIDRA-DocumentWarp-0x180029A40", "GHIDRA-DocumentWarp-0x18006B1F0", "GHIDRA-DocumentWarp-0x180038C50", "GHIDRA-DocumentWarp-0x18000B1E0", "GHIDRA-DocumentWarp-0x180062450", "GHIDRA-DocumentWarp-0x18005F620", "GHIDRA-DocumentWarp-0x180064A90", "GHIDRA-DocumentWarp-0x180054AA0", "GHIDRA-DocumentWarp-0x180054DB0", "GHIDRA-DocumentWarp-0x18007A3A0"], "comportamental": ["CAP-20261201-09"], "bloqueios": [], "adr": null, "audit_files": [], "spec": "F-021.md", "live": false, "stage_done": 4}, {"id": "F-023", "state": "spec", "light": "#ce9178", "label": "SPEC", "detail": "EM EXECUCAO AGORA no pipeline /auto", "note": "", "pending": "", "next_action": "", "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentPlacedArt.dll", "sha256": "610EBB5D5429BAA2154AE2C941D28B5D4273C1758911CBAC57E0EBDD977FE119", "estatico": ["GHIDRA-DocumentPlacedArt-0x18000F390", "GHIDRA-DocumentPlacedArt-0x180004E50", "GHIDRA-DocumentPlacedArt-0x18000E280", "GHIDRA-DocumentPlacedArt-0x18000E390", "GHIDRA-DocumentPlacedArt-0x180008090", "GHIDRA-DocumentPlacedArt-0x180007CD0", "GHIDRA-DocumentPlacedArt-0x1800077E0", "GHIDRA-DocumentPlacedArt-0x180008100", "GHIDRA-DocumentPlacedArt-0x180008140", "GHIDRA-DocumentPlacedArt-0x1800081E0", "GHIDRA-DocumentPlacedArt-0x18000D820", "GHIDRA-DocumentPlacedArt-0x1800128D0", "GHIDRA-DocumentPlacedArt-0x18000D1D0"], "comportamental": ["CAP-20261201-11"], "bloqueios": [], "adr": null, "audit_files": [], "spec": "F-023.md", "live": true, "stage_done": 4}];
+function esc(s) {
+  return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+var ORIGINAL_TOP = null;
+function captureOriginalTop() {
+  if (ORIGINAL_TOP) return;
+  var stages = [];
+  document.querySelectorAll('.stage').forEach(function(s) {
+    var light = s.querySelector('.light');
+    var badge = s.querySelector('.badge');
+    stages.push({
+      lightBg: light ? light.style.background : '',
+      lightShadow: light ? light.style.boxShadow : '',
+      badgeColor: badge ? badge.style.color : '',
+      badgeBorder: badge ? badge.style.borderColor : '',
+      badgeText: badge ? badge.textContent : ''
+    });
+  });
+  var subBs = document.querySelectorAll('.sub b');
+  ORIGINAL_TOP = {
+    featureText: (document.querySelector('.card .v') || {}).textContent || '',
+    subFeature: subBs.length > 1 ? subBs[1].textContent : '',
+    subLiveFeature: subBs.length > 0 ? subBs[0].textContent : '',
+    progressDone: document.querySelectorAll('.card .v')[1] ? document.querySelectorAll('.card .v')[1].textContent : '',
+    progressPercent: (document.querySelectorAll('.card .n')[1] || {}).textContent || '',
+    barWidth: (document.querySelector('.bar > i') || {}).style.width || '',
+    stages: stages
+  };
+}
+function stageDoneFor(fid) {
+  for (var i = 0; i < FEATURES.length; i++) {
+    if (FEATURES[i].id === fid) return (FEATURES[i].stage_done || 0);
+  }
+  return 0;
+}
+function updateTopPanel(fid) {
+  captureOriginalTop();
+  var f = null;
+  for (var i = 0; i < FEATURES.length; i++) {
+    if (FEATURES[i].id === fid) { f = FEATURES[i]; break; }
+  }
+  if (!f) return;
+  var done = f.stage_done || 0;
+  var total = 10;
+  var pct = Math.round((done / total) * 100);
+  var cards = document.querySelectorAll('.card');
+  if (cards[0]) {
+    var v0 = cards[0].querySelector('.v'); if (v0) v0.textContent = fid;
+    var n0 = cards[0].querySelector('.n'); if (n0) n0.textContent = 'estado geral: ' + (f.label || '');
+  }
+  if (cards[1]) {
+    var v1 = cards[1].querySelector('.v'); if (v1) v1.textContent = done + '/' + total;
+    var n1 = cards[1].querySelector('.n'); if (n1) n1.textContent = pct + '% das etapas concluidas';
+  }
+  var bar = document.querySelector('.bar > i');
+  if (bar) bar.style.width = pct + '%';
+  if (cards[2]) {
+    var v2 = cards[2].querySelector('.v'); if (v2) v2.textContent = (f.label || '');
+    var n2 = cards[2].querySelector('.n'); if (n2) n2.textContent = 'estado: ' + (f.state || '');
+  }
+  var subBs = document.querySelectorAll('.sub b');
+  if (subBs.length > 0) subBs[0].textContent = fid;
+  if (subBs.length > 1) { subBs[1].textContent = (f.label || ''); subBs[1].style.color = f.light || '#8b949e'; }
+  var stages = document.querySelectorAll('.stage');
+  stages.forEach(function(s, idx) {
+    var light = s.querySelector('.light');
+    var badge = s.querySelector('.badge');
+    var isDone = idx < done;
+    var color = isDone ? '#3fb950' : '#484f58';
+    if (light) { light.style.background = color; light.style.boxShadow = '0 0 12px ' + color; light.classList.remove('pulse'); }
+    if (badge) { badge.style.color = color; badge.style.borderColor = color; badge.textContent = isDone ? 'FEITO' : 'PENDENTE'; }
+  });
+}
+function restoreTopPanel() {
+  if (!ORIGINAL_TOP) return;
+  var cards = document.querySelectorAll('.card');
+  if (cards[0]) {
+    var v0 = cards[0].querySelector('.v'); if (v0) v0.textContent = ORIGINAL_TOP.featureText;
+    var n0 = cards[0].querySelector('.n'); if (n0) n0.textContent = 'estado geral: ' + ORIGINAL_TOP.subFeature;
+  }
+  var subBs = document.querySelectorAll('.sub b');
+  if (subBs.length > 0) subBs[0].textContent = ORIGINAL_TOP.subLiveFeature;
+  if (subBs.length > 1) { subBs[1].textContent = ORIGINAL_TOP.subFeature; subBs[1].style.color = ''; }
+  if (cards[1]) {
+    var v1 = cards[1].querySelector('.v'); if (v1) v1.textContent = ORIGINAL_TOP.progressDone;
+    var n1 = cards[1].querySelector('.n'); if (n1) n1.textContent = ORIGINAL_TOP.progressPercent;
+  }
+  var bar = document.querySelector('.bar > i');
+  if (bar) bar.style.width = ORIGINAL_TOP.barWidth;
+  var stages = document.querySelectorAll('.stage');
+  stages.forEach(function(s, idx) {
+    var light = s.querySelector('.light');
+    var badge = s.querySelector('.badge');
+    var orig = ORIGINAL_TOP.stages[idx];
+    if (orig && light) { light.style.background = orig.lightBg; light.style.boxShadow = orig.lightShadow; }
+    if (orig && badge) { badge.style.color = orig.badgeColor; badge.style.borderColor = orig.badgeBorder; badge.textContent = orig.badgeText; }
+  });
+}
+var SELECTED_FID = null;
+function selectFeature(fid) { setDetailFid(fid); }
+function setDetailFid(fid) {
+  var f = null;
+  for (var i = 0; i < FEATURES.length; i++) {
+    if (FEATURES[i].id === fid) { f = FEATURES[i]; break; }
+  }
+  if (!f) return;
+  SELECTED_FID = fid;
+  document.querySelectorAll('.feature').forEach(function(el) {
+    el.classList.toggle('selected', el.getAttribute('data-fid') === fid);
+  });
+  updateTopPanel(fid);
+}
+function closeFeatureDetail() {
+  document.querySelectorAll('.feature').forEach(function(el) { el.classList.remove('selected'); });
+  restoreTopPanel();
+  SELECTED_FID = null;
+}
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closeFeatureDetail();
+});
+setInterval(function() {
+  if (SELECTED_FID) return;   // nao recarrega enquanto uma feature esta selecionada
+  location.reload();
+}, 2000);
+</script>
+</head>
+<body>
+  <h1>ArtPlus &mdash; pipeline /auto (tempo real)</h1>
+  <div class="sub">ArtPro+ v24.03.10017 &middot; atualizado 2026-12-01 21:22:30
+    &middot; auto-refresh 2s &middot; feature <b>F-023</b> &middot;
+    estado <b style="color:#d29922">EM EXECUCAO</b></div>
+
+  <h2>Todas as features F-### (estado comprovado)</h2>
+  <div class="grid">
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-001" data-state="auditado" data-note="Evidência v240 (37 `.md`, hash `E47328BD…4B3C0FA102`), `CutMarkTests` 1/1 passed. Laudo F-001 stale." data-light="#3fb950"
+             onclick="selectFeature('F-001')">
+          <div class="fhead"><span class="fid">F-001</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">Evidência v240 (37 `.md`, hash `E47328BD…4B3C0FA102`), `CutMarkTests` 1/1 passed. Laudo F-001 stale.</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-002" data-state="auditado" data-note="Evidência v240 (13 IDs), `MarkSetProcessor` 19/19 passed. Laudo F-002 stale." data-light="#3fb950"
+             onclick="selectFeature('F-002')">
+          <div class="fhead"><span class="fid">F-002</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">Evidência v240 (13 IDs), `MarkSetProcessor` 19/19 passed. Laudo F-002 stale.</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-003" data-state="auditado" data-note="`BearerBarTests` 11/11 passed. Laudo F-003 stale." data-light="#3fb950"
+             onclick="selectFeature('F-003')">
+          <div class="fhead"><span class="fid">F-003</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">`BearerBarTests` 11/11 passed. Laudo F-003 stale.</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#f85149;cursor:pointer"
+             data-fid="F-004" data-state="fora-do-escopo-v24" data-note="CAP-20261121-02 confirma ausência na v24. UI existente baseia-se em v25." data-light="#f85149"
+             onclick="selectFeature('F-004')">
+          <div class="fhead"><span class="fid">F-004</span>
+            <span class="flabel" style="color:#f85149">FORA DO ESCOPO v24</span></div>
+          <div class="fnote">CAP-20261121-02 confirma ausência na v24. UI existente baseia-se em v25.</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-005" data-state="auditado" data-note="R1–R9 restaurados na UI nova (dispatcher único, rota por m_dispatcher.open, título U+2013, relayout). Laudo r1 APROVADO COM RESSALVAS (token 731D48A8...6821B, rc0). Ressalvas: Ctrl+O vs ADR R1, legenda Open vs Open File, spec cita TODO inex" data-light="#3fb950"
+             onclick="selectFeature('F-005')">
+          <div class="fhead"><span class="fid">F-005</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">R1–R9 restaurados na UI nova (dispatcher único, rota por m_dispatcher.open, título U+2013, relayout). Laudo r1 APROVADO COM RESSALVAS (token 731D48A8...6821B, rc0). Ressalvas: Ctrl+O vs ADR R1, legenda Open vs Open File, spec cita TODO inex</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-006" data-state="auditado" data-note="E10 corrigido (QSaveFile + saveToDevice) e provado (30 slots, E10 executado sob ctest); auditoria r2 APROVADO COM RESSALVAS (token 18F8C447...CF75CF67) e --stage audit rc0. Ressalva A: UI reescrita descarta SaveResult e nao avisa falha de I" data-light="#3fb950"
+             onclick="selectFeature('F-006')">
+          <div class="fhead"><span class="fid">F-006</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">E10 corrigido (QSaveFile + saveToDevice) e provado (30 slots, E10 executado sob ctest); auditoria r2 APROVADO COM RESSALVAS (token 18F8C447...CF75CF67) e --stage audit rc0. Ressalva A: UI reescrita descarta SaveResult e nao avisa falha de I</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#f85149;cursor:pointer"
+             data-fid="F-007" data-state="bloqueado" data-note="**Aceito pelo proprietário (2026-12-01):** dependência de módulo/licença não adquirida. `LayoutEngine.dll` não tem UI/diálogo; parâmetros reais vivem no Grid Inspector (`GRID INSPECTOR/*`), e a string de licença exige ArtPro+ Advanced/Layou" data-light="#f85149"
+             onclick="selectFeature('F-007')">
+          <div class="fhead"><span class="fid">F-007</span>
+            <span class="flabel" style="color:#f85149">BLOQUEADO</span></div>
+          <div class="fnote">**Aceito pelo proprietário (2026-12-01):** dependência de módulo/licença não adquirida. `LayoutEngine.dll` não tem UI/diálogo; parâmetros reais vivem no Grid Inspector (`GRID INSPECTOR/*`), e a string de licença exige ArtPro+ Advanced/Layou</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-008" data-state="auditado" data-note="`ColorManagement` 28 funções/121 asserções passed. Laudo F-008 stale." data-light="#3fb950"
+             onclick="selectFeature('F-008')">
+          <div class="fhead"><span class="fid">F-008</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">`ColorManagement` 28 funções/121 asserções passed. Laudo F-008 stale.</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-009" data-state="auditado" data-note="R1–R5 implementados (R1 escopos/targetLayer, R5 applyProperties transacional); ObjectManagerTests 23 slots verdes; auditoria r2 APROVADO COM RESSALVAS (token 8B1D43BD...DA20D, --stage audit rc0). Ressalvas: spec §175-176 cita integração ine" data-light="#3fb950"
+             onclick="selectFeature('F-009')">
+          <div class="fhead"><span class="fid">F-009</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">R1–R5 implementados (R1 escopos/targetLayer, R5 applyProperties transacional); ObjectManagerTests 23 slots verdes; auditoria r2 APROVADO COM RESSALVAS (token 8B1D43BD...DA20D, --stage audit rc0). Ressalvas: spec §175-176 cita integração ine</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-010" data-state="auditado" data-note="Backend Info/XMP corrigido (D1 token, D4 XMP por valor, D5 /Info preservado) e coberto por 4 testes reais (18 slots); controle Trapping habilitado/ligado; laudo r3 APROVADO COM RESSALVAS (token 33F76A13...7AB0, rc0). Ressalvas: diálogo real" data-light="#3fb950"
+             onclick="selectFeature('F-010')">
+          <div class="fhead"><span class="fid">F-010</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">Backend Info/XMP corrigido (D1 token, D4 XMP por valor, D5 /Info preservado) e coberto por 4 testes reais (18 slots); controle Trapping habilitado/ligado; laudo r3 APROVADO COM RESSALVAS (token 33F76A13...7AB0, rc0). Ressalvas: diálogo real</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-011" data-state="auditado" data-note="`AutomationEngineTests` 1/1 passed; gate `--stage audit` verde em 2026-11-30 após build única em `src/build`." data-light="#3fb950"
+             onclick="selectFeature('F-011')">
+          <div class="fhead"><span class="fid">F-011</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">`AutomationEngineTests` 1/1 passed; gate `--stage audit` verde em 2026-11-30 após build única em `src/build`.</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-012" data-state="auditado" data-note="R1–R8 implementados conforme spec revista; teste real 7 slots (DocumentEditF012Tests) e build rc0; auditoria r3 APROVADO COM RESSALVAS (token 99C00E4A...BF6D, --stage audit rc0). Ressalvas: paint CMYK sem evidência, build incremental, deter" data-light="#3fb950"
+             onclick="selectFeature('F-012')">
+          <div class="fhead"><span class="fid">F-012</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">R1–R8 implementados conforme spec revista; teste real 7 slots (DocumentEditF012Tests) e build rc0; auditoria r3 APROVADO COM RESSALVAS (token 99C00E4A...BF6D, --stage audit rc0). Ressalvas: paint CMYK sem evidência, build incremental, deter</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-013" data-state="auditado" data-note="Gate: evidence/spec/adr/code/test/audit ok (estado comprovado auditado). Nota de registro: feature rastreada fora da tabela historica; incluir nos relatorios." data-light="#3fb950"
+             onclick="selectFeature('F-013')">
+          <div class="fhead"><span class="fid">F-013</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">Gate: evidence/spec/adr/code/test/audit ok (estado comprovado auditado). Nota de registro: feature rastreada fora da tabela historica; incluir nos relatorios.</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-014" data-state="auditado" data-note="Teste real F014TrimMarksUITests (8 slots); Trapping ligado (sinal/save/open sync) e ColorManipulationLayer inicializado; laudo r3 APROVADO COM RESSALVAS (token 95729198...48DA, --stage audit rc0). Ressalvas: ADR-017 ainda com texto pré-corr" data-light="#3fb950"
+             onclick="selectFeature('F-014')">
+          <div class="fhead"><span class="fid">F-014</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">Teste real F014TrimMarksUITests (8 slots); Trapping ligado (sinal/save/open sync) e ColorManipulationLayer inicializado; laudo r3 APROVADO COM RESSALVAS (token 95729198...48DA, --stage audit rc0). Ressalvas: ADR-017 ainda com texto pré-corr</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-015" data-state="auditado" data-note="R1 implementado (ActionType 75/76/77, Group/Ungroup corrigidos) e 39 slots reais; falhas honestas em play/playAction/ActionImpl; CAP real CAP-20261201-02; laudo r3 APROVADO COM RESSALVAS (token 22A6EDD7...B13A, rc0). Ressalvas: R2/R4/UI, R3" data-light="#3fb950"
+             onclick="selectFeature('F-015')">
+          <div class="fhead"><span class="fid">F-015</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">R1 implementado (ActionType 75/76/77, Group/Ungroup corrigidos) e 39 slots reais; falhas honestas em play/playAction/ActionImpl; CAP real CAP-20261201-02; laudo r3 APROVADO COM RESSALVAS (token 22A6EDD7...B13A, rc0). Ressalvas: R2/R4/UI, R3</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-016" data-state="auditado" data-note="Backend `variable_data.h/.cpp` (contrato D3) e 25 slots reais; CAP positivo (CAP-20261201-03/04/05) da UI original; paineis Variable Data nao existem no clone (UI nao tocada). Laudo r1 APROVADO COM RESSALVAS (token 59700414...7351, rc0). Re" data-light="#3fb950"
+             onclick="selectFeature('F-016')">
+          <div class="fhead"><span class="fid">F-016</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">Backend `variable_data.h/.cpp` (contrato D3) e 25 slots reais; CAP positivo (CAP-20261201-03/04/05) da UI original; paineis Variable Data nao existem no clone (UI nao tocada). Laudo r1 APROVADO COM RESSALVAS (token 59700414...7351, rc0). Re</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#f85149;cursor:pointer"
+             data-fid="F-017" data-state="bloqueado" data-note="Stubs honestos (bool -&gt; false; Load nao valida; sem falso sucesso); LayoutEngineF017Tests 5 slots; spec corrigida (7 IDs sao enderecos de secao; 7 nomes sao scaffolding). Laudo r2 APROVADO COM RESSALVAS (token C8CE863A...5909, --stage audit" data-light="#f85149"
+             onclick="selectFeature('F-017')">
+          <div class="fhead"><span class="fid">F-017</span>
+            <span class="flabel" style="color:#f85149">BLOQUEADO</span></div>
+          <div class="fnote">Stubs honestos (bool -&gt; false; Load nao valida; sem falso sucesso); LayoutEngineF017Tests 5 slots; spec corrigida (7 IDs sao enderecos de secao; 7 nomes sao scaffolding). Laudo r2 APROVADO COM RESSALVAS (token C8CE863A...5909, --stage audit</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-018" data-state="auditado" data-note="Backend Gvv* honesto (UpdateGraph/load/save -&gt; false + TODO; m_enabled=false); 22 slots (VariablesF018Tests); CAP-20261201-06 real (12 shots do ArtPro+: Variables sem UI nos caminhos varridos; Variable Data = F-016); laudo r3 APROVADO COM R" data-light="#3fb950"
+             onclick="selectFeature('F-018')">
+          <div class="fhead"><span class="fid">F-018</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">Backend Gvv* honesto (UpdateGraph/load/save -&gt; false + TODO; m_enabled=false); 22 slots (VariablesF018Tests); CAP-20261201-06 real (12 shots do ArtPro+: Variables sem UI nos caminhos varridos; Variable Data = F-016); laudo r3 APROVADO COM R</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-019" data-state="auditado" data-note="Backend EAN-13 + Code128 Set B (`barcode.h/.cpp`), check digit, grupo Path+Text, metadata e undo; `Add Barcode`/Ctrl+Shift+B e toolbar ligados; `Convert to Barcode` segue desabilitado; 13 slots; CAP-20261201-07; laudo r1 APROVADO COM RESSAL" data-light="#3fb950"
+             onclick="selectFeature('F-019')">
+          <div class="fhead"><span class="fid">F-019</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">Backend EAN-13 + Code128 Set B (`barcode.h/.cpp`), check digit, grupo Path+Text, metadata e undo; `Add Barcode`/Ctrl+Shift+B e toolbar ligados; `Convert to Barcode` segue desabilitado; 13 slots; CAP-20261201-07; laudo r1 APROVADO COM RESSAL</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#3fb950;cursor:pointer"
+             data-fid="F-020" data-state="auditado" data-note="`src/prepress/dimensions.h/.cpp`: caixa de cotas (Path+Text), marca do TrimBox (210/297 mm), metadata `metadata.Dimensions` e undo; `Add Dimensions` (Ctrl+Shift+L) e `Add Dimensions Mark` ligados; 20 casos (DimensionsF020Tests); CAP-2026120" data-light="#3fb950"
+             onclick="selectFeature('F-020')">
+          <div class="fhead"><span class="fid">F-020</span>
+            <span class="flabel" style="color:#3fb950">AUDITADO</span></div>
+          <div class="fnote">`src/prepress/dimensions.h/.cpp`: caixa de cotas (Path+Text), marca do TrimBox (210/297 mm), metadata `metadata.Dimensions` e undo; `Add Dimensions` (Ctrl+Shift+L) e `Add Dimensions Mark` ligados; 20 casos (DimensionsF020Tests); CAP-2026120</div>
+        </div>
+
+        <div class="feature" style="border-left-color:#ce9178;cursor:pointer"
+             data-fid="F-021" data-state="spec" data-note="Spec escrita, aguardando evidencia" data-light="#ce9178"
+             onclick="selectFeature('F-021')">
+          <div class="fhead"><span class="fid">F-021</span>
+            <span class="flabel" style="color:#ce9178">SPEC</span></div>
+          <div class="fnote">Spec escrita, aguardando evidencia</div>
+        </div>
+
+        <div class="feature live" style="border-left-color:#ce9178;cursor:pointer"
+             data-fid="F-023" data-state="spec" data-note="EM EXECUCAO AGORA no pipeline /auto" data-light="#ce9178"
+             onclick="selectFeature('F-023')">
+          <div class="fhead"><span class="fid">F-023</span>
+            <span class="flabel" style="color:#ce9178">SPEC</span></div>
+          <div class="fnote">EM EXECUCAO AGORA no pipeline /auto</div>
+        </div>
+  </div>
+
+  <div class="top">
+    <div class="card"><div class="k">Feature</div>
+      <div class="v" style="font-size:18px">F-023</div>
+      <div class="n">estado geral: EM EXECUCAO</div></div>
+    <div class="card"><div class="k">Progresso</div>
+      <div class="v">4/10</div>
+      <div class="n">40% das etapas concluidas</div></div>
+    <div class="card"><div class="k">Em execucao</div>
+      <div class="v" style="font-size:14px">arquitetura</div>
+      <div class="n">falhas: nenhuma</div></div>
+  </div>
+
+  <div class="bar"><i></i></div>
+  <div class="legend">
+    <span><span class="dot" style="background:#3fb950"></span> verde = ja fez</span>
+    <span><span class="dot" style="background:#d29922"></span> amarelo = acontecendo agora</span>
+    <span><span class="dot" style="background:#f85149"></span> vermelho = ainda nao fez / falhou</span>
+  </div>
+
+  <h2>Etapas do /auto</h2>
+  <div class="stages">
+
+        <div class="stage">
+          <div class="light" style="background:#484f58;box-shadow:0 0 12px #484f58"></div>
+          <div class="info">
+            <div class="label">Pre-voo + HALT + gate zero</div>
+            <div class="agent">@orquestrador</div>
+            <div class="desc">Arvore canonica, HALT/BLOQUEIOS, check_version, gate --inventory</div>
+            
+          </div>
+          <div class="badge" style="color:#484f58;border-color:#484f58">PENDENTE</div>
+        </div>
+
+        <div class="stage">
+          <div class="light" style="background:#3fb950;box-shadow:0 0 12px #3fb950"></div>
+          <div class="info">
+            <div class="label">Triagem (rea)</div>
+            <div class="agent">@rea</div>
+            <div class="desc">PE, imports/exports, strings, RTTI, dependencias</div>
+            <div class="detail">triagem v240; 53 exports; PArt</div>
+          </div>
+          <div class="badge" style="color:#3fb950;border-color:#3fb950">FEITO</div>
+        </div>
+
+        <div class="stage">
+          <div class="light" style="background:#3fb950;box-shadow:0 0 12px #3fb950"></div>
+          <div class="info">
+            <div class="label">Analise estatica (ghidra)</div>
+            <div class="agent">@ghidra</div>
+            <div class="desc">Decompilacao, xrefs, vtables/RTTI, estruturas</div>
+            <div class="detail">13 funcoes; GATE 3 ok</div>
+          </div>
+          <div class="badge" style="color:#3fb950;border-color:#3fb950">FEITO</div>
+        </div>
+
+        <div class="stage">
+          <div class="light" style="background:#3fb950;box-shadow:0 0 12px #3fb950"></div>
+          <div class="info">
+            <div class="label">Captura (comportamento)</div>
+            <div class="agent">@comportamento</div>
+            <div class="desc">CAP-* da v24.03.10017 (GUI real)</div>
+            <div class="detail">CAP-20261201-11: Place File, painel, Unlink</div>
+          </div>
+          <div class="badge" style="color:#3fb950;border-color:#3fb950">FEITO</div>
+        </div>
+
+        <div class="stage">
+          <div class="light" style="background:#3fb950;box-shadow:0 0 12px #3fb950"></div>
+          <div class="info">
+            <div class="label">Spec (documentacao)</div>
+            <div class="agent">@documentacao</div>
+            <div class="desc">F-### com 8 secoes + evidencia rastreavel</div>
+            <div class="detail">spec ok (R1-R7, Em aberto)</div>
+          </div>
+          <div class="badge" style="color:#3fb950;border-color:#3fb950">FEITO</div>
+        </div>
+
+        <div class="stage">
+          <div class="light pulse" style="background:#d29922;box-shadow:0 0 12px #d29922"></div>
+          <div class="info">
+            <div class="label">ADR (arquitetura)</div>
+            <div class="agent">@arquitetura</div>
+            <div class="desc">Mapa funcao-&gt;classe, contrato UI/logica, decisao</div>
+            
+          </div>
+          <div class="badge" style="color:#d29922;border-color:#d29922">EM EXECUCAO</div>
+        </div>
+
+        <div class="stage">
+          <div class="light" style="background:#484f58;box-shadow:0 0 12px #484f58"></div>
+          <div class="info">
+            <div class="label">Codigo (implementacao)</div>
+            <div class="agent">@implementacao</div>
+            <div class="desc">src/** compilando em Release (MSVCRT)</div>
+            
+          </div>
+          <div class="badge" style="color:#484f58;border-color:#484f58">PENDENTE</div>
+        </div>
+
+        <div class="stage">
+          <div class="light" style="background:#484f58;box-shadow:0 0 12px #484f58"></div>
+          <div class="info">
+            <div class="label">Testes (testes)</div>
+            <div class="agent">@testes</div>
+            <div class="desc">teste citando F-### passando (ctest)</div>
+            
+          </div>
+          <div class="badge" style="color:#484f58;border-color:#484f58">PENDENTE</div>
+        </div>
+
+        <div class="stage">
+          <div class="light" style="background:#484f58;box-shadow:0 0 12px #484f58"></div>
+          <div class="info">
+            <div class="label">Auditoria (auditor)</div>
+            <div class="agent">@auditor</div>
+            <div class="desc">laudo com comando + saida + token de gate</div>
+            
+          </div>
+          <div class="badge" style="color:#484f58;border-color:#484f58">PENDENTE</div>
+        </div>
+
+        <div class="stage">
+          <div class="light" style="background:#484f58;box-shadow:0 0 12px #484f58"></div>
+          <div class="info">
+            <div class="label">Conclusao (estado)</div>
+            <div class="agent">@orquestrador</div>
+            <div class="desc">INVENTORY/ROADMAP/STATUS/CHECKPOINT + dossier</div>
+            
+          </div>
+          <div class="badge" style="color:#484f58;border-color:#484f58">PENDENTE</div>
+        </div>
+  </div>
+
+  <h2>Log recente</h2>
+  <div class="logbox">
+<div class='logline'><span class='t'>2026-12-01 20:36:14</span> etapa ghidra em execucao</div>
+<div class='logline'><span class='t'>2026-12-01 20:36:14</span> etapa comportamento em execucao</div>
+<div class='logline'><span class='t'>2026-12-01 21:06:14</span> pipeline iniciado para F-023</div>
+<div class='logline'><span class='t'>2026-12-01 21:06:14</span> etapa rea em execucao</div>
+<div class='logline'><span class='t'>2026-12-01 21:06:14</span> etapa ghidra em execucao</div>
+<div class='logline'><span class='t'>2026-12-01 21:06:15</span> etapa comportamento em execucao</div>
+<div class='logline'><span class='t'>2026-12-01 21:17:12</span> etapa rea concluida - triagem v240; 53 exports; PArt</div>
+<div class='logline'><span class='t'>2026-12-01 21:17:12</span> etapa ghidra concluida - 13 funcoes; GATE 3 ok</div>
+<div class='logline'><span class='t'>2026-12-01 21:17:13</span> etapa comportamento concluida - CAP-20261201-11: Place File, painel, Unlink</div>
+<div class='logline'><span class='t'>2026-12-01 21:17:13</span> etapa documentacao em execucao</div>
+<div class='logline'><span class='t'>2026-12-01 21:22:30</span> etapa documentacao concluida - spec ok (R1-R7, Em aberto)</div>
+<div class='logline'><span class='t'>2026-12-01 21:22:30</span> etapa arquitetura em execucao</div>
+
+  </div>
+
+  <footer>fonte: logs/auto/pipeline-state.json &middot; gerado por scripts/pipeline_status.py</footer>
+</body>
+</html>

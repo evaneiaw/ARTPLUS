@@ -1,0 +1,20 @@
+{
+  "id": "F-022",
+  "modulo": "DocumentInkEater.dll",
+  "versao_ref": "24.03.10017",
+  "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentInkEater.dll",
+  "sha256": "F6CD6B7D14AB26195E8B2627E76AD091EEC54752B5373755BFFCDCB42F2E162F",
+  "tamanho_bytes": 103856,
+  "estatico": [
+    "GHIDRA-DocumentInkEater-0x180003530",
+    "GHIDRA-DocumentInkEater-0x18000bca0",
+    "GHIDRA-DocumentInkEater-0x180001b60",
+    "GHIDRA-DocumentInkEater-0x180002be0",
+    "GHIDRA-DocumentInkEater-0x1800039b0",
+    "GHIDRA-DocumentInkEater-0x180009d10"
+  ],
+  "comportamental": [
+    "CAP-20261201-10"
+  ],
+  "bloqueios": []
+}

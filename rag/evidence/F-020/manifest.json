@@ -1,0 +1,42 @@
+{
+  "id": "F-020",
+  "modulo": "DocumentDimensions.dll",
+  "versao_ref": "24.03.10017",
+  "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentDimensions.dll",
+  "sha256": "C3B59A54DB18513934619ACC4EA732694A6A6504C1238A104CBB370B11F01DFB",
+  "tamanho_bytes": 194992,
+  "estatico": [
+    "GHIDRA-DocumentDimensions-0x18000a290",
+    "GHIDRA-DocumentDimensions-0x18000a390",
+    "GHIDRA-DocumentDimensions-0x18000a6d0",
+    "GHIDRA-DocumentDimensions-0x18000a820",
+    "GHIDRA-DocumentDimensions-0x18000adb0",
+    "GHIDRA-DocumentDimensions-0x18000af10",
+    "GHIDRA-DocumentDimensions-0x18000b0d0",
+    "GHIDRA-DocumentDimensions-0x18000b360",
+    "GHIDRA-DocumentDimensions-0x18000b3b0",
+    "GHIDRA-DocumentDimensions-0x18000b3c0",
+    "GHIDRA-DocumentDimensions-0x18000b630",
+    "GHIDRA-DocumentDimensions-0x18000d340",
+    "GHIDRA-DocumentDimensions-0x18000d370",
+    "GHIDRA-DocumentDimensions-0x18000d390",
+    "GHIDRA-DocumentDimensions-0x18000d3d0",
+    "GHIDRA-DocumentDimensions-0x18000d4f0",
+    "GHIDRA-DocumentDimensions-0x18000d540",
+    "GHIDRA-DocumentDimensions-0x18000d560",
+    "GHIDRA-DocumentDimensions-0x18000d5b0",
+    "GHIDRA-DocumentDimensions-0x18000d5f0",
+    "GHIDRA-DocumentDimensions-0x18000d640",
+    "GHIDRA-DocumentDimensions-0x18000d930",
+    "GHIDRA-DocumentDimensions-0x18000db60",
+    "GHIDRA-DocumentDimensions-0x18000dbd0",
+    "GHIDRA-DocumentDimensions-0x180011840",
+    "GHIDRA-DocumentDimensions-0x180012620",
+    "GHIDRA-DocumentDimensions-0x180015460",
+    "GHIDRA-DocumentDimensions-0x180016bf0"
+  ],
+  "comportamental": [
+    "CAP-20261201-08"
+  ],
+  "bloqueios": []
+}

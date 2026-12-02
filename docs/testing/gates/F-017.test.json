@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T13:58:20-03:00",
+  "feature": "F-017",
+  "test_name": "LayoutEngineF017Tests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-017.xml --output-on-failure -R ^LayoutEngineF017Tests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-017.xml",
+  "xml_sha256": "2FE4325D085C9F7F36D6211001127D715366DFFCDE5F0F364ADDB2C792D9EB9F",
+  "log_path": "docs/testing/gates/logs/test-F-017-20261201-135820-304.log",
+  "tests": [
+    {
+      "name": "LayoutEngineF017Tests",
+      "status": "passed",
+      "time": 0.049
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

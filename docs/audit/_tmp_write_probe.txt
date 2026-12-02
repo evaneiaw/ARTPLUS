@@ -1,0 +1,3 @@
+Sonda de escrita criada em 2026-11-28 pelo agente auditor para provar o escopo de escrita
+(apenas docs/audit/ e' gravavel nesta sessao; %TEMP% e' negado). Arquivo descartavel:
+remover com `Remove-Item docs/audit/_tmp_write_probe.txt`.

@@ -1,0 +1,23 @@
+{
+  "id": "F-012",
+  "versao_ref": "24.03.10017",
+  "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentEdit.dll",
+  "sha256": "BDA1C88A79C903561018E4351CCFD7FB0DDA47AE7FF821BDBFED2A02AB346C54",
+  "projeto_ghidra": "DocumentEdit_v240",
+  "estatico": [
+    "GHIDRA-DocumentEdit-0x1800b6630",
+    "GHIDRA-DocumentEdit-0x18000f780",
+    "GHIDRA-DocumentEdit-0x18000f9f0",
+    "GHIDRA-DocumentEdit-0x1800b7310",
+    "GHIDRA-DocumentEdit-0x1800b75b0",
+    "GHIDRA-DocumentEdit-0x1800c2940",
+    "GHIDRA-DocumentEdit-0x1800c5880",
+    "GHIDRA-DocumentEdit-0x180038f00",
+    "GHIDRA-DocumentEdit-0x1800132d0",
+    "GHIDRA-DocumentEdit-0x180041d20"
+  ],
+  "comportamental": [
+    "CAP-20261126-01"
+  ],
+  "bloqueios": []
+}

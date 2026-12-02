@@ -1,0 +1,57 @@
+{
+  "id": "F-001",
+  "versao_ref": "25.0",
+  "binario": "C:\\Esko\\bg_prog_artpro+_v250\\ArtPro+.app\\Contents\\Windows\\DocumentMarks.dll",
+  "sha256": "FFA8809D294A7AA08BD2794E0B0C1E64608D898B5F7BA698A4E58A8E575BEE10",
+  "input": "tools/reference_capture/F-001/input/test_vector.pdf",
+  "input_sha256": "ADFD91B4E95BCE3708DB37055885C355880068EE53A1472AB1DC82E0820640D7",
+  "estatico": [
+    "GHIDRA-DocumentMarks-0x18013A8B0",
+    "GHIDRA-DocumentMarks-0x18013EE90",
+    "GHIDRA-DocumentMarks-0x18013CB50",
+    "GHIDRA-DocumentMarks-0x18017C5D0",
+    "GHIDRA-DocumentMarks-0x180111410",
+    "GHIDRA-DocumentMarks-0x180052CA0",
+    "GHIDRA-DocumentMarks-0x18013D160",
+    "GHIDRA-DocumentMarks-0x1800ADB10",
+    "GHIDRA-DocumentMarks-0x180172550",
+    "GHIDRA-DocumentMarks-0x18024D3E0"
+  ],
+  "documentos": [
+    "rag/evidence/F-001/ghidra/DocumentMarks__identity.md",
+    "rag/evidence/F-001/ghidra/DocumentMarks__strings.md",
+    "rag/evidence/F-001/ghidra/DocumentMarks__vtables_rtti.md",
+    "rag/evidence/F-001/ghidra/Document__GetPageBox.md"
+  ],
+  "comportamental": [
+    "CAP-20261119-01"
+  ],
+  "capturas": [
+    "rag/evidence/F-001/behavior/shot-01-initial.png",
+    "rag/evidence/F-001/behavior/shot-02-file-menu.png",
+    "rag/evidence/F-001/behavior/shot-03.png",
+    "rag/evidence/F-001/behavior/shot-04-open-dialog.png",
+    "rag/evidence/F-001/behavior/shot-05-opened.png",
+    "rag/evidence/F-001/behavior/shot-06-marks-menu.png",
+    "rag/evidence/F-001/behavior/shot-07-after-add-cutmark.png",
+    "rag/evidence/F-001/behavior/shot-08-dblclick.png",
+    "rag/evidence/F-001/behavior/shot-09-mark-tab.png",
+    "rag/evidence/F-001/behavior/shot-16-inspector-attach.png",
+    "rag/evidence/F-001/behavior/crop-corner-tl.png",
+    "rag/evidence/F-001/behavior/crop-corner-br.png",
+    "rag/evidence/F-001/behavior/crop-marks-panel.png",
+    "rag/evidence/F-001/behavior/shot-17a-state-before-save.png",
+    "rag/evidence/F-001/behavior/shot-17b-saveas-dialog.png",
+    "rag/evidence/F-001/behavior/shot-17c-saveas-typed.png",
+    "rag/evidence/F-001/behavior/shot-17d-after-save.png",
+    "rag/evidence/F-001/behavior/shot-17e-save-result.png",
+    "rag/evidence/F-001/behavior/shot-17f-emptied.png",
+    "rag/evidence/F-001/behavior/shot-17g-dismissed.png",
+    "rag/evidence/F-001/behavior/shot-17h-name-typed.png"
+  ],
+  "bloqueios": [
+    "output PDF nao gerado: Save As falhou com 'O nome do arquivo nao e valido'",
+    "mensagem 'Cut Mark has invalid Orientation value' nao reproduzida; nenhum campo Orientation observado",
+    "Ctrl+I nao reabriu Inspector visivel nesta sessao; Attach to/offset observados na barra de contexto Dynamic Marks"
+  ]
+}

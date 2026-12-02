@@ -1,0 +1,130 @@
+program: DocumentLayout.dll
+executable path: /C:/Esko/bg_prog_artpro+_v250/ArtPro+.app/Contents/Windows/DocumentLayout.dll
+image base: 180000000
+
+TOKEN: Number
+   string @ 18005c548
+   string @ 18005c558
+   string @ 18005c568
+   string @ 18007b3bc
+   string @ 1800815e8
+   string @ 180081600
+   string @ 18008170d
+   string @ 18008175b
+   string @ 180081773
+   string @ 1800817a1
+   string @ 180081864
+   string @ 18008187d
+   string @ 180081a56
+   string @ 180081a84
+   string @ 180081aa5
+   function 18002c440  FUN_18002c440  undefined * FUN_18002c440(void)
+
+TOKEN: of
+   string @ 18005a30c
+   string @ 18005a7dc
+   string @ 18005c54f
+   string @ 18005c55f
+   string @ 18005c56f
+   string @ 18009f0bc
+   string @ 18009f10a
+
+TOKEN: Rows
+   string @ 18005c562
+   string @ 180076c69
+   string @ 18008659a
+   string @ 18008fd11
+
+TOKEN: Columns
+   string @ 18005c572
+   string @ 18007689a
+   string @ 18008663a
+   string @ 18008fc41
+
+TOKEN: Horizontal
+   string @ 18005c628
+   string @ 18005c658
+   string @ 18005e530
+   function 18002c440  FUN_18002c440  undefined * FUN_18002c440(void)
+   function 180040d80  FUN_180040d80  undefined8 * FUN_180040d80(undefined8 * param_1, GADict * param_2, longlong * param_3, char param_4)
+   function 180047e40  FUN_180047e40  undefined FUN_180047e40(Grid * param_1, GAObject * param_2, GAObject * param_3)
+
+TOKEN: Gap
+   string @ 18005c663
+   string @ 18005c679
+   string @ 18007586a
+   string @ 1800758e9
+   string @ 18007690d
+   string @ 1800769b9
+   string @ 18007b434
+   string @ 1800863fa
+   string @ 1800864ca
+   string @ 18008fde1
+   string @ 18008fef1
+
+TOKEN: Vertical
+   string @ 18005c640
+   string @ 18005c670
+   string @ 18005e540
+   function 18002c440  FUN_18002c440  undefined * FUN_18002c440(void)
+   function 180040d80  FUN_180040d80  undefined8 * FUN_180040d80(undefined8 * param_1, GADict * param_2, longlong * param_3, char param_4)
+   function 180047e40  FUN_180047e40  undefined FUN_180047e40(Grid * param_1, GAObject * param_2, GAObject * param_3)
+
+TOKEN: Cell
+   string @ 18005c688
+   string @ 18005c698
+   string @ 18005e2c0
+   string @ 180073445
+   string @ 180073664
+   string @ 180074591
+   string @ 1800752cc
+   string @ 1800752fc
+   string @ 180075314
+   string @ 180075350
+   string @ 1800764f1
+   string @ 180076552
+   string @ 180076583
+   string @ 180076823
+   string @ 18007b3b8
+   string @ 18007b3f6
+   string @ 18007b430
+   string @ 180085aba
+   string @ 180089785
+   string @ 18008983e
+   string @ 1800898ad
+   string @ 1800898f7
+   string @ 18008fbbe
+   string @ 180090b41
+   string @ 180090bdd
+   string @ 180090d5c
+   string @ 180096524
+   string @ 1800965e4
+   string @ 18009662e
+   string @ 18009666f
+   string @ 18009671c
+   string @ 1800967d5
+   function 18002c440  FUN_18002c440  undefined * FUN_18002c440(void)
+   function 180047820  FUN_180047820  undefined FUN_180047820(Grid * param_1, GAObject * param_2)
+   function 180047b80  FUN_180047b80  undefined FUN_180047b80(StaticGrid * param_1, GAObject * param_2, longlong * param_3)
+   function 180044130  FUN_180044130  undefined1 FUN_180044130(GADict * param_1, longlong param_2, longlong * param_3)
+   function 180041120  FUN_180041120  undefined8 * FUN_180041120(MarkReader * param_1, undefined8 * param_2)
+   function 1800445c0  FUN_1800445c0  undefined8 FUN_1800445c0(GADict * param_1, longlong param_2, undefined8 * param_3, longlong * param_4)
+
+TOKEN: Width
+   string @ 18005c57c
+   string @ 18005c5bb
+   string @ 18005c68d
+   function 18002c440  FUN_18002c440  undefined * FUN_18002c440(void)
+
+TOKEN: Height
+   string @ 18005c584
+   string @ 18005c5a6
+   string @ 18005c69d
+   function 18002c440  FUN_18002c440  undefined * FUN_18002c440(void)
+
+TOKEN: Grids
+   string @ 18005c508
+   string @ 18005c552
+   string @ 18007fa6b
+   function 18002c060  FUN_18002c060  Category * FUN_18002c060(Category * param_1)
+

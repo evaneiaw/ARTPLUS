@@ -1,0 +1,16 @@
+program: LayoutParameters.dll
+executable path: /C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/LayoutParameters.dll
+image base: 180000000
+
+TOKEN: 0x180001000
+   string @ 180001000
+   function 180001000  GridParameters  undefined GridParameters(GridParameters * this)
+
+TOKEN: 0x1800024b0
+   string @ 1800024b0
+   function 1800024b0  FromXml  int FromXml(GridParameters * this, basic_string<char,std::char_traits<char>,std::allocator<char>_> param_1)
+
+TOKEN: 0x180002310
+   string @ 180002310
+   function 180002310  FromFile  int FromFile(GridParameters * this, char * param_1)
+

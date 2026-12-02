@@ -1,0 +1,56 @@
+﻿EXE=H:\Desktop\ArtPlus\src\build\pdf_roundtrip_test.exe
+********* Start testing of TestPdfRoundTrip *********
+Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 13.1.0), windows 11
+PASS   : TestPdfRoundTrip::initTestCase()
+PASS   : TestPdfRoundTrip::testImportVector()
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testImportImages() Broken filename passed to function
+PASS   : TestPdfRoundTrip::testImportImages()
+PASS   : TestPdfRoundTrip::testImportMultiPage()
+PASS   : TestPdfRoundTrip::testClipMaskRoundTrip()
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+QWARN  : TestPdfRoundTrip::testExportEmbedsImageXObjects() Broken filename passed to function
+PASS   : TestPdfRoundTrip::testExportEmbedsImageXObjects()
+PASS   : TestPdfRoundTrip::testFormTransformBounds()
+PASS   : TestPdfRoundTrip::testExportAndReimport()
+PASS   : TestPdfRoundTrip::testExportModifiedPdf()
+PASS   : TestPdfRoundTrip::testF005OpenErrorSymbolicMessages()
+PASS   : TestPdfRoundTrip::testF005NoHandlerForUnmappedMimes()
+PASS   : TestPdfRoundTrip::testF005MissingFileIsFileNotFound()
+PASS   : TestPdfRoundTrip::testF005DuplicateHandlerRegistrationIsIgnored()
+PASS   : TestPdfRoundTrip::testF005PdfHandlerRejectsZeroPages()
+PASS   : TestPdfRoundTrip::testF005EncryptedMarkerMapsToWrongPasswordMessage()
+PASS   : TestPdfRoundTrip::testF005OpenTitleDerivedFromFileName()
+PASS   : TestPdfRoundTrip::testF005UiSingleOpenCommandStaticGuard()
+PASS   : TestPdfRoundTrip::cleanupTestCase()
+Totals: 18 passed, 0 failed, 0 skipped, 0 blacklisted, 80ms
+********* Finished testing of TestPdfRoundTrip *********
+EXIT=0

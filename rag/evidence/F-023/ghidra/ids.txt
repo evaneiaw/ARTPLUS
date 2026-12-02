@@ -1,0 +1,13 @@
+GHIDRA-DocumentPlacedArt-0x18000F390
+GHIDRA-DocumentPlacedArt-0x180004E50
+GHIDRA-DocumentPlacedArt-0x18000E280
+GHIDRA-DocumentPlacedArt-0x18000E390
+GHIDRA-DocumentPlacedArt-0x180008090
+GHIDRA-DocumentPlacedArt-0x180007CD0
+GHIDRA-DocumentPlacedArt-0x1800077E0
+GHIDRA-DocumentPlacedArt-0x180008100
+GHIDRA-DocumentPlacedArt-0x180008140
+GHIDRA-DocumentPlacedArt-0x1800081E0
+GHIDRA-DocumentPlacedArt-0x18000D820
+GHIDRA-DocumentPlacedArt-0x1800128D0
+GHIDRA-DocumentPlacedArt-0x18000D1D0

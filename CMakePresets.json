@@ -1,0 +1,54 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "mingw-msvcrt",
+            "displayName": "MinGW GCC 13.1.0 + MSVCRT (Qt 6.8.3 mingw_64)",
+            "description": "Usa o kit oficial C:/Qt/Tools/mingw1310_64, compatível com o Qt 6.8.3 mingw_64. Compilador e make são fixados para evitar mistura de toolchains/CRTs.",
+            "binaryDir": "${sourceDir}/src/build",
+            "generator": "MinGW Makefiles",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_PREFIX_PATH": "C:/Qt/6.8.3/mingw_64",
+                "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+                "CMAKE_MAKE_PROGRAM": "C:/Qt/Tools/mingw1310_64/bin/mingw32-make.exe",
+                "CMAKE_RC_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/windres.exe"
+            }
+        },
+        {
+            "name": "mingw-msvcrt-dynamic",
+            "displayName": "MinGW GCC 13.1.0 + MSVCRT (Qt 6.8.3 mingw_64, compatibilidade)",
+            "description": "Alias compatível: fixa o kit oficial Qt 6.8.3 GCC 13.1.0/MSVCRT; variáveis externas não podem substituir compiler ou make.",
+            "binaryDir": "${sourceDir}/src/build",
+            "generator": "MinGW Makefiles",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_PREFIX_PATH": "C:/Qt/6.8.3/mingw_64",
+                "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+                "CMAKE_MAKE_PROGRAM": "C:/Qt/Tools/mingw1310_64/bin/mingw32-make.exe",
+                "CMAKE_RC_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/windres.exe"
+            },
+            "environment": {
+                "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/g++.exe"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "release-mingw",
+            "configurePreset": "mingw-msvcrt",
+            "configuration": "Release"
+        }
+    ],
+    "testPresets": [
+        {
+            "name": "unit-tests",
+            "configurePreset": "mingw-msvcrt",
+            "configuration": "Release",
+            "output": {
+                "outputOnFailure": true,
+                "verbosity": "verbose"
+            }
+        }
+    ]
+}

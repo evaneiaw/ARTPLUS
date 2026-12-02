@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-28T11:31:49-03:00",
+  "feature": "F-002",
+  "test_name": "MarkSetProcessor",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir build_fresh --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-002.xml --output-on-failure -R ^MarkSetProcessor$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-002.xml",
+  "xml_sha256": "2D33A56A4A6CFEFA99384EAEEFE94E697082E74EFC628B87315B033627E772EA",
+  "log_path": "docs/testing/gates/logs/test-F-002-20261128-113149-185.log",
+  "tests": [
+    {
+      "name": "MarkSetProcessor",
+      "status": "passed",
+      "time": 0.583
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

@@ -1,0 +1,104 @@
+program: LayoutParameters.dll
+executable path: /C:/Esko/bg_prog_artpro+_v240/ArtPro+.app/Contents/Windows/LayoutParameters.dll
+image base: 180000000
+
+TOKEN: 0x1800010c0
+   string @ 1800010c0
+   function 1800010c0  GetActualCellSizeX  double GetActualCellSizeX(GridParameters * this)
+
+TOKEN: 0x1800010f0
+   string @ 1800010f0
+   function 1800010f0  GetActualCellSizeY  double GetActualCellSizeY(GridParameters * this)
+
+TOKEN: 0x180001120
+   string @ 180001120
+   function 180001120  GetBleed  double GetBleed(GridParameters * this)
+
+TOKEN: 0x180001130
+   string @ 180001130
+   function 180001130  GetCellGapX  double GetCellGapX(GridParameters * this)
+
+TOKEN: 0x180001140
+   string @ 180001140
+   function 180001140  GetCellGapY  double GetCellGapY(GridParameters * this)
+
+TOKEN: 0x180001150
+   string @ 180001150
+   function 180001150  GetCellNumbersX  int GetCellNumbersX(GridParameters * this)
+
+TOKEN: 0x180001160
+   string @ 180001160
+   function 180001160  GetCellNumbersY  int GetCellNumbersY(GridParameters * this)
+
+TOKEN: 0x180001170
+   string @ 180001170
+   function 180001170  GetCellRotation  Rotation GetCellRotation(GridParameters * this)
+
+TOKEN: 0x180001180
+   string @ 180001180
+   function 180001180  GetCellSizeX  double GetCellSizeX(GridParameters * this)
+
+TOKEN: 0x180001190
+   string @ 180001190
+   function 180001190  GetCellSizeY  double GetCellSizeY(GridParameters * this)
+
+TOKEN: 0x1800011a0
+   string @ 1800011a0
+   function 1800011a0  GetClipOverlaps  bool GetClipOverlaps(GridParameters * this)
+
+TOKEN: 0x1800011b0
+   string @ 1800011b0
+   function 1800011b0  GetContinuousPrintingDirection  ContinuousPrintingDirection GetContinuousPrintingDirection(GridParameters * this)
+
+TOKEN: 0x1800011c0
+   string @ 1800011c0
+   function 1800011c0  GetFirstFillingSequence  FillingSequence GetFirstFillingSequence(GridParameters * this)
+
+TOKEN: 0x1800011d0
+   string @ 1800011d0
+   function 1800011d0  GetGridSizeX  double GetGridSizeX(GridParameters * this)
+
+TOKEN: 0x180001220
+   string @ 180001220
+   function 180001220  GetGridSizeY  double GetGridSizeY(GridParameters * this)
+
+TOKEN: 0x180001270
+   string @ 180001270
+   function 180001270  GetHeadTurn  HeadTurn GetHeadTurn(GridParameters * this)
+
+TOKEN: 0x180001280
+   string @ 180001280
+   function 180001280  GetOverlapDistance  double GetOverlapDistance(GridParameters * this)
+
+TOKEN: 0x180001290
+   string @ 180001290
+   function 180001290  GetRollover  RolloverType GetRollover(GridParameters * this)
+
+TOKEN: 0x1800012a0
+   string @ 1800012a0
+   function 1800012a0  GetSecondFillingSequence  FillingSequence GetSecondFillingSequence(GridParameters * this)
+
+TOKEN: 0x1800012b0
+   string @ 1800012b0
+   function 1800012b0  GetStagger  Stagger GetStagger(GridParameters * this)
+
+TOKEN: 0x1800012c0
+   string @ 1800012c0
+   function 1800012c0  GetStaggerOffset  double GetStaggerOffset(GridParameters * this)
+
+TOKEN: 0x1800012d0
+   string @ 1800012d0
+   function 1800012d0  GetStaggerPartialLabels  bool GetStaggerPartialLabels(GridParameters * this)
+
+TOKEN: 0x1800012e0
+   string @ 1800012e0
+   function 1800012e0  GetStaggerRepeat  int GetStaggerRepeat(GridParameters * this)
+
+TOKEN: 0x1800012f0
+   string @ 1800012f0
+   function 1800012f0  GetVersion  int GetVersion(GridParameters * this)
+
+TOKEN: 0x180002f20
+   string @ 180002f20
+   function 180002f20  FUN_180002f20  undefined FUN_180002f20(AbstractDOMParser * param_1, GridParameters * param_2)
+

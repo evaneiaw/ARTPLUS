@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-29T15:48:19-03:00",
+  "feature": "F-001",
+  "test_name": "CutMarkTests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir build_audit --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-001.xml --output-on-failure -R ^CutMarkTests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-001.xml",
+  "xml_sha256": "C4767311964EEADBA18B9934057E166AB92AD8EB88DE0F9A648668595A884EE2",
+  "log_path": "docs/testing/gates/logs/test-F-001-20261129-154819-116.log",
+  "tests": [
+    {
+      "name": "CutMarkTests",
+      "status": "passed",
+      "time": 0.125
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

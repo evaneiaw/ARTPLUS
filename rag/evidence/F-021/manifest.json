@@ -1,0 +1,34 @@
+{
+  "id": "F-021",
+  "modulo": "DocumentWarp.dll",
+  "versao_ref": "24.03.10017",
+  "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentWarp.dll",
+  "sha256": "8E52E6C0413BEE7FC213ADACA42CA8ACC0ED6F7E7DCACB5ED47B2872E657C5C3",
+  "tamanho_bytes": 950192,
+  "estatico": [
+    "GHIDRA-DocumentWarp-0x18006D960",
+    "GHIDRA-DocumentWarp-0x18006C780",
+    "GHIDRA-DocumentWarp-0x18006F1E0",
+    "GHIDRA-DocumentWarp-0x1800657D0",
+    "GHIDRA-DocumentWarp-0x180029B70",
+    "GHIDRA-DocumentWarp-0x18005EAD0",
+    "GHIDRA-DocumentWarp-0x180028960",
+    "GHIDRA-DocumentWarp-0x18003A8F0",
+    "GHIDRA-DocumentWarp-0x1800219A0",
+    "GHIDRA-DocumentWarp-0x180029A20",
+    "GHIDRA-DocumentWarp-0x180029A40",
+    "GHIDRA-DocumentWarp-0x18006B1F0",
+    "GHIDRA-DocumentWarp-0x180038C50",
+    "GHIDRA-DocumentWarp-0x18000B1E0",
+    "GHIDRA-DocumentWarp-0x180062450",
+    "GHIDRA-DocumentWarp-0x18005F620",
+    "GHIDRA-DocumentWarp-0x180064A90",
+    "GHIDRA-DocumentWarp-0x180054AA0",
+    "GHIDRA-DocumentWarp-0x180054DB0",
+    "GHIDRA-DocumentWarp-0x18007A3A0"
+  ],
+  "comportamental": [
+    "CAP-20261201-09"
+  ],
+  "bloqueios": []
+}

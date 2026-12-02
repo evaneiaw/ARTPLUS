@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>artplus::RecolorDialog</class>
+ <widget class="QDialog" name="RecolorDialog">
+  <property name="geometry">
+   <rect>
+    <x>300</x>
+    <y>200</y>
+    <width>500</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Recolor Object</string>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item>
+    <widget class="QComboBox" name="colorTypeCombo"/>
+    <item>
+     <property name="column" rowspan="2">
+      <column>0</column>
+      <column>1</column>
+     </column>
+    </property>
+    <item>
+     <property name="label">
+      <string>Color Type:</string>
+     </property>
+    </item>
+   </item>
+   <item>
+    <widget class="QComboBox" name="categoryCombo"/>
+    <item>
+     <property name="column" rowspan="2">
+      <column>0</column>
+      <column>1</column>
+     </column>
+    </property>
+    <item>
+     <property name="label">
+      <string>Category:</string>
+     </property>
+    </item>
+   </item>
+   <item>
+    <widget class="QComboBox" name="iccProfileCombo"/>
+    <item>
+     <property name="column" rowspan="2">
+      <column>0</column>
+      <column>1</column>
+     </column>
+    </property>
+    <item>
+     <property name="label">
+      <string>ICC Profile:</string>
+     </property>
+    </item>
+   </item>
+   <item>
+    <widget class="QCheckBox" name="bpcCheckbox"/>
+    <item>
+     <property name="column" rowspan="2">
+      <column>0</column>
+      <column>1</column>
+     </column>
+    </property>
+    <item>
+     <property name="label">
+      <string>Black Point Compensation:</string>
+     </property>
+    </item>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="customColorEdit"/>
+    <item>
+     <property name="column" rowspan="2">
+      <column>0</column>
+      <column>1</column>
+     </column>
+    </property>
+    <item>
+     <property name="label">
+      <string>Custom Color:</string>
+     </property>
+    </item>
+   </item>
+   <item>
+    <widget class="QColorDialog" name="colorDialog"/>
+    <item>
+     <property name="column" rowspan="2">
+      <column>0</column>
+      <column>1</column>
+     </column>
+    </property>
+    <item>
+     <property name="label">
+      <string>Color:</string>
+     </property>
+    </item>
+   </item>
+  </layout>
+  <resources>
+   <include resource="recolor_dialog.qrc"/>
+  </resources>
+  <connections/>
+ </widget>
+ <resources>
+  <file resource="recolor_dialog.qrc"/>
+ </resources>
+ <pollfish/>
+</ui>
+</ui>
+</file>
+</tool_call>

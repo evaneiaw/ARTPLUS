@@ -1,0 +1,29 @@
+# F-020 DocumentDimensions.dll - alvos de decompilacao (v24.03.10017)
+0x18000a290	DocumentDimensions::Box::Box(clone)	media
+0x18000a390	DocumentDimensions::Box::Box(PrivateKey; BoxProperties)	alta
+0x18000a6d0	DocumentDimensions::Box::Factory::Factory(Document; BoxProperties)	alta
+0x18000a820	DocumentDimensions::Box::~Box	media
+0x18000adb0	DocumentDimensions::Box::Accept	media
+0x18000af10	DocumentDimensions::Box::Factory::AddDimensionArrow	alta
+0x18000b0d0	DocumentDimensions::Box::Factory::AddGridLine	alta
+0x18000b360	DocumentDimensions::Box::Clone	media
+0x18000b3b0	DocumentDimensions::Box::GetBoxProperties	alta
+0x18000b3c0	DocumentDimensions::Box::Factory::GetDistanceString	alta
+0x18000b630	DocumentDimensions::Box::Factory::GetResult	alta
+0x18000d340	DocumentDimensions::Box::Factory::SetArrowHead	alta
+0x18000d370	DocumentDimensions::Box::Factory::SetBoxOrigin	alta
+0x18000d390	DocumentDimensions::Box::Factory::SetColumnWidths	alta
+0x18000d3d0	DocumentDimensions::Box::Factory::SetDimension	alta
+0x18000d4f0	DocumentDimensions::Box::Factory::SetFontSize	alta
+0x18000d540	DocumentDimensions::Box::Factory::SetPrecision	alta
+0x18000d560	DocumentDimensions::Box::Factory::SetRepresentationRectangle	alta
+0x18000d5b0	DocumentDimensions::Box::Factory::SetRowHeights	alta
+0x18000d5f0	DocumentDimensions::Box::Factory::SetSeparationName	alta
+0x18000d640	DocumentDimensions::Box::Factory::SetUnit	alta
+0x18000d930	DocumentDimensions::DimensionsModule::DimensionsModule	media
+0x18000db60	DocumentDimensions::DimensionsModule::Create	alta
+0x18000dbd0	DocumentDimensions::DimensionsModule::GetName	alta
+0x180011840	FUN_180011840(dimension.bounds reader)	media
+0x180012620	FUN_180012620(arrowhead validator)	media
+0x180015460	FUN_180015460(Dimensions and text group)	media
+0x180016bf0	FUN_180016bf0(id:dimension.bounds writer)	media

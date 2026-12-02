@@ -1,0 +1,393 @@
+﻿# LayoutEngine.dll - strings com offset de arquivo (strings64 -o -n 5)
+# binario: C:\Esko\bg_prog_artpro+_v240\ArtPro+.app\Contents\Windows\LayoutEngine.dll
+# sha256: 7BB0ACD6CFE3AC669CBCCD4B99A634687F0B660608A244070FEEED15016497A5
+# filtro (case-insensitive): Step|Repeat|Grid|Copies|Spacing|Offset|Angle|Margin|Bleed|Preview|Trap|Stagger|HeadTurn|Head Turn|Rotation|Cell|Sheet|Layout|Gap
+# total de linhas do dump completo: 2764; linhas filtradas: 386
+# formato: <offset_decimal_no_arquivo>:<string>
+
+402304:void __cdecl LayoutEngine::BleedGenerator::Bleed(void)
+402360:bleedgenerator.layoutengine
+403016:globalengine.layoutengine
+403124:Sheet 
+403296:Generating a layout...
+403608:Cost of solution with added sheets: 
+403648:added sheets
+403664:Cost of solution with combined sheets: 
+403704:combined sheets
+403720:Cost of solution with filled sheets: 
+403760:filled sheets
+403776:Cost of solution with partial weight filled sheets: 
+403832:partially filled sheets
+403856:Cost of solution with fiddled sheets: 
+403896:fiddled sheets
+404088:cost.globalengine.layoutengine
+404161:Layouts: 
+404368:Solution before filling any sheet: 
+404424:Solution with sheet 
+404480: times to sheet 
+404520: to sheets.
+404576:Converted sheet 
+404600:calculatesheetcounts.globalengine.layoutengine
+405168:No rotation
+405184:90 degree rotation
+405208:GuillotineSheetGenerator.LayoutEngine
+405248:Creating a GuillotineSheetGenerator with the following options:
+405312:Sheet size: 
+405536:class std::vector<class LayoutEngine::PlacedPath,class std::allocator<class LayoutEngine::PlacedPath> > __cdecl LayoutEngine::ManualLayoutEngine::GenerateBleedLayout(const class std::vector<class LayoutEngine::PlacedPath,class std::allocator<class LayoutEngine::PlacedPath> > &,const class std::vector<double,class std::allocator<double> > &)
+405968:NestingSheetGenerator.LayoutEngine
+406048:Converted to IntermediateSheet: 
+406088:180 rotation
+406104:Any rotation
+406168:Creating a NestingSheetGenerator with the following options:
+406248:Rotation: 
+406288:Destructing the NestingSheetGenerator:
+406480:class LayoutEngine::IntermediateSheet __cdecl LayoutEngine::NestingSheetGenerator::GenerateSheetLeftovers(const class std::vector<class LayoutEngine::OrderedStation,class std::allocator<class LayoutEngine::OrderedStation> > &,class std::vector<class LayoutEngine::OrderedStation,class std::allocator<class LayoutEngine::OrderedStation> > &)
+406880:class LayoutEngine::IntermediateSheet __cdecl LayoutEngine::NestingSheetGenerator::GenerateSheetFilling(const class std::vector<class LayoutEngine::OrderedStation,class std::allocator<class LayoutEngine::OrderedStation> > &,const class std::vector<class LayoutEngine::OrderedStation,class std::allocator<class LayoutEngine::OrderedStation> > &)
+407328:class LayoutEngine::IntermediateSheet __cdecl LayoutEngine::NestingSheetGenerator::ClassicFillSheet(const class std::vector<class LayoutEngine::OrderedStation,class std::allocator<class LayoutEngine::OrderedStation> > &)
+407568:class LayoutEngine::IntermediateSheet __cdecl LayoutEngine::NestingSheetGenerator::ClassicMinimalLayouts(const class std::vector<class LayoutEngine::OrderedStation,class std::allocator<class LayoutEngine::OrderedStation> > &)
+408016:class LayoutEngine::IntermediateSheet __cdecl LayoutEngine::NestingSheetGenerator::GenerateSheetWeighed(const class std::vector<class LayoutEngine::OrderedStation,class std::allocator<class LayoutEngine::OrderedStation> > &,const class std::map<__int64,double,struct std::less<__int64>,class std::allocator<struct std::pair<__int64 const ,double> > > &)
+408512:class std::vector<class LayoutEngine::IntermediateSheet,class std::allocator<class LayoutEngine::IntermediateSheet> > __cdecl LayoutEngine::NestingSheetGenerator::GeneratePartiallyFilledSheets(const class std::vector<class LayoutEngine::OrderedStation,class std::allocator<class LayoutEngine::OrderedStation> > &)
+409320:solver.layoutengine
+409552:RECTANGLE optimization : Will stop at %d objects. 
+409608:AllowExtendedAngles
+409632:best angle = %d
+409648:only RECTANGLE optimization: increased resolution 
+410288:Failed to place 2 copies
+410320:Failed to place clustered copies
+410528:Searching possibilities for position = %d, symmetric = %d, rotations = %d, heuristic = %d
+461216:LayoutEngine.dll
+461233:??0GlobalEngine@LayoutEngine@@QEAA@PEAVSheetGenerator@1@_NNNNN@Z
+461298:??0GridLayout@LayoutEngine@@QEAA@$$QEAV01@@Z
+461343:??0GridLayout@LayoutEngine@@QEAA@AEBV01@@Z
+461386:??0GridLayout@LayoutEngine@@QEAA@XZ
+461422:??0GridStation@LayoutEngine@@QEAA@AEBV01@@Z
+461466:??0GridStation@LayoutEngine@@QEAA@XZ
+461503:??0GridStation@LayoutEngine@@QEAA@_J@Z
+461542:??0GridStationLayout@LayoutEngine@@QEAA@AEBV01@@Z
+461592:??0GridStationLayout@LayoutEngine@@QEAA@XZ
+461635:??0GridStationLayout@LayoutEngine@@QEAA@_JHHHVMatrix@1@VVectorPath@1@2@Z
+461708:??0GuillotineSheetGenerator@LayoutEngine@@QEAA@$$QEAV01@@Z
+461767:??0GuillotineSheetGenerator@LayoutEngine@@QEAA@AEBV01@@Z
+461824:??0GuillotineSheetGenerator@LayoutEngine@@QEAA@NNW4Type@FirstCut@1@W42Strips@1@NNW42Rotation@1@@Z
+461922:??0IntermediateSheet@LayoutEngine@@QEAA@$$QEAV01@@Z
+461974:??0IntermediateSheet@LayoutEngine@@QEAA@AEBV01@@Z
+462024:??0IntermediateSheet@LayoutEngine@@QEAA@NN@Z
+462069:??0LayoutEngine@0@QEAA@AEBV00@@Z
+462102:??0LayoutEngine@0@QEAA@AEBVGridParameters@LayoutParameters@@AEBV?$vector@VRunlistItem@LayoutEngine@@V?$allocator@VRunlistItem@LayoutEngine@@@std@@@std@@@Z
+462257:??0ManualLayoutEngine@LayoutEngine@@QEAA@$$QEAV01@@Z
+462310:??0ManualLayoutEngine@LayoutEngine@@QEAA@AEBV01@@Z
+462361:??0ManualLayoutEngine@LayoutEngine@@QEAA@XZ
+462405:??0Matrix@LayoutEngine@@QEAA@NNNNNN@Z
+462443:??0NestingSheetGenerator@LayoutEngine@@QEAA@AEBV01@@Z
+462497:??0NestingSheetGenerator@LayoutEngine@@QEAA@NNNW4Type@Rotation@1@W42FillingDirection@1@@Z
+462587:??0OrderedStation@LayoutEngine@@QEAA@AEBV01@@Z
+462634:??0OrderedStation@LayoutEngine@@QEAA@_JAEBVRectangle@1@_K2@Z
+462695:??0OrderedStation@LayoutEngine@@QEAA@_JAEBVRectangle@1@_K2_N@Z
+462758:??0OrderedStation@LayoutEngine@@QEAA@_JAEBVVectorPath@1@_K2@Z
+462820:??0OrderedStation@LayoutEngine@@QEAA@_JAEBVVectorPath@1@_K2_N@Z
+462884:??0OutputSheet@LayoutEngine@@QEAA@AEBV01@@Z
+462928:??0OutputSheet@LayoutEngine@@QEAA@NN@Z
+462967:??0OutputStation@LayoutEngine@@QEAA@_JAEBVMatrix@1@AEBVRectangle@1@@Z
+463037:??0PathPoint@LayoutEngine@@QEAA@NNW4PathPointType@01@@Z
+463093:??0PlacedPath@LayoutEngine@@QEAA@AEBV01@@Z
+463136:??0PlacedPath@LayoutEngine@@QEAA@_JAEBVVectorPath@1@@Z
+463191:??0Rectangle@LayoutEngine@@QEAA@NNNN@Z
+463230:??0RunlistItem@LayoutEngine@@QEAA@_JH@Z
+463270:??0SeamlessRepetitionOptions@LayoutEngine@@QEAA@$$QEAU01@@Z
+463330:??0SeamlessRepetitionOptions@LayoutEngine@@QEAA@AEBU01@@Z
+463388:??0SeamlessRepetitionOptions@LayoutEngine@@QEAA@XZ
+463439:??0SheetGenerator@LayoutEngine@@QEAA@AEBV01@@Z
+463486:??0SheetGenerator@LayoutEngine@@QEAA@XZ
+463526:??0VectorPath@LayoutEngine@@QEAA@AEBV01@@Z
+463569:??0VectorPath@LayoutEngine@@QEAA@XZ
+463605:??1GlobalEngine@LayoutEngine@@QEAA@XZ
+463643:??1GridLayout@LayoutEngine@@QEAA@XZ
+463679:??1GridStation@LayoutEngine@@QEAA@XZ
+463716:??1GridStationLayout@LayoutEngine@@QEAA@XZ
+463759:??1GuillotineSheetGenerator@LayoutEngine@@UEAA@XZ
+463809:??1IntermediateSheet@LayoutEngine@@QEAA@XZ
+463852:??1LayoutEngine@0@QEAA@XZ
+463878:??1ManualLayoutEngine@LayoutEngine@@QEAA@XZ
+463922:??1NestingSheetGenerator@LayoutEngine@@UEAA@XZ
+463969:??1OrderedStation@LayoutEngine@@QEAA@XZ
+464009:??1OutputSheet@LayoutEngine@@QEAA@XZ
+464046:??1OutputStation@LayoutEngine@@QEAA@XZ
+464085:??1PathPoint@LayoutEngine@@QEAA@XZ
+464120:??1PlacedPath@LayoutEngine@@QEAA@XZ
+464156:??1RunlistItem@LayoutEngine@@QEAA@XZ
+464193:??1SeamlessRepetitionOptions@LayoutEngine@@QEAA@XZ
+464244:??1SheetGenerator@LayoutEngine@@UEAA@XZ
+464284:??1VectorPath@LayoutEngine@@QEAA@XZ
+464320:??4GridLayout@LayoutEngine@@QEAAAEAV01@$$QEAV01@@Z
+464371:??4GridLayout@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+464420:??4GridStation@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+464470:??4GridStationLayout@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+464526:??4IntermediateSheet@LayoutEngine@@QEAAAEAV01@$$QEAV01@@Z
+464584:??4IntermediateSheet@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+464640:??4LayoutEngine@0@QEAAAEAV00@AEBV00@@Z
+464679:??4ManualLayoutEngine@LayoutEngine@@QEAAAEAV01@$$QEAV01@@Z
+464738:??4ManualLayoutEngine@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+464795:??4Matrix@LayoutEngine@@QEAAAEAV01@$$QEAV01@@Z
+464842:??4Matrix@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+464887:??4OrderedStation@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+464940:??4OutputSheet@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+464990:??4OutputStation@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+465042:??4PathPoint@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+465090:??4PlacedPath@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+465139:??4Rectangle@LayoutEngine@@QEAAAEAV01@$$QEAV01@@Z
+465189:??4Rectangle@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+465237:??4RunlistItem@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+465287:??4SeamlessRepetitionOptions@LayoutEngine@@QEAAAEAU01@$$QEAU01@@Z
+465353:??4SeamlessRepetitionOptions@LayoutEngine@@QEAAAEAU01@AEBU01@@Z
+465417:??4SheetGenerator@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+465470:??4VectorPath@LayoutEngine@@QEAAAEAV01@AEBV01@@Z
+465519:??8LayoutEngine@@YA_NAEBVMatrix@0@0@Z
+465557:??8LayoutEngine@@YA_NAEBVOutputSheet@0@0@Z
+465600:??8LayoutEngine@@YA_NAEBVOutputStation@0@0@Z
+465645:??8LayoutEngine@@YA_NAEBVPathPoint@0@0@Z
+465686:??8LayoutEngine@@YA_NAEBVRectangle@0@0@Z
+465727:??8LayoutEngine@@YA_NAEBVVectorPath@0@0@Z
+465769:??9LayoutEngine@@YA_NAEBVMatrix@0@0@Z
+465807:??9LayoutEngine@@YA_NAEBVOutputSheet@0@0@Z
+465850:??9LayoutEngine@@YA_NAEBVOutputStation@0@0@Z
+465895:??9LayoutEngine@@YA_NAEBVPathPoint@0@0@Z
+465936:??9LayoutEngine@@YA_NAEBVRectangle@0@0@Z
+465977:??9LayoutEngine@@YA_NAEBVVectorPath@0@0@Z
+466019:??DLayoutEngine@@YA?AVMatrix@0@AEBV10@0@Z
+466061:??DLayoutEngine@@YA?AVPathPoint@0@AEBVMatrix@0@AEBV10@@Z
+466118:??DLayoutEngine@@YA?AVVectorPath@0@AEBVMatrix@0@AEBV10@@Z
+466176:??_7GuillotineSheetGenerator@LayoutEngine@@6B@
+466223:??_7NestingSheetGenerator@LayoutEngine@@6B@
+466267:??_7SheetGenerator@LayoutEngine@@6B@
+466304:??_FMatrix@LayoutEngine@@QEAAXXZ
+466337:??_FPathPoint@LayoutEngine@@QEAAXXZ
+466373:??_FRectangle@LayoutEngine@@QEAAXXZ
+466409:??_FRunlistItem@LayoutEngine@@QEAAXXZ
+466447:?AddRemainingOptionalStationsToNester@NestingSheetGenerator@LayoutEngine@@AEAAXPEAVNesting@3@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@AEAV?$map@_JPEAXU?$less@_J@std@@V?$allocator@U?$pair@$$CB_JPEAX@std@@@2@@5@@Z
+466716:?AddRemainingStationsToNester@NestingSheetGenerator@LayoutEngine@@AEAAXPEAVNesting@3@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@AEAV?$map@_JPEAXU?$less@_J@std@@V?$allocator@U?$pair@$$CB_JPEAX@std@@@2@@5@@Z
+466977:?AddStationsToNester@NestingSheetGenerator@LayoutEngine@@AEAA?AV?$map@_JPEAXU?$less@_J@std@@V?$allocator@U?$pair@$$CB_JPEAX@std@@@2@@std@@PEAVNesting@5@AEBV?$map@_J_KU?$less@_J@std@@V?$allocator@U?$pair@$$CB_J_K@std@@@2@@4@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@4@@Z
+467298:?AddStationsToNester@NestingSheetGenerator@LayoutEngine@@AEAA?AV?$map@_JPEAXU?$less@_J@std@@V?$allocator@U?$pair@$$CB_JPEAX@std@@@2@@std@@PEAVNesting@5@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@4@@Z
+467548:?ApplyBleedOnGridLayout@LayoutEngine@1@AEAA_NXZ
+467596:?ApplyHeadTurnOnGridLayout@LayoutEngine@1@AEAA_NXZ
+467647:?ApplyPartialLabelStaggerOrContinuousPrintingOnGridLayout@LayoutEngine@1@AEAA_NXZ
+467729:?ApplyStaggerOnGridLayout@LayoutEngine@1@AEAA_NXZ
+467779:?CenterStations@LayoutEngine@@YA?AVOutputSheet@1@AEBV21@W4Type@Center@1@@Z
+467854:?ClassicFillSheet@NestingSheetGenerator@LayoutEngine@@AEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@@Z
+468036:?ClassicMinimalLayouts@NestingSheetGenerator@LayoutEngine@@AEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@@Z
+468223:?CreateObject@NestingSheetGenerator@LayoutEngine@@AEAAPEAXPEAVNesting@3@AEBVOrderedStation@2@_K_N@Z
+468323:?CreatePartialGridStation@LayoutEngine@1@AEAA_NHH_N@Z
+468377:?CutBin@GuillotineSheetGenerator@LayoutEngine@@AEBA?AV?$vector@VBin@LayoutEngine@@V?$allocator@VBin@LayoutEngine@@@std@@@std@@AEBVBin@2@AEBVOutputStation@2@@Z
+468536:?FetchGridStationLayoutList@LayoutEngine@1@AEAA_NAEAV?$vector@VGridStationLayout@LayoutEngine@@V?$allocator@VGridStationLayout@LayoutEngine@@@std@@@std@@@Z
+468692:?GenerateBleedLayout@ManualLayoutEngine@LayoutEngine@@QEAA?AV?$vector@VPlacedPath@LayoutEngine@@V?$allocator@VPlacedPath@LayoutEngine@@@std@@@std@@AEBV34@AEBV?$vector@NV?$allocator@N@std@@@4@@Z
+468886:?GenerateClassicSolution@GuillotineSheetGenerator@LayoutEngine@@UEAA?AV?$vector@VIntermediateSheet@LayoutEngine@@V?$allocator@VIntermediateSheet@LayoutEngine@@@std@@@std@@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@4@_N@Z
+469157:?GenerateClassicSolution@NestingSheetGenerator@LayoutEngine@@UEAA?AV?$vector@VIntermediateSheet@LayoutEngine@@V?$allocator@VIntermediateSheet@LayoutEngine@@@std@@@std@@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@4@_N@Z
+469425:?GenerateLayout@GlobalEngine@LayoutEngine@@QEBA?AV?$vector@VOutputSheet@LayoutEngine@@V?$allocator@VOutputSheet@LayoutEngine@@@std@@@std@@XZ
+469566:?GeneratePartiallyFilledSheets@GuillotineSheetGenerator@LayoutEngine@@UEAA?AV?$vector@VIntermediateSheet@LayoutEngine@@V?$allocator@VIntermediateSheet@LayoutEngine@@@std@@@std@@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@4@@Z
+469841:?GeneratePartiallyFilledSheets@NestingSheetGenerator@LayoutEngine@@UEAA?AV?$vector@VIntermediateSheet@LayoutEngine@@V?$allocator@VIntermediateSheet@LayoutEngine@@@std@@@std@@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@4@@Z
+470113:?GeneratePartiallyFilledSheetsOneByOne@GuillotineSheetGenerator@LayoutEngine@@AEAA?AV?$vector@VIntermediateSheet@LayoutEngine@@V?$allocator@VIntermediateSheet@LayoutEngine@@@std@@@std@@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@4@@Z
+470396:?GeneratePartiallyFilledSheetsOptimized@GuillotineSheetGenerator@LayoutEngine@@AEAA?AV?$vector@VIntermediateSheet@LayoutEngine@@V?$allocator@VIntermediateSheet@LayoutEngine@@@std@@@std@@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@4@@Z
+470680:?GenerateSheetFilling@GuillotineSheetGenerator@LayoutEngine@@UEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@0@Z
+470870:?GenerateSheetFilling@NestingSheetGenerator@LayoutEngine@@UEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@0@Z
+471057:?GenerateSheetLeftovers@GuillotineSheetGenerator@LayoutEngine@@AEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@AEAV45@W4ReducedFirstCut@12@@Z
+471276:?GenerateSheetLeftovers@GuillotineSheetGenerator@LayoutEngine@@UEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@AEAV45@@Z
+471474:?GenerateSheetLeftovers@NestingSheetGenerator@LayoutEngine@@UEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@AEAV45@@Z
+471669:?GenerateSheetWeighed@GuillotineSheetGenerator@LayoutEngine@@UEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@AEBV?$map@_JNU?$less@_J@std@@V?$allocator@U?$pair@$$CB_JN@std@@@2@@5@@Z
+471927:?GenerateSheetWeighed@NestingSheetGenerator@LayoutEngine@@UEAA?AVIntermediateSheet@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@AEBV?$map@_JNU?$less@_J@std@@V?$allocator@U?$pair@$$CB_JN@std@@@2@@5@@Z
+472182:?GetA@Matrix@LayoutEngine@@QEBANXZ
+472217:?GetArea@OrderedStation@LayoutEngine@@QEBANXZ
+472263:?GetB@Matrix@LayoutEngine@@QEBANXZ
+472298:?GetBleedPath@GridStation@LayoutEngine@@QEBAXAEAVVectorPath@2@@Z
+472363:?GetBleedPath@GridStationLayout@LayoutEngine@@QEAAXAEAVVectorPath@2@@Z
+472434:?GetBoundingBox@IntermediateSheet@LayoutEngine@@QEBA?AVRectangle@2@XZ
+472504:?GetBoundingBox@OrderedStation@LayoutEngine@@QEBAAEBVRectangle@2@XZ
+472572:?GetBoundingBox@OutputStation@LayoutEngine@@QEBAAEBVRectangle@2@XZ
+472639:?GetBoundingBox@VectorPath@LayoutEngine@@QEBA?AVRectangle@2@XZ
+472702:?GetBoundingBox@VectorPath@LayoutEngine@@QEBAXAEAVRectangle@2@@Z
+472767:?GetC@Matrix@LayoutEngine@@QEBANXZ
+472802:?GetColumn@GridStation@LayoutEngine@@QEBAHXZ
+472847:?GetColumn@GridStationLayout@LayoutEngine@@QEBAHXZ
+472898:?GetCount@RunlistItem@LayoutEngine@@QEBAHXZ
+472942:?GetD@Matrix@LayoutEngine@@QEBANXZ
+472977:?GetFirstAvailableBin@GuillotineSheetGenerator@LayoutEngine@@AEBA_KAEBV?$vector@VBin@LayoutEngine@@V?$allocator@VBin@LayoutEngine@@@std@@@std@@AEBVOrderedStation@2@@Z
+473144:?GetFirstCut@GuillotineSheetGenerator@LayoutEngine@@QEBA?AW4Type@FirstCut@2@XZ
+473223:?GetFirstPointLastSegment@VectorPath@LayoutEngine@@AEBA_NAEAVPathPoint@2@@Z
+473299:?GetGridBoundingBox@GridLayout@LayoutEngine@@QEAAXAEAVRectangle@2@@Z
+473368:?GetGridBox@LayoutEngine@1@AEAAXAEAV?$TBox@N@ADT@@@Z
+473421:?GetGridBoxForPartialLabel@LayoutEngine@1@AEAAXAEAV?$TBox@N@ADT@@@Z
+473489:?GetGridPostionOnIndex@LayoutEngine@1@AEAAXHAEAH0@Z
+473541:?GetGridStation@LayoutEngine@1@AEAA_NHHAEAVGridStation@1@@Z
+473601:?GetGridStationLayoutList@GridLayout@LayoutEngine@@QEAAXAEAV?$vector@VGridStationLayout@LayoutEngine@@V?$allocator@VGridStationLayout@LayoutEngine@@@std@@@std@@@Z
+473764:?GetHeight@GuillotineSheetGenerator@LayoutEngine@@QEBANXZ
+473822:?GetHeight@IntermediateSheet@LayoutEngine@@QEBANXZ
+473873:?GetHeight@OutputSheet@LayoutEngine@@QEBANXZ
+473918:?GetHeight@Rectangle@LayoutEngine@@QEBANXZ
+473961:?GetHorizontalGutter@GuillotineSheetGenerator@LayoutEngine@@QEBANXZ
+474029:?GetIndex@GridStation@LayoutEngine@@QEBAHXZ
+474073:?GetIndex@GridStationLayout@LayoutEngine@@QEBAHXZ
+474123:?GetLimit@GuillotineSheetGenerator@LayoutEngine@@AEAA_KAEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@0@Z
+474280:?GetMask@PlacedPath@LayoutEngine@@QEBAAEBVVectorPath@2@XZ
+474338:?GetMaskFromOneUp@LayoutEngine@1@AEAA_NAEAVGridStation@1@AEAVVectorPath@1@@Z
+474415:?GetMaskPath@GridStation@LayoutEngine@@QEBAXAEAVVectorPath@2@@Z
+474479:?GetMaskPath@GridStationLayout@LayoutEngine@@QEAAXAEAVVectorPath@2@@Z
+474549:?GetMatrix@GridStationLayout@LayoutEngine@@QEAAXAEAVMatrix@2@@Z
+474613:?GetMatrix@OutputStation@LayoutEngine@@QEBAAEBVMatrix@2@XZ
+474672:?GetMaximumQuantity@OrderedStation@LayoutEngine@@QEBA_KXZ
+474730:?GetOffsetX@GridStation@LayoutEngine@@QEBANXZ
+474776:?GetOffsetY@GridStation@LayoutEngine@@QEBANXZ
+474822:?GetOneUpHandle@GridStation@LayoutEngine@@QEBA_JXZ
+474873:?GetOneUpHandle@GridStationLayout@LayoutEngine@@QEBA_JXZ
+474930:?GetOneUpHandle@OrderedStation@LayoutEngine@@QEBA_JXZ
+474984:?GetOneUpHandle@OutputStation@LayoutEngine@@QEBA_JXZ
+475037:?GetOneUpHandle@PlacedPath@LayoutEngine@@QEBA_JXZ
+475087:?GetOneUpHandle@RunlistItem@LayoutEngine@@QEBA_JXZ
+475138:?GetOrderedQuantity@OrderedStation@LayoutEngine@@QEBA_KXZ
+475196:?GetPlacedStations@IntermediateSheet@LayoutEngine@@QEBAAEBV?$vector@VOutputStation@LayoutEngine@@V?$allocator@VOutputStation@LayoutEngine@@@std@@@std@@XZ
+475350:?GetPlacedStations@OutputSheet@LayoutEngine@@QEBAAEBV?$vector@VOutputStation@LayoutEngine@@V?$allocator@VOutputStation@LayoutEngine@@@std@@@std@@XZ
+475498:?GetPoints@VectorPath@LayoutEngine@@QEBAAEBV?$vector@VPathPoint@LayoutEngine@@V?$allocator@VPathPoint@LayoutEngine@@@std@@@std@@XZ
+475629:?GetPoints@VectorPath@LayoutEngine@@QEBAHAEAV?$vector@VPathPoint@LayoutEngine@@V?$allocator@VPathPoint@LayoutEngine@@@std@@@std@@@Z
+475761:?GetProduceCount@IntermediateSheet@LayoutEngine@@QEBA_KXZ
+475819:?GetProduceCount@OutputSheet@LayoutEngine@@QEBA_KXZ
+475871:?GetQuantities@IntermediateSheet@LayoutEngine@@QEBAAEBV?$map@_J_KU?$less@_J@std@@V?$allocator@U?$pair@$$CB_J_K@std@@@2@@std@@XZ
+475999:?GetRemainders@GuillotineSheetGenerator@LayoutEngine@@AEBA_KAEBVBin@2@NNAEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@@Z
+476172:?GetRotation@GridStation@LayoutEngine@@QEBANXZ
+476219:?GetRotation@GuillotineSheetGenerator@LayoutEngine@@QEBA?AW4Type@Rotation@2@XZ
+476298:?GetRow@GridStation@LayoutEngine@@QEBAHXZ
+476340:?GetRow@GridStationLayout@LayoutEngine@@QEBAHXZ
+476388:?GetSeamlessRepetitionOptions@LayoutEngine@@YA?AV?$variant@V?$vector@USeamlessRepetitionOptions@LayoutEngine@@V?$allocator@USeamlessRepetitionOptions@LayoutEngine@@@std@@@std@@W4SeamlessRepetitionErrorType@LayoutEngine@@@boost@@AEBUSeamlessRepetitionOptions@1@NNNN@Z
+476655:?GetSeamlessRepetitions@LayoutEngine@@YA?AV?$vector@V?$TransformationBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@V?$allocator@V?$TransformationBase@UMilliPointCoordinateSystem@YAGL@@@YAGL@@@std@@@std@@AEBUSeamlessRepetitionOptions@1@@Z
+476893:?GetShadowIndex@GridStation@LayoutEngine@@QEBAHXZ
+476943:?GetShape@NestingSheetGenerator@LayoutEngine@@AEAAAEBVVectorPath@2@AEBVOrderedStation@2@@Z
+477034:?GetShape@OrderedStation@LayoutEngine@@QEBAAEBVVectorPath@2@XZ
+477097:?GetStationQuantity@IntermediateSheet@LayoutEngine@@QEBA_K_J@Z
+477160:?GetStrips@GuillotineSheetGenerator@LayoutEngine@@QEBA?AW4Type@Strips@2@XZ
+477235:?GetTX@Matrix@LayoutEngine@@QEBANXZ
+477271:?GetTY@Matrix@LayoutEngine@@QEBANXZ
+477307:?GetType@PathPoint@LayoutEngine@@QEBA?AW4PathPointType@12@XZ
+477368:?GetVerticalGutter@GuillotineSheetGenerator@LayoutEngine@@QEBANXZ
+477434:?GetWidth@GuillotineSheetGenerator@LayoutEngine@@QEBANXZ
+477491:?GetWidth@IntermediateSheet@LayoutEngine@@QEBANXZ
+477541:?GetWidth@OutputSheet@LayoutEngine@@QEBANXZ
+477585:?GetWidth@Rectangle@LayoutEngine@@QEBANXZ
+477627:?GetX@PathPoint@LayoutEngine@@QEBANXZ
+477665:?GetX@Rectangle@LayoutEngine@@QEBANXZ
+477703:?GetY@PathPoint@LayoutEngine@@QEBANXZ
+477741:?GetY@Rectangle@LayoutEngine@@QEBANXZ
+477779:?Grow@Rectangle@LayoutEngine@@QEAAXAEBV12@@Z
+477824:?Interupted@ManualLayoutEngine@LayoutEngine@@AEAA_NXZ
+477878:?Invalidate@VectorPath@LayoutEngine@@AEAAXXZ
+477923:?IsClosed@VectorPath@LayoutEngine@@QEBA_NXZ
+477967:?IsEmpty@Rectangle@LayoutEngine@@QEBA_NXZ
+478009:?IsEmpty@VectorPath@LayoutEngine@@QEBA_NXZ
+478052:?IsMaximumFill@OrderedStation@LayoutEngine@@QEBA_NXZ
+478105:?IsPartial@GridStationLayout@LayoutEngine@@QEBAHXZ
+478156:?IsPartialLabel@GridStation@LayoutEngine@@QEBA_NXZ
+478207:?IsRectangle@VectorPath@LayoutEngine@@QEBA_NXZ
+478254:?IsRotated@LayoutEngine@@YA_NAEBVOutputStation@1@@Z
+478306:?IsVisible@GridStation@LayoutEngine@@QEBA_NXZ
+478352:?LimitStation@IntermediateSheet@LayoutEngine@@QEAAX_J_K@Z
+478410:?LogCaches@NestingSheetGenerator@LayoutEngine@@QEBAXXZ
+478465:?LogOptions@GuillotineSheetGenerator@LayoutEngine@@QEBAXXZ
+478524:?LogOptions@NestingSheetGenerator@LayoutEngine@@QEBAXXZ
+478580:?MakeClosed@VectorPath@LayoutEngine@@QEAAXXZ
+478625:?MakeGridLayout@LayoutEngine@1@QEAA_NAEAVGridLayout@1@@Z
+478682:?MakeRectangle@VectorPath@LayoutEngine@@SA?AV12@NNNN@Z
+478737:?MakeSimpleGridLayout@LayoutEngine@1@AEAA_NXZ
+478783:?Nest@NestingSheetGenerator@LayoutEngine@@AEBA?AW4nesterror_type@Nesting@@PEAV44@J@Z
+478868:?Offset@LayoutEngine@@YA?AV?$shared_ptr@$$CBVVectorPath@LayoutEngine@@@boost@@AEBVVectorPath@1@N@Z
+478967:?OrderStations@GlobalEngine@LayoutEngine@@QEAAXAEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@@Z
+479115:?PathBegin@VectorPath@LayoutEngine@@QEAAXXZ
+479159:?PathEnd@VectorPath@LayoutEngine@@QEAAXXZ
+479201:?PathLine@VectorPath@LayoutEngine@@QEAAXNN@Z
+479246:?PathMove@VectorPath@LayoutEngine@@QEAAXNN@Z
+479291:?PlaceStation@GuillotineSheetGenerator@LayoutEngine@@AEBA?AVOutputStation@2@AEBVOrderedStation@2@AEBVBin@2@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@std@@@Z
+479499:?PlaceStation@IntermediateSheet@LayoutEngine@@QEAAXAEBVOutputStation@2@@Z
+479573:?PlaceStation@OutputSheet@LayoutEngine@@QEAAXAEBVOutputStation@2@@Z
+479641:?PlaceStationAndCutBins@GuillotineSheetGenerator@LayoutEngine@@AEBA?AVIntermediateSheet@2@AEBVOrderedStation@2@_KAEAV?$vector@VBin@LayoutEngine@@V?$allocator@VBin@LayoutEngine@@@std@@@std@@AEBV32@AEBV?$vector@VOrderedStation@LayoutEngine@@V?$allocator@VOrderedStation@LayoutEngine@@@std@@@6@@Z
+479935:?RemoveStation@IntermediateSheet@LayoutEngine@@QEAAX_J_K@Z
+479994:?SetBleedPath@GridStation@LayoutEngine@@QEAAXAEAVVectorPath@2@@Z
+480059:?SetBleedPath@GridStationLayout@LayoutEngine@@QEAAXVVectorPath@2@@Z
+480127:?SetColumn@GridStationLayout@LayoutEngine@@QEAAXH@Z
+480179:?SetCount@RunlistItem@LayoutEngine@@QEAAXH@Z
+480224:?SetGetMaskFromOneUpFunction@LayoutEngine@1@QEAAXAEBV?$function@$$A6A_N_JAEAVVectorPath@LayoutEngine@@PEAX@Z@boost@@PEAX@Z
+480347:?SetGridBoundingBox@GridLayout@LayoutEngine@@QEAAXAEAVRectangle@2@@Z
+480416:?SetGridClipPathBox@LayoutEngine@1@QEAAXW4GridClipPathBox@11@@Z
+480480:?SetGridStation@LayoutEngine@1@AEAA_NHHAEAVGridStation@1@@Z
+480540:?SetGridStationLayoutList@GridLayout@LayoutEngine@@QEAAXAEAV?$vector@VGridStationLayout@LayoutEngine@@V?$allocator@VGridStationLayout@LayoutEngine@@@std@@@std@@@Z
+480703:?SetHeight@Rectangle@LayoutEngine@@QEAAXN@Z
+480747:?SetIndex@GridStation@LayoutEngine@@QEAAXH@Z
+480792:?SetIndex@GridStationLayout@LayoutEngine@@QEAAXH@Z
+480843:?SetInteruptChecker@ManualLayoutEngine@LayoutEngine@@QEAAXV?$function0@_N@boost@@@Z
+480927:?SetIsPartial@GridStationLayout@LayoutEngine@@QEAAX_N@Z
+480983:?SetIsPartialLabel@GridStation@LayoutEngine@@QEAAX_N@Z
+481038:?SetIsVisible@GridStation@LayoutEngine@@QEAAX_N@Z
+481088:?SetMaskPath@GridStation@LayoutEngine@@QEAAXAEAVVectorPath@2@@Z
+481152:?SetMaskPath@GridStationLayout@LayoutEngine@@QEAAXVVectorPath@2@@Z
+481219:?SetMatrix@GridStationLayout@LayoutEngine@@QEAAXVMatrix@2@@Z
+481280:?SetMaximumQuantity@OrderedStation@LayoutEngine@@QEAAX_K@Z
+481339:?SetOffset@GridStation@LayoutEngine@@QEAAXNN@Z
+481386:?SetOneUpHandle@GridStation@LayoutEngine@@QEAAX_J@Z
+481438:?SetOneUpHandle@GridStationLayout@LayoutEngine@@QEAAX_J@Z
+481496:?SetOneUpHandle@RunlistItem@LayoutEngine@@QEAAXH@Z
+481547:?SetOrderedQuantity@OrderedStation@LayoutEngine@@QEAAX_K@Z
+481606:?SetPartialLabelFitMode@LayoutEngine@1@QEAAXW4PartialLabelFitMode@11@@Z
+481678:?SetProduceCount@IntermediateSheet@LayoutEngine@@QEAAX_K@Z
+481737:?SetProduceCount@OutputSheet@LayoutEngine@@QEAAX_K@Z
+481790:?SetRotation@GridStation@LayoutEngine@@QEAAXN@Z
+481838:?SetRow@GridStationLayout@LayoutEngine@@QEAAXH@Z
+481887:?SetRowColumn@GridStation@LayoutEngine@@QEAAXHH@Z
+481937:?SetShadowIndex@GridStation@LayoutEngine@@QEAAXH@Z
+481988:?SetType@PathPoint@LayoutEngine@@QEAAXW4PathPointType@12@@Z
+482048:?SetUpNest@NestingSheetGenerator@LayoutEngine@@AEBAPEAVNesting@3@XZ
+482116:?SetWidth@Rectangle@LayoutEngine@@QEAAXN@Z
+482159:?SetX@Rectangle@LayoutEngine@@QEAAXN@Z
+482198:?SetXY@Rectangle@LayoutEngine@@QEAAXNN@Z
+482239:?SetY@Rectangle@LayoutEngine@@QEAAXN@Z
+482278:?Transform@PathPoint@LayoutEngine@@QEAAXAEAVTTrafo@ADT@@@Z
+482337:?Transform@PathPoint@LayoutEngine@@QEAAXNNN@Z
+482383:?Transform@VectorPath@LayoutEngine@@QEAAXAEAVTTrafo@ADT@@@Z
+482443:?Transform@VectorPath@LayoutEngine@@QEAAXNNN@Z
+482490:?Validate@VectorPath@LayoutEngine@@AEBAXXZ
+482533:?initialize@GridStation@LayoutEngine@@AEAAX_J_N@Z
+485234:?Intersect@YAGL@@YA?AV?$vector@NV?$allocator@N@std@@@std@@AEBULine@1@AEBVRotatedRectangle@1@@Z
+485332:??0RotatedRectangle@YAGL@@QEAA@AEBV?$RectangleBase@UMilliPointCoordinateSystem@YAGL@@@1@N@Z
+485426:?Contains@RotatedRectangle@YAGL@@QEBA_NAEBV?$PointBase@UMilliPointCoordinateSystem@YAGL@@@2@@Z
+485524:?GrowToEnclose@RotatedRectangle@YAGL@@QEAAXAEBV?$PointBase@UMilliPointCoordinateSystem@YAGL@@@2@@Z
+485626:??1RotatedRectangle@YAGL@@QEAA@XZ
+485672:??1GridParameters@LayoutParameters@@QEAA@XZ
+485718:?GetCellSizeX@GridParameters@LayoutParameters@@QEBANXZ
+485776:?GetCellSizeY@GridParameters@LayoutParameters@@QEBANXZ
+485834:?GetCellNumbersX@GridParameters@LayoutParameters@@QEBAHXZ
+485894:?GetCellNumbersY@GridParameters@LayoutParameters@@QEBAHXZ
+485954:?GetCellGapX@GridParameters@LayoutParameters@@QEBANXZ
+486010:?GetCellGapY@GridParameters@LayoutParameters@@QEBANXZ
+486066:?GetCellRotation@GridParameters@LayoutParameters@@QEBA?AW4Rotation@2@XZ
+486140:?GetBleed@GridParameters@LayoutParameters@@QEBANXZ
+486194:?GetContinuousPrintingDirection@GridParameters@LayoutParameters@@QEBA?AW4ContinuousPrintingDirection@2@XZ
+486302:?GetHeadTurn@GridParameters@LayoutParameters@@QEBA?AW4HeadTurn@2@XZ
+486372:?GetStagger@GridParameters@LayoutParameters@@QEBA?AW4Stagger@2@XZ
+486440:?GetStaggerOffset@GridParameters@LayoutParameters@@QEBANXZ
+486502:?GetStaggerRepeat@GridParameters@LayoutParameters@@QEBAHXZ
+486564:?GetStaggerPartialLabels@GridParameters@LayoutParameters@@QEBA_NXZ
+486634:?GetFirstFillingSequence@GridParameters@LayoutParameters@@QEBA?AW4FillingSequence@2@XZ
+486724:?GetSecondFillingSequence@GridParameters@LayoutParameters@@QEBA?AW4FillingSequence@2@XZ
+486814:?GetActualCellSizeX@GridParameters@LayoutParameters@@QEBANXZ
+486878:?GetActualCellSizeY@GridParameters@LayoutParameters@@QEBANXZ
+486942:?GetGridSizeX@GridParameters@LayoutParameters@@QEBANXZ
+487000:?GetGridSizeY@GridParameters@LayoutParameters@@QEBANXZ
+487056:LayoutParameters.dll
+487320:??0TEngine@Offset@@QEAA@AEAVTVectorContourEngine@ADT@@_N@Z
+487382:?SetSide@TEngine@Offset@@QEAAXW4TSide@2@@Z
+487428:?SetJoin@TEngine@Offset@@QEAAXW4TJoin@2@N@Z
+487474:?SetCap@TEngine@Offset@@QEAAXW4TCap@2@@Z
+487518:?SetLoopRemovalMode@TEngine@Offset@@QEAAXH@Z
+487566:?SetDistance@TEngine@Offset@@QEAAXN@Z
+487606:??1TEngine@Offset@@UEAA@XZ
+487634:Offset.dll
+492228:?RotationTrafo@TTrafo@ADT@@SA?AV12@N@Z
+500184:.?AVAttributeFillSelector@GMA@LayoutEngine@@
+500352:.?AV?$sp_counted_impl_p@$$CBVVectorPath@LayoutEngine@@@detail@boost@@
+501096:.?AVSheetGenerator@LayoutEngine@@
+501208:.?AVObjectAttribute@GMA@LayoutEngine@@
+501264:.?AVContourEngine@GMA@LayoutEngine@@
+501464:.?AVGuillotineSheetGenerator@LayoutEngine@@
+501528:.?AVNestingSheetGenerator@LayoutEngine@@

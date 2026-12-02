@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T12:35:44-03:00",
+  "feature": "F-016",
+  "test_name": "VariableDataF016Tests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-016.xml --output-on-failure -R ^VariableDataF016Tests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-016.xml",
+  "xml_sha256": "DF67500979D8D4078CF672C8A687A8C5D1D504DDF2DC886C661C28172511F620",
+  "log_path": "docs/testing/gates/logs/test-F-016-20261201-123544-773.log",
+  "tests": [
+    {
+      "name": "VariableDataF016Tests",
+      "status": "passed",
+      "time": 0.109
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "F-023",
+  "modulo": "DocumentPlacedArt.dll",
+  "versao_ref": "24.03.10017",
+  "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\DocumentPlacedArt.dll",
+  "sha256": "610EBB5D5429BAA2154AE2C941D28B5D4273C1758911CBAC57E0EBDD977FE119",
+  "tamanho_bytes": 192432,
+  "estatico": [
+    "GHIDRA-DocumentPlacedArt-0x18000F390",
+    "GHIDRA-DocumentPlacedArt-0x180004E50",
+    "GHIDRA-DocumentPlacedArt-0x18000E280",
+    "GHIDRA-DocumentPlacedArt-0x18000E390",
+    "GHIDRA-DocumentPlacedArt-0x180008090",
+    "GHIDRA-DocumentPlacedArt-0x180007CD0",
+    "GHIDRA-DocumentPlacedArt-0x1800077E0",
+    "GHIDRA-DocumentPlacedArt-0x180008100",
+    "GHIDRA-DocumentPlacedArt-0x180008140",
+    "GHIDRA-DocumentPlacedArt-0x1800081E0",
+    "GHIDRA-DocumentPlacedArt-0x18000D820",
+    "GHIDRA-DocumentPlacedArt-0x1800128D0",
+    "GHIDRA-DocumentPlacedArt-0x18000D1D0"
+  ],
+  "comportamental": [
+    "CAP-20261201-11"
+  ],
+  "bloqueios": []
+}

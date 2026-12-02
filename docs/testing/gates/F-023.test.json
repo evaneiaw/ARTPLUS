@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T22:25:42-03:00",
+  "feature": "F-023",
+  "test_name": "PlacedArtF023Tests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-023.xml --output-on-failure -R ^PlacedArtF023Tests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-023.xml",
+  "xml_sha256": "31C5C9BDE723909C0AFC54157C61990966388236CF0F8BFA96A433541BADC6FC",
+  "log_path": "docs/testing/gates/logs/test-F-023-20261201-222542-196.log",
+  "tests": [
+    {
+      "name": "PlacedArtF023Tests",
+      "status": "passed",
+      "time": 0.124
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

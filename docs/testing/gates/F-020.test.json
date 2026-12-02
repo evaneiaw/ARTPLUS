@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T22:37:40-03:00",
+  "feature": "F-020",
+  "test_name": "DimensionsF020Tests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-020.xml --output-on-failure -R ^DimensionsF020Tests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-020.xml",
+  "xml_sha256": "228DB8AB2ED59CFBA3670AC0F914FC8D8CD5A4CD8C61FCA268DA986808EEC357",
+  "log_path": "docs/testing/gates/logs/test-F-020-20261201-223739-874.log",
+  "tests": [
+    {
+      "name": "DimensionsF020Tests",
+      "status": "passed",
+      "time": 0.043
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

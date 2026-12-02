@@ -1,0 +1,25 @@
+---
+modulo: LayoutEngine.dll
+versao: 24.03.10017
+funcao: 0x18007c000
+nome: Export3
+confianca: alta
+xrefs: []
+strings: []
+---
+
+# Export3 (0x18007c000)
+
+Função exportada pelo Ghidra 12.2 a partir do binário LayoutEngine.dll v24.03.10017 (SHA-256 7bb0acd6cfe3ac669cbccd4b99a634687f0b660608a244070feeed15016497a5).
+
+## Evidência
+- Endereço: 0x18007c000
+- Nome Ghidra: Export3
+- Tipo de retorno: void
+- Parâmetros: (não especificado)
+
+## Inferência
+> Inferência: função nomeada Export3 no módulo LayoutEngine.dll; parte do subsistema de engine de layout. Confiança alta com base em análise estática do binário v24.03.10017.
+
+## Confiança
+lta — nome recuperado pela análise estática e consistente com exports documentados no resumo da triagem.

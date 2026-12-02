@@ -1,0 +1,188 @@
+Control Identifiers:
+
+Dialog - 'ArtPro+'    (L0, T23, R1920, B1032)
+['Untitled @ 97,52% – ArtPro+', 'Untitled @ 97,52% – ArtPro+Dialog', 'Dialog']
+child_window(title="ArtPro+", control_type="Window")
+   | 
+   | TitleBar - ''    (L-31976, T-31997, R-31848, B-31972)
+   | ['TitleBar']
+   |    | 
+   |    | Menu - 'Sistema'    (L-31992, T-31992, R-31970, B-31970)
+   |    | ['Sistema', 'SistemaMenu', 'Menu', 'Sistema0', 'Sistema1', 'Menu0', 'Menu1']
+   |    | child_window(title="Sistema", auto_id="MenuBar", control_type="MenuBar")
+   |    |    | 
+   |    |    | MenuItem - 'Sistema'    (L-31992, T-31992, R-31970, B-31970)
+   |    |    | ['Sistema2', 'SistemaMenuItem', 'MenuItem', 'MenuItem0', 'MenuItem1']
+   |    |    | child_window(title="Sistema", control_type="MenuItem")
+   |    | 
+   |    | Button - 'Restaurar'    (L-31987, T-31999, R-31940, B-31972)
+   |    | ['MinimizarButton', 'Minimizar', 'Button', 'Button0', 'Button1']
+   |    | child_window(title="Restaurar", control_type="Button")
+   |    | 
+   |    | Button - 'Maximizar'    (L-31940, T-31999, R-31894, B-31972)
+   |    | ['Restaurar', 'Button2', 'RestaurarButton']
+   |    | child_window(title="Maximizar", control_type="Button")
+   |    | 
+   |    | Button - 'Fechar'    (L-31894, T-31999, R-31847, B-31972)
+   |    | ['Fechar', 'Button3', 'FecharButton']
+   |    | child_window(title="Fechar", control_type="Button")
+   | 
+   | Menu - ''    (L0, T23, R1920, B45)
+   | ['Menu2']
+   |    | 
+   |    | MenuItem - 'File'    (L0, T23, R34, B44)
+   |    | ['FileMenuItem', 'File', 'MenuItem2']
+   |    | child_window(title="File", control_type="MenuItem")
+   |    | 
+   |    | MenuItem - 'Edit'    (L34, T23, R70, B44)
+   |    | ['EditMenuItem', 'Edit', 'MenuItem3', 'Edit0', 'Edit1']
+   |    | child_window(title="Edit", control_type="MenuItem")
+   |    | 
+   |    | MenuItem - 'Object'    (L70, T23, R121, B44)
+   |    | ['ObjectMenuItem', 'Object', 'MenuItem4']
+   |    | child_window(title="Object", control_type="MenuItem")
+   |    | 
+   |    | MenuItem - 'Select'    (L121, T23, R168, B44)
+   |    | ['Select', 'SelectMenuItem', 'MenuItem5', 'Select0', 'Select1']
+   |    | child_window(title="Select", control_type="MenuItem")
+   |    | 
+   |    | MenuItem - 'Prepress'    (L168, T23, R228, B44)
+   |    | ['PrepressMenuItem', 'Prepress', 'MenuItem6']
+   |    | child_window(title="Prepress", control_type="MenuItem")
+   |    | 
+   |    | MenuItem - 'View'    (L228, T23, R269, B44)
+   |    | ['View', 'ViewMenuItem', 'MenuItem7']
+   |    | child_window(title="View", control_type="MenuItem")
+   |    | 
+   |    | MenuItem - 'Window'    (L269, T23, R329, B44)
+   |    | ['WindowMenuItem', 'MenuItem8', 'Window']
+   |    | child_window(title="Window", control_type="MenuItem")
+   |    | 
+   |    | MenuItem - 'Help'    (L329, T23, R370, B44)
+   |    | ['Help', 'HelpMenuItem', 'MenuItem9']
+   |    | child_window(title="Help", control_type="MenuItem")
+   | 
+   | Toolbar - ''    (L0, T45, R1920, B99)
+   | ['ToolbarScreening', 'ToolbarSelect', 'ToolbarMessages', 'ToolbarColors', 'Toolbar3D', 'ToolbarWarp', 'ToolbarRecolor', 'ToolbarTrapping', 'ToolbarShaper', 'ToolbarShare & Approve', 'Toolbar', 'ToolbarBarcode', 'ToolbarImages', 'ToolbarAction Lists', 'ToolbarPlaced Art', 'ToolbarClean']
+   |    | 
+   |    | CheckBox - 'Object Browser'    (L2, T47, R95, B97)
+   |    | ['Object BrowserCheckBox', 'Object Browser', 'CheckBox', 'CheckBox0', 'CheckBox1']
+   |    | child_window(title="Object Browser", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Colors'    (L95, T47, R142, B97)
+   |    | ['Colors', 'ColorsCheckBox', 'CheckBox2']
+   |    | child_window(title="Colors", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Images'    (L142, T47, R193, B97)
+   |    | ['ImagesCheckBox', 'Images', 'CheckBox3']
+   |    | child_window(title="Images", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Placed Art'    (L193, T47, R260, B97)
+   |    | ['Placed Art', 'Placed ArtCheckBox', 'CheckBox4']
+   |    | child_window(title="Placed Art", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Messages'    (L260, T47, R324, B97)
+   |    | ['Messages', 'MessagesCheckBox', 'CheckBox5']
+   |    | child_window(title="Messages", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Action Lists'    (L324, T47, R398, B97)
+   |    | ['Action Lists', 'Action ListsCheckBox', 'CheckBox6']
+   |    | child_window(title="Action Lists", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Share & Approve'    (L398, T47, R501, B97)
+   |    | ['CheckBox7', 'Share & Approve', 'Share & ApproveCheckBox']
+   |    | child_window(title="Share & Approve", control_type="CheckBox")
+   |    | 
+   |    | GroupBox - ''    (L501, T47, R961, B97)
+   |    | ['GroupBox', 'GroupBox0', 'GroupBox1']
+   |    | 
+   |    | Button - 'Clean'    (L961, T47, R1004, B97)
+   |    | ['CleanButton', 'Button4', 'Clean']
+   |    | child_window(title="Clean", control_type="Button")
+   |    | 
+   |    | Button - 'Select'    (L1004, T47, R1048, B97)
+   |    | ['Select2', 'SelectButton', 'Button5']
+   |    | child_window(title="Select", control_type="Button")
+   |    | 
+   |    | Button - 'Recolor'    (L1048, T47, R1101, B97)
+   |    | ['RecolorButton', 'Recolor', 'Button6']
+   |    | child_window(title="Recolor", control_type="Button")
+   |    | 
+   |    | Button - 'Shaper'    (L1101, T47, R1150, B97)
+   |    | ['ShaperButton', 'Button7', 'Shaper']
+   |    | child_window(title="Shaper", control_type="Button")
+   |    | 
+   |    | Button - 'Barcode'    (L1150, T47, R1206, B97)
+   |    | ['Barcode', 'Button8', 'BarcodeButton']
+   |    | child_window(title="Barcode", control_type="Button")
+   |    | 
+   |    | Button - 'Screening'    (L1206, T47, R1271, B97)
+   |    | ['Screening', 'Button9', 'ScreeningButton']
+   |    | child_window(title="Screening", control_type="Button")
+   |    | 
+   |    | CheckBox - 'Trapping'    (L1271, T47, R1330, B97)
+   |    | ['Trapping', 'TrappingCheckBox', 'CheckBox8']
+   |    | child_window(title="Trapping", control_type="CheckBox")
+   |    | 
+   |    | Button - 'Warp'    (L1330, T47, R1371, B97)
+   |    | ['Warp', 'WarpButton', 'Button10']
+   |    | child_window(title="Warp", control_type="Button")
+   |    | 
+   |    | GroupBox - ''    (L1371, T47, R1830, B97)
+   |    | ['GroupBox2']
+   |    | 
+   |    | CheckBox - '3D'    (L1830, T47, R1861, B97)
+   |    | ['CheckBox9', '3D', '3DCheckBox']
+   |    | child_window(title="3D", control_type="CheckBox")
+   |    | 
+   |    | GroupBox - ''    (L1861, T50, R1918, B94)
+   |    | ['GroupBox3', 'PreviewGroupBox', 'PreviewGroupBox0', 'PreviewGroupBox1']
+   |    |    | 
+   |    |    | GroupBox - ''    (L1861, T50, R1918, B94)
+   |    |    | ['GroupBox4', 'PreviewGroupBox2']
+   |    |    | 
+   |    |    | Image - ''    (L1901, T62, R1916, B77)
+   |    |    | ['Image']
+   | 
+   | Custom - ''    (L0, T99, R1920, B1032)
+   | ['Custom', 'Custom0', 'Custom1']
+   |    | 
+   |    | GroupBox - ''    (L1665, T99, R1920, B1032)
+   |    | ['GroupBox5', 'DocumentGroupBox', 'DocumentGroupBox0', 'DocumentGroupBox1']
+   |    |    | 
+   |    |    | GroupBox - ''    (L1665, T99, R1920, B166)
+   |    |    | ['GroupBox6', 'DocumentGroupBox2']
+   |    |    | child_window(auto_id="SidePanel", control_type="Group")
+   |    |    | 
+   |    |    | GroupBox - ''    (L1665, T167, R1920, B258)
+   |    |    | ['GroupBox9', 'LayersGroupBox', 'LayersGroupBox0', 'LayersGroupBox1']
+   |    |    | child_window(auto_id="SidePanel", control_type="Group")
+   |    |    | 
+   |    |    | GroupBox - ''    (L1665, T259, R1920, B306)
+   |    |    | ['MarksGroupBox', 'GroupBox18', 'MarksGroupBox0', 'MarksGroupBox1']
+   |    |    | child_window(auto_id="SidePanel", control_type="Group")
+   |    |    | 
+   |    |    | GroupBox - ''    (L1665, T307, R1920, B377)
+   |    |    | ['GroupBox27', 'Document Profile:GroupBox', 'Document Profile:GroupBox0', 'Document Profile:GroupBox1']
+   |    |    | child_window(auto_id="SidePanel", control_type="Group")
+   |    |    | 
+   |    |    | GroupBox - ''    (L1665, T378, R1920, B463)
+   |    |    | ['GroupBox36', 'Document Profile:GroupBox5']
+   |    |    | child_window(auto_id="SidePanel", control_type="Group")
+   |    | 
+   |    | GroupBox - ''    (L0, T99, R1664, B1032)
+   |    | ['GroupBox41']
+   |    |    | 
+   |    |    | GroupBox - ''    (L0, T99, R1664, B124)
+   |    |    | ['GroupBox42']
+   |    |    | child_window(auto_id="BreadcrumbsBar", control_type="Group")
+   |    |    | 
+   |    |    | GroupBox - ''    (L0, T124, R1664, B161)
+   |    |    | ['GroupBox43']
+   |    |    | 
+   |    |    | GroupBox - ''    (L0, T161, R1664, B1032)
+   |    |    | ['GroupBox44']
+   |    | 
+   |    | Thumb - ''    (L1662, T99, R1667, B1032)
+   |    | ['Thumb']
+   |    | child_window(auto_id="qt_splithandle_", control_type="Thumb")

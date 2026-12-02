@@ -1,0 +1,198 @@
+Control Identifiers:
+
+Dialog - 'Options'    (L640, T276, R1434, B872)
+['Options', 'OptionsDialog', 'Dialog']
+child_window(title="Options", auto_id="PreferencesWindow", control_type="Window")
+   | 
+   | TitleBar - ''    (L656, T248, R1434, B276)
+   | ['TitleBar']
+   |    | 
+   |    | Menu - 'Sistema'    (L640, T253, R662, B275)
+   |    | ['Sistema', 'SistemaMenu', 'Menu', 'Sistema0', 'Sistema1']
+   |    | child_window(title="Sistema", auto_id="MenuBar", control_type="MenuBar")
+   |    |    | 
+   |    |    | MenuItem - 'Sistema'    (L640, T253, R662, B275)
+   |    |    | ['Sistema2', 'MenuItem', 'SistemaMenuItem']
+   |    |    | child_window(title="Sistema", control_type="MenuItem")
+   |    | 
+   |    | Button - 'Fechar'    (L1401, T246, R1435, B276)
+   |    | ['FecharButton', 'Fechar', 'Button', 'Button0', 'Button1']
+   |    | child_window(title="Fechar", control_type="Button")
+   | 
+   | Toolbar - ''    (L640, T276, R1434, B335)
+   | ['ToolbarPreflight', 'ToolbarNormalized PDF', 'ToolbarAutomation Engine', 'ToolbarAction Lists', 'ToolbarColor Management', 'ToolbarPrinting Methods', 'ToolbarKeyboard', 'Toolbar', 'ToolbarExtensis']
+   | child_window(auto_id="PreferencesWindow.mToolBar", control_type="ToolBar")
+   |    | 
+   |    | CheckBox - 'General'    (L641, T277, R700, B334)
+   |    | ['GeneralCheckBox', 'CheckBox', 'General', 'CheckBox0', 'CheckBox1']
+   |    | child_window(title="General", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Keyboard'    (L700, T277, R769, B334)
+   |    | ['Keyboard', 'KeyboardCheckBox', 'CheckBox2']
+   |    | child_window(title="Keyboard", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Automation Engine'    (L769, T277, R891, B334)
+   |    | ['CheckBox3', 'Automation Engine', 'Automation EngineCheckBox']
+   |    | child_window(title="Automation Engine", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Color Management'    (L891, T277, R1013, B334)
+   |    | ['Color Management', 'Color ManagementCheckBox', 'CheckBox4']
+   |    | child_window(title="Color Management", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Printing Methods'    (L1013, T277, R1124, B334)
+   |    | ['Printing MethodsCheckBox', 'CheckBox5', 'Printing Methods']
+   |    | child_window(title="Printing Methods", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Preflight'    (L1124, T277, R1188, B334)
+   |    | ['PreflightCheckBox', 'CheckBox6', 'Preflight']
+   |    | child_window(title="Preflight", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Action Lists'    (L1188, T277, R1268, B334)
+   |    | ['Action Lists', 'CheckBox7', 'Action ListsCheckBox']
+   |    | child_window(title="Action Lists", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Normalized PDF'    (L1268, T277, R1372, B334)
+   |    | ['Normalized PDFCheckBox', 'CheckBox8', 'Normalized PDF']
+   |    | child_window(title="Normalized PDF", control_type="CheckBox")
+   |    | 
+   |    | CheckBox - 'Extensis'    (L1372, T277, R1433, B334)
+   |    | ['ExtensisCheckBox', 'CheckBox9', 'Extensis']
+   |    | child_window(title="Extensis", control_type="CheckBox")
+   | 
+   | GroupBox - ''    (L640, T335, R1434, B872)
+   | ['GroupBox', 'Keyboard Increment:GroupBox', 'GroupBox0', 'GroupBox1', 'Keyboard Increment:GroupBox0', 'Keyboard Increment:GroupBox1']
+   | child_window(auto_id="PreferencesWindow.mCentralWidget", control_type="Group")
+   |    | 
+   |    | GroupBox - ''    (L650, T345, R1424, B862)
+   |    | ['GroupBox2', 'Keyboard Increment:GroupBox2']
+   |    |    | 
+   |    |    | UpDown - '0,35 mm'    (L979, T353, R1059, B378)
+   |    |    | ['UpDown', '0,35 mm', '0,35 mmUpDown']
+   |    |    | child_window(title="0,35 mm", control_type="Spinner")
+   |    |    |    | 
+   |    |    |    | Edit - '0,35 mm'    (L980, T354, R1058, B377)
+   |    |    |    | ['Keyboard Increment:Edit', 'Edit']
+   |    |    |    | child_window(title="0,35 mm", control_type="Edit")
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T405, R1279, B427)
+   |    |    | ['External Editor for Images:ComboBox', 'ComboBoxOther...', 'ComboBox', 'ComboBox0', 'ComboBox1', 'ComboBoxOther...0', 'ComboBoxOther...1']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox', 'ListBox0', 'ListBox1']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T454, R1279, B476)
+   |    |    | ['ComboBoxPoints', 'ComboBoxCentimeters', 'ComboBox2', 'ComboBoxInches', 'Length Unit:ComboBox', 'ComboBoxPoints0', 'ComboBoxPoints1', 'ComboBoxCentimeters0', 'ComboBoxCentimeters1', 'ComboBoxInches0', 'ComboBoxInches1']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox2']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T483, R1279, B505)
+   |    |    | ['ComboBoxSquare centimeters', 'Area Unit:ComboBox', 'ComboBoxSquare inches', 'ComboBoxSquare meters', 'ComboBoxSquare decimeters', 'ComboBox3']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox3']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T512, R1279, B534)
+   |    |    | ['Font Size Unit:ComboBox', 'ComboBoxPoints2', 'ComboBoxCentimeters2', 'ComboBox4', 'ComboBoxInches2']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox4']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T541, R1279, B563)
+   |    |    | ['Stroke Unit:ComboBox', 'ComboBoxPoints3', 'ComboBoxCentimeters3', 'ComboBox5', 'ComboBoxInches3']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox5']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T570, R1279, B592)
+   |    |    | ['Resolution Unit For Gravure:ComboBox', 'ComboBoxPixels per millimeter', 'ComboBoxPixels per centimeter', 'ComboBox6']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox6']
+   |    |    | 
+   |    |    | CheckBox - ''    (L979, T600, R992, B613)
+   |    |    | ['CheckBox10', 'Numeric Field Display:CheckBox']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T642, R1279, B664)
+   |    |    | ['ComboBoxCyan', 'ComboBoxMagenta', 'Selection Color:ComboBox', 'ComboBoxLight Blue', 'ComboBoxGreen', 'ComboBox7', 'ComboBoxCyan0', 'ComboBoxCyan1', 'ComboBoxMagenta0', 'ComboBoxMagenta1', 'ComboBoxGreen0', 'ComboBoxGreen1']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox7']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T671, R1279, B693)
+   |    |    | ['Highlight Color:ComboBox', 'ComboBoxCyan2', 'ComboBoxBlue', 'ComboBoxYellow', 'ComboBoxMagenta2', 'ComboBoxGreen2', 'ComboBox8']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox8']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T720, R1279, B742)
+   |    |    | ['ComboBoxFull (Single Separation)', 'ComboBoxPlaceholders', 'ComboBoxFull', 'ComboBoxDimensions', 'ComboBox9', 'Default Structural Design Profile:ComboBox']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox9']
+   |    |    | 
+   |    |    | ComboBox - ''    (L979, T769, R1279, B791)
+   |    |    | ['ComboBoxOther...2', 'Font Folder for Text Recognition:ComboBox', 'ComboBox10']
+   |    |    |    | 
+   |    |    |    | ListBox - ''    (L0, T0, R0, B0)
+   |    |    |    | ['ListBox10']
+   |    |    | 
+   |    |    | Button - 'Reset All'    (L979, T818, R1279, B842)
+   |    |    | ['Button2', 'Reset AllButton', 'Reset All']
+   |    |    | child_window(title="Reset All", control_type="Button")
+   |    |    | 
+   |    |    | Static - 'Keyboard Increment:'    (L796, T353, R969, B378)
+   |    |    | ['Static', 'Keyboard Increment:Static', 'Keyboard Increment:', 'Static0', 'Static1']
+   |    |    | child_window(title="Keyboard Increment:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'External Editor for Images:'    (L796, T405, R969, B427)
+   |    |    | ['External Editor for Images:Static', 'Static2', 'External Editor for Images:']
+   |    |    | child_window(title="External Editor for Images:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Length Unit:'    (L796, T454, R969, B476)
+   |    |    | ['Static3', 'Length Unit:Static', 'Length Unit:']
+   |    |    | child_window(title="Length Unit:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Area Unit:'    (L796, T483, R969, B505)
+   |    |    | ['Static4', 'Area Unit:Static', 'Area Unit:']
+   |    |    | child_window(title="Area Unit:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Font Size Unit:'    (L796, T512, R969, B534)
+   |    |    | ['Font Size Unit:', 'Static5', 'Font Size Unit:Static']
+   |    |    | child_window(title="Font Size Unit:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Stroke Unit:'    (L796, T541, R969, B563)
+   |    |    | ['Static6', 'Stroke Unit:Static', 'Stroke Unit:']
+   |    |    | child_window(title="Stroke Unit:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Resolution Unit For Gravure:'    (L796, T570, R969, B592)
+   |    |    | ['Resolution Unit For Gravure:', 'Resolution Unit For Gravure:Static', 'Static7']
+   |    |    | child_window(title="Resolution Unit For Gravure:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Numeric Field Display:'    (L796, T599, R969, B615)
+   |    |    | ['Static8', 'Numeric Field Display:', 'Numeric Field Display:Static']
+   |    |    | child_window(title="Numeric Field Display:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Show additional decimals'    (L1002, T599, R1279, B615)
+   |    |    | ['Static9', 'Show additional decimalsStatic', 'Show additional decimals']
+   |    |    | child_window(title="Show additional decimals", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Selection Color:'    (L796, T642, R969, B664)
+   |    |    | ['Static10', 'Selection Color:', 'Selection Color:Static']
+   |    |    | child_window(title="Selection Color:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Highlight Color:'    (L796, T671, R969, B693)
+   |    |    | ['Static11', 'Highlight Color:', 'Highlight Color:Static']
+   |    |    | child_window(title="Highlight Color:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Default Structural Design Profile:'    (L796, T720, R969, B742)
+   |    |    | ['Static12', 'Default Structural Design Profile:Static', 'Default Structural Design Profile:']
+   |    |    | child_window(title="Default Structural Design Profile:", control_type="Text")
+   |    |    | 
+   |    |    | Static - 'Font Folder for Text Recognition:'    (L796, T769, R969, B791)
+   |    |    | ['Font Folder for Text Recognition:Static', 'Static13', 'Font Folder for Text Recognition:']
+   |    |    | child_window(title="Font Folder for Text Recognition:", control_type="Text")
+   |    |    | 
+   |    |    | Static - '"Remember My Choice" Dialogs:'    (L796, T818, R969, B842)
+   |    |    | ['Static14', '"Remember My Choice" Dialogs:', '"Remember My Choice" Dialogs:Static']
+   |    |    | child_window(title=""Remember My Choice" Dialogs:", control_type="Text")

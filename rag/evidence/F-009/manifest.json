@@ -1,0 +1,22 @@
+{
+  "id": "F-009",
+  "modulo": "ArtPro+.exe",
+  "versao_ref": "24.03.10017",
+  "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\ArtPro+.exe",
+  "sha256": "9D33166126305F25C50349BB881F7D9ACDC996F3C0C9181D0BE61295D70B0F03",
+  "estatico": [
+    "GHIDRA-Document-0x180017220",
+    "GHIDRA-Document-0x1800196B0",
+    "GHIDRA-Document-0x1800197E0",
+    "GHIDRA-Document-0x180019900",
+    "GHIDRA-Document-0x18001A2B0",
+    "GHIDRA-Document-0x18003A7F0",
+    "GHIDRA-Document-0x18003BB50"
+  ],
+  "comportamental": [
+    "CAP-20261125-01",
+    "CAP-20261125-02",
+    "CAP-20261125-03",
+    "CAP-20261125-04"
+  ]
+}
