@@ -34,6 +34,9 @@ import webbrowser
 from datetime import datetime
 from pathlib import Path
 
+# Motor autoritativo. O painel apenas le e delega transicoes reais.
+import pipeline_engine as engine
+
 STAGES = [
     {"id": "gate_zero", "label": "Pre-voo + HALT + gate zero", "agent": "orquestrador",
      "desc": "Arvore canonica, HALT/BLOQUEIOS, check_version, gate --inventory"},
@@ -116,7 +119,9 @@ def root_of(arg_root: str | None) -> Path:
 
 
 def state_path(root: Path) -> Path:
-    return root / "logs" / "auto" / "pipeline-state.json"
+    # Estado autoritativo unico: o motor. O arquivo legado pipeline-state.json
+    # e preservado apenas como historico e nunca recebe escrita do painel.
+    return root / "logs" / "auto" / "pipeline-engine-state.json"
 
 
 def html_path(root: Path) -> Path:
@@ -146,30 +151,114 @@ def _empty_state() -> dict:
     }
 
 
+def _display_from_engine(data: dict) -> dict:
+    """Converte o estado autoritativo do motor para a visao de painel.
+
+    O motor (pipeline_engine.py) e a unica fonte de verdade. O painel apenas
+    deriva luzes de etapas a partir de `stage`, `status` e `history`.
+    """
+    st = _empty_state()
+    for key, value in data.items():
+        if key != "stages":
+            st[key] = value
+    st["stages"] = _derive_stages(data)
+    st["log"] = [
+        {
+            "time": h.get("time"),
+            "message": _history_message(h),
+        }
+        for h in (data.get("history") or [])[-60:]
+        if isinstance(h, dict)
+    ]
+    st["started_at"] = data.get("dispatched_at")
+    st["updated_at"] = data.get("updated_at")
+    return st
+
+
+def _history_message(event: dict) -> str:
+    action = event.get("action", "?")
+    if action == "dispatch":
+        return (f"dispatch {event.get('feature', '?')}@{event.get('stage', '?')} "
+                f"-> @{event.get('agent', '?')} tentativa {event.get('attempt', '?')}")
+    if action == "acknowledge":
+        return f"ack recebido ({event.get('session_id', '?')})"
+    if action == "complete":
+        return "gate aprovado; etapa concluida"
+    if action == "fail":
+        return f"falha [{event.get('error_class', '?')}]: {event.get('error_message', '')}"
+    if action == "block":
+        return f"bloqueio {event.get('block_id', '?')}: {event.get('reason', '')}"
+    if action == "watchdog_timeout":
+        return f"watchdog: inatividade {event.get('inactive_min', '?')} min"
+    return action
+
+
+def _derive_stages(data: dict) -> list:
+    """Deriva o estado das etapas a partir do historico REAL do motor."""
+    rows = {s["id"]: {"id": s["id"], "status": "pending", "detail": "", "updated_at": None}
+            for s in STAGES}
+    current = data.get("stage")
+    status = data.get("status", "pending")
+
+    for h in (data.get("history") or []):
+        if not isinstance(h, dict):
+            continue
+        sid = h.get("stage") or current
+        if sid not in rows:
+            continue
+        action = h.get("action")
+        row = rows[sid]
+        if action in ("complete",):
+            row["status"] = "done"
+        elif action in ("dispatch", "acknowledge", "heartbeat", "advance"):
+            if row["status"] != "done":
+                row["status"] = "running"
+        elif action == "fail":
+            row["status"] = "failed"
+            row["detail"] = str(h.get("error_message", ""))[:240]
+        elif action == "block":
+            row["status"] = "blocked"
+            row["detail"] = f"{h.get('block_id', '')}: {h.get('reason', '')}"[:240]
+        elif action == "watchdog_timeout":
+            if row["status"] not in ("done",):
+                row["status"] = "blocked"
+        row["updated_at"] = h.get("time")
+
+    status_map = {
+        "completed": "done", "running": "running", "dispatched": "running",
+        "acknowledged": "running", "failed": "failed", "blocked": "blocked",
+        "stale": "blocked", "needs_reconciliation": "blocked", "pending": "pending",
+        "idle": "pending",
+    }
+    if current in rows:
+        mapped = status_map.get(status, "pending")
+        row = rows[current]
+        if mapped == "done" or row["status"] != "done":
+            row["status"] = mapped
+    return [rows[s["id"]] for s in STAGES]
+
+
 def load_state(root: Path) -> dict:
     engine_path = root / "logs" / "auto" / "pipeline-engine-state.json"
     legacy_path = root / "logs" / "auto" / "pipeline-state.json"
-    
-    # Priorizar pipeline-engine-state.json (fonte autoritativa)
+
+    # Unica fonte de verdade: estado do motor.
     if engine_path.is_file():
         try:
             data = json.loads(engine_path.read_text(encoding="utf-8"))
-            if isinstance(data, dict):
-                st = _empty_state()
-                st.update(data)
-                _ensure_stages(st)
-                return st
-        except (OSError, json.JSONDecodeError) as e:
-            # Registra o problema e sinaliza necessidade de reconciliacao
-            # NÃO faz fallback silencioso para o legado
+            if not isinstance(data, dict):
+                raise ValueError("estado do motor nao e objeto JSON")
+            return _display_from_engine(data)
+        except (OSError, json.JSONDecodeError, ValueError) as e:
+            # Corrompido NUNCA cai silenciosamente para o legado.
             print(f"[pipeline_status] ERRO: pipeline-engine-state.json corrompido ou ilegivel: {e}")
             st = _empty_state()
             st["status"] = "needs_reconciliation"
             st["error_class"] = "invalid_state"
             st["error_message"] = "pipeline-engine-state.json corrompido, requer reconciliacao manual"
             return st
-    
-    # Fallback para legacy apenas se engine não existir
+
+    # Legado e apenas historico/visualizacao, nunca autoridade de transicao.
     if legacy_path.is_file():
         try:
             data = json.loads(legacy_path.read_text(encoding="utf-8"))
@@ -177,10 +266,13 @@ def load_state(root: Path) -> dict:
                 st = _empty_state()
                 st.update(data)
                 _ensure_stages(st)
+                st["legacy_source"] = True
+                print("[pipeline_status] AVISO: usando pipeline-state.json legado apenas para visualizacao; "
+                      "nao e autoridade de estado.")
                 return st
         except (OSError, json.JSONDecodeError):
             pass
-    
+
     return _empty_state()
 
 
@@ -199,9 +291,14 @@ def _ensure_stages(state: dict) -> None:
 
 
 def save_state(root: Path, state: dict) -> None:
-    _ensure_stages(state)
-    state["updated_at"] = now_iso()
-    _atomic_write(state_path(root), json.dumps(state, ensure_ascii=False, indent=2) + "\n")
+    """DEPRECADO: o painel nao grava estado (fonte unica autoritativa = motor).
+
+    Qualquer chamada aqui e um erro de desenho: o estado exibido e derivado do
+    motor em logs/auto/pipeline-engine-state.json; escrever aqui duplicaria
+    transicoes. Existe apenas para nao quebrar importacoes antigas.
+    """
+    print("[pipeline_status] AVISO: save_state() descontinuado; o painel e "
+          "somente leitura. Use scripts/pipeline_engine.py para transicoes.")
 
 
 def append_log(state: dict, msg: str) -> None:
@@ -742,7 +839,7 @@ __STAGES__
 __LOGS__
   </div>
 
-  <footer>fonte: logs/auto/pipeline-state.json &middot; gerado por scripts/pipeline_status.py</footer>
+  <footer>fonte: logs/auto/pipeline-engine-state.json (motor autoritativo) &middot; painel: scripts/pipeline_status.py</footer>
 </body>
 </html>
 """
@@ -780,68 +877,61 @@ def write_json(status: dict, root: Path) -> Path:
 # --------------------------------------------------------------------------- #
 
 def cmd_begin(root: Path, feature: str) -> int:
-    state = load_state(root)
-    state["feature"] = feature
-    state["status"] = "running"
-    state["started_at"] = now_iso()
-    _ensure_stages(state)
-    for s in state["stages"]:
-        s.update(status="pending", detail="", updated_at=None)
-    append_log(state, f"pipeline iniciado para {feature}")
-    save_state(root, state)
+    """Reinicia o motor autoritativo para uma feature (reset real, nao simulacao)."""
+    st = engine.load_engine_state(root)
+    st.update({
+        "version": 1, "feature": feature, "stage": "gate_zero", "status": "pending",
+        "agent": None, "session_id": None, "attempt": 0,
+        "dispatched_at": None, "acknowledged_at": None, "last_heartbeat": None,
+        "completed_at": None, "gate_command": None, "exit_code": None,
+        "log_path": None, "artifacts": [], "error_class": None, "error_message": None,
+        "history": [],
+    })
+    engine.save_engine_state(root, st)
     write_html(build_status(root), root, derive_features(root))
-    print(f"[pipeline] iniciado: {feature}")
+    print(f"[pipeline] motor resetado para {feature}")
     return 0
 
 
 def cmd_stage(root: Path, feature: str, stage: str, new_status: str, note: str | None) -> int:
-    state = load_state(root)
     if stage not in STAGE_BY_ID:
         print(f"[pipeline] ETAPA INVALIDA: {stage} (use: {', '.join(STAGE_BY_ID)})")
         return 2
-    if not state.get("feature"):
-        state["feature"] = feature
-        state["status"] = "running"
-        state["started_at"] = now_iso()
-    set_stage(state, stage, new_status, note)
-    if new_status == "failed":
-        state["status"] = "failed"
-    elif state["status"] == "failed":
-        state["status"] = "running"
-    verb = {"running": "em execucao", "done": "concluida", "failed": "FALHOU"}[new_status]
-    append_log(state, f"etapa {stage} {verb}" + (f" - {note}" if note else ""))
-    save_state(root, state)
+    if new_status == "running":
+        # Transicao real de despacho via motor.
+        rc = engine.cmd_dispatch(root, feature, stage, STAGE_BY_ID[stage]["agent"])
+    elif new_status == "failed":
+        # Transicao real de falha via motor.
+        rc = engine.cmd_fail(root, "gate_failed", note or "falha registrada manualmente")
+    elif new_status == "done":
+        # NAO simula conclusao: exige fluxo do motor (gate aprovado).
+        print("[pipeline] recusado: 'done' e' descontinuado; conclusao exige gate aprovado.")
+        return 2
+    else:
+        rc = 2
     write_html(build_status(root), root, derive_features(root))
-    print(f"[pipeline] {feature}: {stage} -> {verb}")
-    return 0
+    return rc
 
 
 def cmd_finish(root: Path, feature: str) -> int:
-    state = load_state(root)
-    state["feature"] = feature
-    state["status"] = "done"
-    _ensure_stages(state)
-    for s in state["stages"]:
-        if s.get("status") in ("pending", "running"):
-            s["status"] = "done"
-            s["updated_at"] = now_iso()
-    append_log(state, f"pipeline concluido para {feature}")
-    save_state(root, state)
+    """Nao simula conclusao; exige que o motor reporte status='completed'."""
+    st = engine.load_engine_state(root)
+    if st.get("status") != "completed":
+        print(f"[pipeline] recusado: conclusao exige status 'completed' do motor (gate aprovado). status={st.get('status')}")
+        return 2
     write_html(build_status(root), root, derive_features(root))
     print(f"[pipeline] concluido: {feature}")
     return 0
 
 
 def cmd_idle(root: Path) -> int:
-    state = load_state(root)
-    state.update(feature=None, status="idle", started_at=None)
-    _ensure_stages(state)
-    for s in state["stages"]:
-        s.update(status="pending", detail="", updated_at=None)
-    append_log(state, "pipeline ocioso")
-    save_state(root, state)
+    """Reset autoritativo do motor para idle (real state reset)."""
+    st = engine.load_engine_state(root)
+    st.update({"feature": None, "stage": None, "status": "idle", "agent": None,
+               "session_id": None, "attempt": 0, "history": []})
+    engine.save_engine_state(root, st)
     write_html(build_status(root), root, derive_features(root))
-    print("[pipeline] ocioso")
+    print("[pipeline] motor resetado (idle)")
     return 0
 
 

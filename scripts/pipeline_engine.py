@@ -82,6 +82,7 @@ def load_engine_state(root: Path) -> dict:
         "status": "pending",
         "agent": None,
         "session_id": None,
+        "real_session_id": None,  # ID real do OpenCode capturado pelos eventos JSON
         "attempt": 0,
         "dispatched_at": None,
         "acknowledged_at": None,

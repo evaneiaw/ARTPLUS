@@ -16,7 +16,8 @@ param(
     [int]$MaxModules = 8,
     [int]$PerModuleMinutes = 50,
     [switch]$IncludeDone,
-    [switch]$DryRun
+    [switch]$DryRun,
+    [string]$Feature  # Feature F-### para executar via auto_pipeline.py (executor real)
 )
 
 $ErrorActionPreference = 'Stop'
@@ -38,12 +39,18 @@ function Write-Log([string]$Text) {
     Add-Content -Path (Join-Path $LogDir "runner-$Stamp.log") -Value $line -Encoding UTF8
 }
 
-$queueArgs = @((Join-Path $PSScriptRoot 'auto_queue.py'), '--limit', $MaxModules)
-if ($IncludeDone) { $queueArgs += '--include-done' }
-$modules = & python @queueArgs
-if ($LASTEXITCODE -ne 0 -or -not $modules) {
-    Write-Log 'fila vazia ou auto_queue.py falhou'
-    exit 1
+if ($Feature) {
+    # Execucao via executor central real (auto_pipeline.py).
+    $modules = @($Feature)
+    Write-Log "modo executor real: feature $Feature"
+} else {
+    $queueArgs = @((Join-Path $PSScriptRoot 'auto_queue.py'), '--limit', $MaxModules)
+    if ($IncludeDone) { $queueArgs += '--include-done' }
+    $modules = & python @queueArgs
+    if ($LASTEXITCODE -ne 0 -or -not $modules) {
+        Write-Log 'fila vazia ou auto_queue.py falhou'
+        exit 1
+    }
 }
 
 $header = @(
@@ -89,10 +96,17 @@ foreach ($module in $modules) {
     }
 
     $argumentString = '-NoProfile -ExecutionPolicy Bypass -File "{0}" run --agent orquestrador --dir "{1}" --command auto "{2} --{3}"' -f $Opencode, $Root, $module, $Mode
-    Write-Log "comando: powershell $argumentString"
-
-    $process = Start-Process powershell -ArgumentList $argumentString -WorkingDirectory $Root `
-        -WindowStyle Hidden -RedirectStandardOutput $log -RedirectStandardError $err -PassThru
+    if ($Feature) {
+        # Modo executor real: invoca auto_pipeline.py com o codigo da feature.
+        $executor = Join-Path $PSScriptRoot 'auto_pipeline.py'
+        Write-Log "comando: python $executor --feature $module"
+        $process = Start-Process python -ArgumentList @($executor, '--feature', $module) -WorkingDirectory $Root `
+            -WindowStyle Hidden -RedirectStandardOutput $log -RedirectStandardError $err -PassThru
+    } else {
+        Write-Log "comando: powershell $argumentString"
+        $process = Start-Process powershell -ArgumentList $argumentString -WorkingDirectory $Root `
+            -WindowStyle Hidden -RedirectStandardOutput $log -RedirectStandardError $err -PassThru
+    }
 
     $process | Wait-Process -Timeout ($PerModuleMinutes * 60) -ErrorAction SilentlyContinue
     $process.Refresh()

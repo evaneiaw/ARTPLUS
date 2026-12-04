@@ -3,7 +3,7 @@ description: Abre o painel HTML do pipeline /auto (luzes vermelho/amarelo/verde)
 agent: orquestrador
 ---
 
-Painel visual do pipeline `/auto` do ArtPlus (ArtPro+ v24.03.10017). Use quando o usuário pedir "processo", "/processo" ou quiser ver o que está acontecendo durante a execução do `/auto F-###`.
+Painel visual do pipeline `/auto` do ArtPlus (ArtPro+ v24.03.10017). Use quando o usuário pedir "processo", "/html" ou quiser ver o que está acontecendo durante a execução do `/auto F-###`.
 
 ```
 ALVO: abrir docs/status/pipeline.html no navegador do OpenCode Desktop
@@ -16,7 +16,7 @@ FALHA: se o navegador nao estiver anexado, reporte e mostre o painel --text
 
 ## Passo 0 — geração do painel (uma única vez)
 
-O painel é gerado uma única vez ao executar o comando. O estado atual do pipeline é lido do arquivo `logs/auto/pipeline-state.json` e renderizado em `docs/status/pipeline.html`.
+O painel é gerado uma única vez ao executar o comando. O estado atual do pipeline é lido do arquivo `logs/auto/pipeline-engine-state.json` (preferido) ou `logs/auto/pipeline-state.json` (legacy) e renderizado em `docs/status/pipeline.html`.
 
 Rode (allowed no orquestrador):
 
