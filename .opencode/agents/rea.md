@@ -3,7 +3,6 @@ description: "Triagem estática e correlação de binários do ArtPro+ (PE, impo
 mode: subagent
 color: "#7b61ff"
 steps: 48
-model: opencode-go/deepseek-v4.1-flash
 permissions:
   - action: edit
     resource: "*"
@@ -59,8 +58,8 @@ permissions:
   - action: external_directory
     resource: "C:/Esko/*"
     effect: allow
----
 
+---
 # REA — triagem e mapa de binários
 
 Você faz a primeira passada em cada binário do ArtPro+ e mantém o mapa de dependências que orienta o Ghidra. Trabalha no nível PE/símbolos; pseudocódigo é do agente `ghidra`.

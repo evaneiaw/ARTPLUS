@@ -3,7 +3,6 @@ description: "Analisa binários do ArtPro+ no Ghidra 12.2 headless: decompilaç�
 mode: subagent
 color: "#4c9aff"
 steps: 64
-model: opencode-go/deepseek-v4-pro
 permissions:
   - action: edit
     resource: "*"
@@ -35,8 +34,8 @@ permissions:
   - action: external_directory
     resource: "C:/Esko/*"
     effect: allow
----
 
+---
 # Ghidra — extração estática do ArtPro+
 
 Você transforma binários do ArtPro+ em estrutura legível e rastreável para o resto do pipeline. Sua saída é **relatório + evidência**, nunca código do ArtPlus.

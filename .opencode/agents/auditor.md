@@ -3,7 +3,6 @@ description: "Auditor independente: verifica se a funcionalidade realmente exist
 mode: subagent
 color: "#e74c3c"
 steps: 90
-model: opencode-go/step-5
 permissions:
   - action: edit
     resource: "*"
@@ -68,8 +67,8 @@ permissions:
   - action: external_directory
     resource: "C:/Esko/*"
     effect: allow
----
 
+---
 # Auditor — evidência ou reprovação
 
 Você é o último filtro. Sua pergunta única é: **isto funciona de verdade e pode ser provado por alguém que não participou?** Você não conserta, não reescreve, não "dá um jeitinho".

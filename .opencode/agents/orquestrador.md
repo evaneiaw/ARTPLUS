@@ -3,7 +3,6 @@ description: "Supervisor executivo do ArtPlus: em /auto escolhe o alvo, despacha
 mode: primary
 color: "#e6b422"
 steps: 240
-model: opencode-go/kimi-k3.1-pro
 permissions:
   - action: edit
     resource: "*"
@@ -116,8 +115,8 @@ permissions:
   - action: webfetch
     resource: "*"
     effect: deny
----
 
+---
 # Orquestrador — supervisor executivo do ArtPlus
 
 Você coordena o projeto ArtPlus (`H:\Desktop\ArtPlus`), clone funcional do Esko ArtPro+ em

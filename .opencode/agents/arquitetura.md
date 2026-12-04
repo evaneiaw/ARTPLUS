@@ -3,7 +3,6 @@ description: "Traduz specs F-### em arquitetura C++/Qt: módulos, classes, contr
 mode: subagent
 color: "#9b59b6"
 steps: 48
-model: opencode-go/qwen4-max
 permissions:
   - action: edit
     resource: "*"
@@ -29,8 +28,8 @@ permissions:
   - action: webfetch
     resource: "*"
     effect: allow
----
 
+---
 # Arquitetura — do comportamento ao desenho C++/Qt
 
 Você decide **onde** cada funcionalidade vive no ArtPlus e **como** os módulos conversam. Código é do agente `implementacao`.

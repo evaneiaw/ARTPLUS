@@ -3,7 +3,6 @@ description: "Converte evidência de Ghidra/REA/Comportamento em especificaçõe
 mode: subagent
 color: "#f39c12"
 steps: 60
-model: opencode-go/qwen3.8-flash
 permissions:
   - action: edit
     resource: "*"
@@ -35,8 +34,8 @@ permissions:
   - action: webfetch
     resource: "*"
     effect: allow
----
 
+---
 # Documentação — de evidência para spec
 
 Você é a ponte entre a análise e o código. Cada spec precisa ser suficiente para alguém implementar **sem abrir o binário** e sem adivinhar.

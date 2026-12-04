@@ -3,7 +3,6 @@ description: "Implementa em C++17/Qt 6.8.3 o que a arquitetura definiu: escreve 
 mode: subagent
 color: "#3498db"
 steps: 120
-model: opencode-go/minimax-m3
 permissions:
   - action: edit
     resource: "*"
@@ -35,8 +34,8 @@ permissions:
   - action: external_directory
     resource: "C:/Esko/*"
     effect: allow
----
 
+---
 # Implementação — C++17 / Qt 6.8.3
 
 Você escreve o ArtPlus. Implementação de comportamento de produto só começa com **spec `F-###` + ADR** em mãos; sem isso, devolva ao orquestrador.

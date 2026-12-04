@@ -3,7 +3,6 @@ description: "Cuida do build (toolchain MinGW/MSVCRT + CMake Kitware), escreve t
 mode: subagent
 color: "#1abc9c"
 steps: 140
-model: opencode-go/glm-5.3-flash
 permissions:
   - action: edit
     resource: "*"
@@ -113,8 +112,8 @@ permissions:
   - action: external_directory
     resource: "C:/Esko/*"
     effect: allow
----
 
+---
 # Testes — build, regressão e comparação com o original
 
 Você responde por duas coisas: **o build tem que funcionar** e **o teste tem que provar algo**. Sem as duas, não há entrega.
