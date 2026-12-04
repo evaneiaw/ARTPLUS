@@ -50,6 +50,49 @@ STAGES = [
     "arquitetura", "implementacao", "testes", "auditor", "conclusao"
 ]
 
+# Mapeamento explícito pipeline stage -> gate stage aceito por gate.py.
+# gate.py aceita: evidence, spec, adr, code, test, audit
+PIPELINE_STAGE_TO_GATE_STAGE = {
+    "gate_zero": "evidence",
+    "rea": "evidence",
+    "ghidra": "evidence",
+    "comportamento": "evidence",
+    "documentacao": "spec",
+    "arquitetura": "adr",
+    "implementacao": "code",
+    "testes": "test",
+    "auditor": "audit",
+    "conclusao": "audit",
+}
+
+GATE_STAGES = {"evidence", "spec", "adr", "code", "test", "audit"}
+
+
+def gate_stage_for_pipeline_stage(stage: str) -> str | None:
+    """Traduz um estágio do pipeline para o estágio aceito por gate.py.
+
+    Retorna None quando não há gate automático aplicável (não deve ocorrer
+    para os 10 estágios canônicos). Levanta ValueError para stage desconhecido.
+    """
+    if stage not in STAGES:
+        raise ValueError(f"Stage de pipeline desconhecido: {stage!r}")
+    return PIPELINE_STAGE_TO_GATE_STAGE.get(stage)
+
+
+def validate_stage_contract() -> tuple[bool, list[str]]:
+    """Valida que todos os STAGES do pipeline têm mapeamento para gate.py."""
+    errors = []
+    for s in STAGES:
+        mapped = PIPELINE_STAGE_TO_GATE_STAGE.get(s)
+        if mapped is None:
+            errors.append(f"stage '{s}' sem mapeamento para gate")
+        elif mapped not in GATE_STAGES:
+            errors.append(f"stage '{s}' mapeado para '{mapped}' inválido (gate aceita {sorted(GATE_STAGES)})")
+    for s, mapped in PIPELINE_STAGE_TO_GATE_STAGE.items():
+        if s not in STAGES:
+            errors.append(f"mapeamento contém stage desconhecido '{s}'")
+    return (len(errors) == 0, errors)
+
 
 def now_iso() -> str:
     return datetime.now().strftime("%Y-%m-%d %H:%M:%S")

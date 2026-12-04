@@ -54,6 +54,15 @@ import sys
 import tempfile
 import xml.etree.ElementTree as ET
 
+# Semantica unica de HALT (compartilhada com auto_pipeline.check_halt).
+# none = sem HALT; global = suspensao total; reduced = apenas features listadas.
+try:  # pragma: no cover - import defensivo para execucao como script/modulo
+    from halt_scope import halt_mode as _halt_mode
+    from halt_scope import blocked_features as _scope_blocked_features
+except Exception:  # pragma: no cover
+    _halt_mode = None
+    _scope_blocked_features = None
+
 # Permite que o --selftest rode o próprio gate contra um repositório temporário
 # sem jamais tocar o repositório real.
 _DEFAULT_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -113,6 +122,24 @@ STATE_ALIASES = {
     "fora-do-escopo-v24": "fora-do-escopo-v24",
 }
 
+
+# Mapeamento do pipeline /auto (scripts/pipeline_engine.py STAGES) para os
+# estágios aceitos por este gate (--stage). Garante contrato simétrico: o
+# executor despacha uma stage e recebe de volta um rc de um estágio do gate.
+_PIPELINE_TO_GATE = {
+    "gate_zero": "evidence",
+    "rea": "evidence",
+    "ghidra": "evidence",
+    "comportamento": "evidence",
+    "documentacao": "spec",
+    "arquitetura": "adr",
+    "implementacao": "code",
+    "testes": "test",
+    "auditor": "audit",
+    "conclusao": "audit",
+}
+
+GATE_STAGE_CHOICES = ["evidence", "spec", "adr", "code", "test", "audit"]
 
 def fail(msg):
     raise RuntimeError(msg)
@@ -327,6 +354,14 @@ def find_cap(cap, fid_dir):
 
 
 def check_halt():
+    """True se existe HALT declarado (global ou escopo reduzido).
+
+    O modo (global/reduced) e' decidido por halt_scope.halt_mode. Este predicado
+    preserva o contrato historico de --halt/--all (rc=2 quando ha HALT), mas a
+    checagem por feature/etapa usa a semantica de escopo abaixo.
+    """
+    if _halt_mode is not None:
+        return _halt_mode(REPO) != "none"
     return os.path.exists(HALT_FILE)
 
 
@@ -752,6 +787,9 @@ def audit_errors(fid):
 
 
 def blocked_features():
+    """Features bloqueadas por HALT/BLOQUEIOS (mesma visao do auto_pipeline)."""
+    if _scope_blocked_features is not None:
+        return _scope_blocked_features(REPO)
     result = set()
     # --- Parse BLOQUEIOS.md active table ---
     if os.path.exists(BLOQUEIOS):
@@ -1532,7 +1570,7 @@ def main():
     ap.add_argument("--halt", action="store_true")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--feature")
-    ap.add_argument("--stage", choices=["evidence", "spec", "adr", "code", "test", "audit"])
+    ap.add_argument("--stage", choices=GATE_STAGE_CHOICES + list(_PIPELINE_TO_GATE.keys()))
     ap.add_argument("--inventory", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--build", action="store_true", help="executa build real em build_audit")
@@ -1540,6 +1578,12 @@ def main():
     ap.add_argument("--emit-token", action="store_true", help="imprime o token de auditoria")
     ap.add_argument("--selftest", action="store_true", help="testa o próprio gate")
     args = ap.parse_args()
+    # Normaliza estágio pipeline -> estágio gate se necessário.
+    # Permite que o pipeline /auto envie seus estágios internos e o gate
+    # entenda automaticamente.
+    if args.stage in _PIPELINE_TO_GATE:
+        args.stage = _PIPELINE_TO_GATE[args.stage]
+
     _JSON_MODE = bool(args.json)
 
     # Infraestrutura de gate não é avanço de funcionalidade: roda mesmo sob HALT.
@@ -1561,9 +1605,9 @@ def main():
 
     halt = check_halt()
     if halt and not args.inventory:
-        print("HALT ATIVO — gate bloqueia avanço de funcionalidade (docs/agents/HALT.md).")
+        print("HALT ATIVO - gate bloqueia avanco de funcionalidade (docs/agents/HALT.md).")
         if args.stage:
-            print("(verificação de etapa permitida; o avanço continua bloqueado)")
+            print("(verificacao de etapa permitida; o avanco continua bloqueado)")
 
     version_ok, version_details = check_version()
     if not args.json:
@@ -1605,9 +1649,16 @@ def main():
         if not args.feature:
             print("erro de uso: --stage exige --feature F-###")
             return 3
+        mode = _halt_mode(REPO) if _halt_mode is not None else ("global" if check_halt() else "none")
+        if mode == "global":
+            print("\nHALT GLOBAL ATIVO: nenhuma funcionalidade pode avancar.")
+            return 2
+        if args.feature in blocked_features():
+            print(f"\nHALT escopado: {args.feature} esta bloqueada; avanco bloqueado.")
+            return 2
         stage_ok = not results.get(args.feature, {}).get("gates", {}).get(args.stage, ["x"])
         if halt:
-            print("\nHALT ATIVO: verificação registrada; avanço de funcionalidade bloqueado.")
+            print(f"\nHALT com escopo reduzido ativo: {args.feature} fora do escopo bloqueado; verificacao registrada.")
         return 0 if (stage_ok and version_ok) else 1
 
     if halt and not args.inventory:

@@ -50,6 +50,7 @@ for _p in (str(REPO_ROOT), str(REPO_ROOT / "scripts")):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
+from halt_scope import halt_mode, blocked_features
 from opencode_adapter import OpenCodeAdapter
 from pipeline_engine import (
     cmd_dispatch,
@@ -123,15 +124,14 @@ def task_prompt(stage: str, feature: str, session_id: str) -> str:
     """Prompt entregue ao agente OpenCode para executar uma stage."""
     agent = stage_to_agent(stage)
     return (
-        f"Execute a stage '{stage}' para a feature {feature}.\n"
-        f"Agente responsavel: {agent}\n"
-        f"Session ID do pipeline: {session_id}.\n\n"
-        "Realize todos os passos necessarios para a etapa acima.\n"
-        "Ao concluir, registre imediatamente:\n"
-        f"  python scripts/pipeline_engine.py complete --feature {feature} --stage {stage}\n"
-        "e informe o resultado no log.\n"
-        "Nao marque como concluida sem execucao real e aprovacao do gate.\n"
-        "Consulte docs/agents/AUTOPILOT.md e a spec da feature para orientacao.\n"
+        f"Execute a etapa '{stage}' da feature {feature} (agente responsavel: {agent}).\n"
+        f"ID interno do pipeline (rastreabilidade; nao e sessao OpenCode): {session_id}.\n\n"
+        "Ambiente nao interativo:\n"
+        "- Nao faca perguntas, nao peca confirmacao e nao aguarde entrada do usuario.\n"
+        "- Nao reexecute o autopiloto (auto_pipeline.py) e nao rode gate.py: o executor\n"
+        "  central ja executa o gate e registra o estado.\n"
+        "- Execute o trabalho da etapa conforme a spec/ADR aplicavel e encerre.\n"
+        "Ao terminar, responda apenas: STAGE_OK\n"
     )
 
 
@@ -143,7 +143,7 @@ def validate_preflight(root: Path) -> bool:
         return True
     try:
         result = subprocess.run(
-            [sys.executable, str(script)],
+            [sys.executable, str(script), "--root", str(root)],
             cwd=str(root), capture_output=True, text=True, timeout=600,
         )
         return result.returncode == 0
@@ -152,31 +152,63 @@ def validate_preflight(root: Path) -> bool:
         return False
 
 
-def check_halt(root: Path) -> bool:
-    """Verifica HALT via gate.py --halt. True se NÃO há bloqueio global."""
-    gate = root / "scripts" / "gate.py"
-    if not gate.is_file():
+def check_halt(root: Path, feature: Optional[str] = None) -> bool:
+    """Verifica HALT. True se NAO ha bloqueio que impeça esta execucao.
+
+    Semantica unica compartilhada com gate.py (scripts/halt_scope.py):
+    - sem HALT.md            -> prossegue.
+    - HALT global            -> bloqueia qualquer feature.
+    - HALT de escopo reduzido -> bloqueia apenas as features listadas em
+      HALT.md/BLOQUEIOS.md; as demais prosseguem.
+    HALT.md sem marcador explicito e tratado como global (conservador).
+    """
+    mode = halt_mode(root)
+    if mode == "none":
         return True
-    try:
-        result = subprocess.run(
-            [sys.executable, str(gate), "--halt"],
-            cwd=str(root), capture_output=True, text=True, timeout=300,
-        )
-        if result.returncode == 2:
-            print("[auto_pipeline] HALT ativo (bloqueio global); cancelando ciclo.")
+    if mode == "global":
+        print("[auto_pipeline] HALT global ativo; cancelando ciclo.")
+        return False
+
+    blocked = blocked_features(root)
+    if feature:
+        if feature.upper() in blocked:
+            print(f"[auto_pipeline] HALT/bloqueio ativo para {feature}; cancelando ciclo desta feature.")
             return False
-        return True
-    except subprocess.TimeoutExpired:
+        print(f"[auto_pipeline] HALT com escopo reduzido ativo; {feature} nao esta no escopo bloqueado. Prosseguindo.")
         return True
 
+    # Sem feature especifica (--next/status): selecao ja pula bloqueadas.
+    print("[auto_pipeline] HALT com escopo reduzido ativo (sem alvo especifico); prosseguindo (selecao pulara bloqueadas).")
+    return True
 
-def run_gate(feature: str, stage: str) -> Tuple[int, Optional[str], Optional[str]]:
-    """Executa gate.py --feature F-### --stage <stage>."""
-    gate = Path(__file__).parents[1] / "scripts" / "gate.py"
-    cmd = [sys.executable, str(gate), "--feature", feature, "--stage", stage]
+
+def run_gate(feature: str, stage: str, root: Optional[Path] = None) -> Tuple[int, Optional[str], Optional[str]]:
+    """Executa gate.py --feature F-### --stage <stage>.
+
+    Se ``root`` for fornecido, o root será usado como base e o stage será
+    traduzido via ``pipeline_engine.gate_stage_for_pipeline_stage`` antes da
+    chamada a gate.py. Isso permite que stages do pipeline (gate_zero, rea, ghidra,
+    ...) sejam convertidos automaticamente para os estágios que gate.py aceita
+    (evidence, spec, adr, code, test, audit).
+    """
+    root = root or Path(__file__).parents[1]
+    # Traduz stage se for um estágio válido do pipeline
+    mapped_stage = stage
+    try:
+        from scripts.pipeline_engine import gate_stage_for_pipeline_stage
+        mapped_stage = gate_stage_for_pipeline_stage(stage)
+        if mapped_stage is None:
+            # Stage desconhecido: tenta original, mas avisa
+            print(f"[auto_pipeline] aviso: stage '{stage}' sem mapeamento; tentativa original.")
+    except Exception:
+        # Se pipeline_engine ainda não estiver importável, usa o original
+        pass
+
+    gate = root / "scripts" / "gate.py"
+    cmd = [sys.executable, str(gate), "--feature", feature, "--stage", mapped_stage]
     try:
         result = subprocess.run(cmd, capture_output=True, text=True,
-                                cwd=str(Path(__file__).parents[1]), timeout=600)
+                                cwd=str(root), timeout=600)
         return result.returncode, result.stdout, result.stderr
     except subprocess.TimeoutExpired:
         return -1, "timeout", "timeout waiting for gate"
@@ -230,7 +262,46 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
     state = load_engine_state(root)
     print(f"[auto_pipeline] iniciando feature={feature} root={root}")
 
-    if _terminal(state.get("status", "pending")):
+    # Se o estado em disco pertence a outra feature, inicia estado novo para a feature pedida.
+    state_feature = state.get("feature")
+    if state_feature and state_feature != feature:
+        old_status = state.get("status", "pending")
+        if not _terminal(old_status):
+            print(f"[auto_pipeline] aviso: estado atual e de {state_feature} ({old_status}); "
+                  f"trocando para {feature} por solicitacao explicita.")
+        state = {
+            "version": 1,
+            "feature": feature,
+            "stage": resume_stage or "gate_zero",
+            "status": "pending",
+            "agent": None,
+            "session_id": None,
+            "attempt": 0,
+            "dispatched_at": None,
+            "acknowledged_at": None,
+            "last_heartbeat": None,
+            "completed_at": None,
+            "gate_command": None,
+            "exit_code": None,
+            "log_path": None,
+            "artifacts": [],
+            "error_class": None,
+            "error_message": None,
+            "history": [],
+            "updated_at": now_iso(),
+        }
+        save_engine_state(root, state)
+        print(f"[auto_pipeline] novo estado inicializado para {feature}.")
+    elif not state_feature:
+        # estado vazio/legado: vincula à feature pedida
+        state["feature"] = feature
+        if not state.get("stage"):
+            state["stage"] = resume_stage or "gate_zero"
+        if not state.get("status"):
+            state["status"] = "pending"
+        save_engine_state(root, state)
+
+    if state.get("feature") == feature and _terminal(state.get("status", "pending")):
         print(f"[auto_pipeline] feature {feature} ja terminal: {state.get('status')}")
         return state.get("status", "pending")
 
@@ -281,52 +352,93 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
                       or f"ses_{feature}_{current_stage}_{attempts}")
         prompt = task_prompt(current_stage, feature, session_id)
 
-        ok, pipeline_session_id, _ = adapter.start_agent(agent_name, prompt, session_id=session_id)
+        ok, pipeline_session_id, real_session_id = adapter.start_agent(agent_name, prompt, session_id=session_id)
         if not ok:
-            print(f"[auto_pipeline] falha ao iniciar agente {agent_name} para {feature}@{current_stage}")
+            # Tenta classificar erro real (ex.: model unavailable / auth) a partir do resultado capturado.
+            last = getattr(adapter, "_last_result", None)
+            classify = getattr(adapter, "classify_error", None)
+            err = classify(last) if (callable(classify) and last is not None) else None
+            err_class = (err or {}).get("class", "mcp_error")
+            err_msg = (err or {}).get("message", f"Nao foi possivel iniciar o agente {agent_name} para {feature}@{current_stage}")
+            print(f"[auto_pipeline] falha ao iniciar agente {agent_name} para {feature}@{current_stage} (class={err_class}): {err_msg}")
             attempts += 1
             decision = _retry_or_block(
-                root, feature, current_stage, attempts, "mcp_error",
-                f"Nao foi possivel iniciar o agente {agent_name} para {feature}@{current_stage}")
+                root, feature, current_stage, attempts, err_class,
+                f"Nao foi possivel iniciar o agente {agent_name} para {feature}@{current_stage}: {err_msg}")
             if decision == "blocked":
                 return "blocked"
             continue  # retry
 
-        # ACK real: confirma que o agente foi iniciado e vincula a sessao.
+        # Sessao real confirmada pelo adapter (evento JSON com sessionID) antes do ACK.
+        # Sem sessionID real NAO ha ACK, NAO ha espera e NAO ha gate: falha real.
+        if not real_session_id:
+            st = load_engine_state(root)
+            st["real_session_id"] = None
+            save_engine_state(root, st)
+            err_class = "session_lost"
+            err_msg = "Sessao real OpenCode nao confirmada no inicio (sem sessionID nos eventos)"
+            print(f"[auto_pipeline] falha: {err_msg} (class={err_class})")
+            attempts += 1
+            decision = _retry_or_block(
+                root, feature, current_stage, attempts, err_class,
+                f"{err_msg} para {agent_name} em {feature}@{current_stage}")
+            if decision == "blocked":
+                return "blocked"
+            continue  # retry sem ACK
+
+        st = load_engine_state(root)
+        st["real_session_id"] = real_session_id
+        st["real_session_confirmed_at"] = now_iso()
+        save_engine_state(root, st)
+        print(f"[auto_pipeline] sessao real OpenCode confirmada no start: {real_session_id}")
+
+        # ACK real: SOMENTE apos sessao OpenCode real confirmada.
         cmd_ack(root, session_id=session_id)
 
         # Aguarda conclusao do agente.
         result, wstatus = adapter.wait_completion(timeout=AGENT_TIMEOUT)
 
-        # Captura e registra o session_id real do OpenCode (se encontrado)
-        real_session_id = None
+        # Consolida session_id real do resultado final (se vier).
         if result and isinstance(result, dict):
-            real_session_id = result.get("session_id")
-            if real_session_id:
+            result_sid = result.get("session_id")
+            if result_sid:
+                real_session_id = result_sid
                 st = load_engine_state(root)
                 st["real_session_id"] = real_session_id
                 save_engine_state(root, st)
-                print(f"[auto_pipeline] sessao real OpenCode capturada: {real_session_id}")
-            else:
-                st = load_engine_state(root)
-                st["real_session_id"] = None
-                # Marca explicitamente ausencia de sessao real
-                st["error_class"] = "real_session_missing"
-                st["error_message"] = "Sessao real OpenCode nao identificada nos eventos JSON"
-                save_engine_state(root, st)
-                print(f"[auto_pipeline] aviso: sessao real OpenCode nao encontrada (real_session_missing)")
+                print(f"[auto_pipeline] sessao real OpenCode confirmada no resultado: {real_session_id}")
+        if not real_session_id:
+            st = load_engine_state(root)
+            st["real_session_id"] = None
+            st["error_class"] = "real_session_missing"
+            st["error_message"] = "Sessao real OpenCode nao identificada nos eventos JSON"
+            save_engine_state(root, st)
+            print(f"[auto_pipeline] aviso: sessao real OpenCode nao encontrada (real_session_missing)")
 
         # Heartbeat real apos retorno do agente.
         cmd_heartbeat(root)
 
         # Detecta falha do agente (timeout, exit != 0, evento de erro).
+        # Exit code 0 NAO e prova de sucesso quando ha has_error/erro de execucao.
         if adapter.detect_failure(result):
+            classify = getattr(adapter, "classify_error", None)
+            err = classify(result) if callable(classify) else None
+            if not err:
+                # fallback compativel
+                if wstatus == "timed_out" or (isinstance(result, dict) and result.get("timed_out")):
+                    err = {"class": "timeout", "message": "timeout"}
+                else:
+                    err = {"class": "mcp_error", "message": "falha desconhecida"}
+            err_class = err.get("class", "mcp_error")
+            err_msg = err.get("message", "")
             exit_code = result.get("exit_code") if isinstance(result, dict) else 1
-            print(f"[auto_pipeline] agente falhou ({wstatus}, exit={exit_code}) para {feature}@{current_stage}")
+            if exit_code == 0:
+                exit_code = 1  # normaliza: erro real apesar de exit 0
+            print(f"[auto_pipeline] agente falhou (class={err_class}, wstatus={wstatus}, exit={exit_code}) para {feature}@{current_stage}: {err_msg}")
             attempts += 1
             decision = _retry_or_block(
-                root, feature, current_stage, attempts, "gate_failed",
-                f"Agente falhou para {current_stage}: exit={exit_code} ({wstatus})",
+                root, feature, current_stage, attempts, err_class,
+                f"Agente falhou ({err_class}) para {current_stage}: {err_msg} (wstatus={wstatus}, exit={exit_code})",
                 gate_command=f"python scripts/gate.py --feature {feature} --stage {current_stage}",
                 exit_code=exit_code)
             if decision == "blocked":
@@ -334,7 +446,11 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
             continue  # retry mesma etapa
 
         # Agente retornou; agora gate.py decide de fato.
-        rc_gate, _gate_out, _gate_err = run_gate(feature, current_stage)
+        try:
+            rc_gate, _gate_out, _gate_err = run_gate(feature, current_stage, root=root)
+        except TypeError:
+            # Compatibilidade com dublês de teste que aceitam (feature, stage).
+            rc_gate, _gate_out, _gate_err = run_gate(feature, current_stage)
         print(f"[auto_pipeline] gate {feature}@{current_stage} rc={rc_gate}")
 
         if rc_gate == 0:
@@ -438,11 +554,12 @@ def main() -> int:
     parser.add_argument("--skip-preflight", action="store_true", help="Pular preflight (apenas para debug).")
     parser.add_argument("--halt-check", action="store_true", help="Verificar HALT antes de iniciar.")
     parser.add_argument("--skip-halt-check", action="store_true", help="Pular verificacao de HALT (apenas para debug).")
+    parser.add_argument("--root", default=None, type=str, help="Raiz do repitorio a validar (default: autodescoberto).")
     args = parser.parse_args()
     if args.max != 80:
         args.max_steps = args.max
 
-    root = Path(__file__).parents[1]
+    root = Path(args.root).resolve() if args.root else Path(__file__).parents[1]
 
     if args.status:
         state = load_engine_state(root)
@@ -476,7 +593,7 @@ def main() -> int:
     if not args.skip_preflight and not validate_preflight(root):
         print("[auto_pipeline] preflight falhou; abortando.")
         return 2
-    if not args.skip_halt_check and not check_halt(root):
+    if not args.skip_halt_check and not check_halt(root, feature):
         print("[auto_pipeline] HALT ativo; abortando.")
         return 2
 

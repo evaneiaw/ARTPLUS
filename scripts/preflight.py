@@ -8,9 +8,13 @@ e retorna 0 somente quando todos os itens obrigatórios passam.
 
 Uso:
     python scripts/preflight.py
+    python scripts/preflight.py --root H:/Desktop/ArtPlus-Sandbox
+
+Opções:
+    --root <caminho>   Raiz do repositório a validar (padrão: H:/Desktop/ArtPlus).
 
 Itens verificados:
-    1. `git rev-parse --show-toplevel` == H:/Desktop/ArtPlus (árvore canônica)
+    1. `git rev-parse --show-toplevel` == <root> (árvore canônica ou sandbox)
     2. branch atual == master (não HEAD destacado)
     3. contagem de entradas de `git status --short` (informativo: WIP de outras
        sessões não reprova o pré-voo)
@@ -24,11 +28,12 @@ Códigos de saída:
 
 from __future__ import annotations
 
+import argparse
 import os
 import subprocess
 import sys
 
-CANON_ROOT = "H:/Desktop/ArtPlus"
+CANON_ROOT_DEFAULT = "H:/Desktop/ArtPlus"
 CANON_BRANCH = "master"
 
 
@@ -39,10 +44,10 @@ def _utf8_stdout():
         pass
 
 
-def _run(cmd, timeout=600):
+def _run(cmd, timeout=600, cwd=None):
     """Executa cmd na árvore atual; retorna (exit, stdout, stderr)."""
     try:
-        p = subprocess.run(cmd, cwd=os.getcwd(), stdout=subprocess.PIPE,
+        p = subprocess.run(cmd, cwd=cwd or os.getcwd(), stdout=subprocess.PIPE,
                            stderr=subprocess.PIPE, timeout=timeout)
         out = (p.stdout or b"").decode("utf-8", "replace").strip()
         err = (p.stderr or b"").decode("utf-8", "replace").strip()
@@ -58,24 +63,35 @@ def _norm(path):
 
 
 def main():
+    parser = argparse.ArgumentParser(
+        description="Pré-voo de sessão do ArtPlus (AGENTS.md §10.5).")
+    parser.add_argument(
+        "--root",
+        default=CANON_ROOT_DEFAULT,
+        help="Raiz do repositório a validar (padrão: %(default)s).",
+    )
+    args = parser.parse_args()
+    root = args.root
+
     _utf8_stdout()
+    root_dir = root.replace("/", os.sep)
     items = []  # (nome, ok, detalhe)
     print("preflight — árvore canônica do ArtPlus")
-    print(f"esperado: {CANON_ROOT} (branch {CANON_BRANCH})")
+    print(f"esperado: {root} (branch {CANON_BRANCH})")
     print("-" * 72)
 
-    # 1. raiz canônica
-    code, out, err = _run(["git", "rev-parse", "--show-toplevel"])
+    # 1. raiz canônica (ou sandbox via --root)
+    code, out, err = _run(["git", "rev-parse", "--show-toplevel"], cwd=root_dir)
     if code != 0:
         items.append(("raiz", False, (err or "git falhou").splitlines()[0][:200]))
     else:
         actual = out.replace("\\", "/")
-        ok = _norm(actual) == _norm(CANON_ROOT)
+        ok = _norm(actual) == _norm(root)
         items.append(("raiz", ok, actual if ok else
-                      f"{actual} != {CANON_ROOT} (worktree/clone divergente)"))
+                      f"{actual} != {root} (worktree/clone divergente)"))
 
     # 2. branch master (não HEAD destacado)
-    code, out, err = _run(["git", "rev-parse", "--abbrev-ref", "HEAD"])
+    code, out, err = _run(["git", "rev-parse", "--abbrev-ref", "HEAD"], cwd=root_dir)
     if code != 0:
         items.append(("branch", False, (err or "git falhou").splitlines()[0][:200]))
     else:
@@ -84,12 +100,12 @@ def main():
         items.append(("branch", ok, detail))
 
     # 3. WIP (informativo — nunca reprova)
-    code, out, _ = _run(["git", "status", "--short"])
+    code, out, _ = _run(["git", "status", "--short"], cwd=root_dir)
     wip = len([ln for ln in out.splitlines() if ln.strip()]) if code == 0 else 0
     print(f"INFO  WIP: {wip} entrada(s) em git status --short (não reprova)")
 
     # 4. HEAD + data do último commit (informativo)
-    code, out, _ = _run(["git", "log", "-1", "--format=%H|%ad", "--date=iso"])
+    code, out, _ = _run(["git", "log", "-1", "--format=%H|%ad", "--date=iso"], cwd=root_dir)
     if code == 0 and "|" in out:
         sha, date = out.split("|", 1)
         print(f"INFO  HEAD {sha} ({date})")
@@ -97,7 +113,7 @@ def main():
         print("INFO  HEAD indisponível (git log falhou)")
 
     # 5. versão estrita
-    script = os.path.join(CANON_ROOT.replace("/", os.sep), "scripts", "check_version.py")
+    script = os.path.join(root_dir, "scripts", "check_version.py")
     if not os.path.exists(script):
         items.append(("versão", False, "scripts/check_version.py ausente"))
     else:
