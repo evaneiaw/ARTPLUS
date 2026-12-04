@@ -64,6 +64,8 @@ LIGHT = {
     "running": ("#d29922", "EM EXECUCAO", "Y"),
     "failed":  ("#f85149", "FALHOU",      "R"),
     "pending": ("#484f58", "PENDENTE",    "R"),
+    "blocked": ("#f85149", "BLOQUEADO",   "R"),
+    "stale":   ("#8b949e", "STALE",       "R"),
 }
 
 # Cores / rotulos por estado comprovado de feature
@@ -145,10 +147,32 @@ def _empty_state() -> dict:
 
 
 def load_state(root: Path) -> dict:
-    p = state_path(root)
-    if p.is_file():
+    engine_path = root / "logs" / "auto" / "pipeline-engine-state.json"
+    legacy_path = root / "logs" / "auto" / "pipeline-state.json"
+    
+    # Priorizar pipeline-engine-state.json (fonte autoritativa)
+    if engine_path.is_file():
         try:
-            data = json.loads(p.read_text(encoding="utf-8"))
+            data = json.loads(engine_path.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                st = _empty_state()
+                st.update(data)
+                _ensure_stages(st)
+                return st
+        except (OSError, json.JSONDecodeError) as e:
+            # Registra o problema e sinaliza necessidade de reconciliacao
+            # NÃO faz fallback silencioso para o legado
+            print(f"[pipeline_status] ERRO: pipeline-engine-state.json corrompido ou ilegivel: {e}")
+            st = _empty_state()
+            st["status"] = "needs_reconciliation"
+            st["error_class"] = "invalid_state"
+            st["error_message"] = "pipeline-engine-state.json corrompido, requer reconciliacao manual"
+            return st
+    
+    # Fallback para legacy apenas se engine não existir
+    if legacy_path.is_file():
+        try:
+            data = json.loads(legacy_path.read_text(encoding="utf-8"))
             if isinstance(data, dict):
                 st = _empty_state()
                 st.update(data)
@@ -156,6 +180,7 @@ def load_state(root: Path) -> dict:
                 return st
         except (OSError, json.JSONDecodeError):
             pass
+    
     return _empty_state()
 
 
