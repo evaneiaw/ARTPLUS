@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-01T22:25:39-03:00",
+  "timestamp": "2026-12-05T09:14:51-03:00",
   "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\cmake.exe --build src/build -j 6",
   "exit_code": 0,
-  "log_path": "docs/testing/gates/logs/build-20261201-222525-978.log",
-  "log_sha256": "1A883B3C72F12A3FB08A0AC9E6191818EB705FF746CC44D2DD8A0BDAA9663BAF",
+  "log_path": "docs/testing/gates/logs/build-20261205-091433-654.log",
+  "log_sha256": "3DC87138B1893B1F2BC1379EC8AAC34E0F7CF9FA96A0928EDA601B933DF0EE58",
   "build_dir": "src/build",
   "configured": false,
   "configure_exit_code": null

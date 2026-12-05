@@ -94,6 +94,34 @@ def validate_stage_contract() -> tuple[bool, list[str]]:
     return (len(errors) == 0, errors)
 
 
+def stage_index(stage: str) -> int:
+    """Indice do estagio na sequencia canonica de 10 estagios."""
+    return STAGES.index(stage)
+
+
+def next_stage_name(stage: str) -> str | None:
+    """Estagio seguinte na sequencia canonica, ou None no ultimo."""
+    idx = stage_index(stage)
+    return STAGES[idx + 1] if idx + 1 < len(STAGES) else None
+
+
+def is_valid_stage_transition(from_stage: str | None, to_stage: str) -> bool:
+    """True se a transicao respeita a ordem canonica dos 10 estagios.
+
+    Somente e permitido: inicio (from_stage None -> STAGES[0]) ou avanco para o
+    estagio imediatamente seguinte. Retomar o mesmo estagio NAO e uma transicao
+    de avanco e deve ser feito via retry/resume, nao por salto.
+    """
+    if to_stage not in STAGES:
+        return False
+    if from_stage is None:
+        return to_stage == STAGES[0]
+    if from_stage not in STAGES:
+        return False
+    nxt = next_stage_name(from_stage)
+    return nxt is not None and to_stage == nxt
+
+
 def now_iso() -> str:
     return datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
@@ -137,6 +165,9 @@ def load_engine_state(root: Path) -> dict:
         "artifacts": [],
         "error_class": None,
         "error_message": None,
+        "block_id": None,
+        "block_reason": None,
+        "last_result": None,
         "history": [],
         "updated_at": now_iso()
     }
@@ -149,8 +180,12 @@ def save_engine_state(root: Path, state: dict) -> None:
 
 def cmd_dispatch(root: Path, feature: str, stage: str, agent: str, session_id: str | None = None) -> int:
     state = load_engine_state(root)
-    # Não permite sobrescrever execucao ativa
-    if state["status"] in ("running", "dispatched", "acknowledged", "blocked"):
+    # Não permite sobrescrever execucao ativa, bloqueada ou pendente de reconciliacao.
+    # Isso impede rodar a mesma etapa duas vezes por concorrencia/recuperacao.
+    if state["status"] in (
+        "running", "dispatched", "acknowledged", "blocked",
+        "needs_reconciliation", "stale",
+    ):
         print(f"[engine] erro: dispatch ignorado - estado ativo '{state['status']}' prevalece")
         return 1
     state["feature"] = feature
@@ -180,7 +215,9 @@ def cmd_dispatch(root: Path, feature: str, stage: str, agent: str, session_id: s
     return 0
 
 
-def cmd_ack(root: Path, session_id: str | None = None) -> int:
+def cmd_ack(root: Path, session_id: str | None = None,
+            real_session_id: str | None = None,
+            agent: str | None = None) -> int:
     state = load_engine_state(root)
     if state["status"] not in ("dispatched", "running"):
         print(f"[engine] erro: ACK invalido no estado '{state['status']}'")
@@ -196,10 +233,16 @@ def cmd_ack(root: Path, session_id: str | None = None) -> int:
     state["status"] = "acknowledged"
     state["acknowledged_at"] = now_iso()
     state["last_heartbeat"] = now_iso()
+    if real_session_id:
+        state["real_session_id"] = real_session_id
+    if agent:
+        state["agent"] = agent
     state["history"].append({
         "time": now_iso(),
         "action": "acknowledge",
-        "session_id": session_id or state["session_id"]
+        "session_id": session_id or state["session_id"],
+        "real_session_id": real_session_id or state.get("real_session_id"),
+        "agent": agent or state.get("agent"),
     })
     save_engine_state(root, state)
     print(f"[engine] acknowledged {state['feature']}@{state['stage']}")
@@ -261,16 +304,33 @@ def cmd_fail(root: Path, error_class: str, error_message: str, gate_command: str
     return 0
 
 
-def cmd_block(root: Path, block_id: str, reason: str) -> int:
+def cmd_block(root: Path, block_id: str, reason: str,
+              error_class: str | None = None) -> int:
+    """Marca a etapa como bloqueada.
+
+    Preserva a classificacao de erro real que levou ao bloqueio (ex.: timeout,
+    session_lost, mcp_error). ``gate_failed`` e usado apenas quando nao ha
+    classificacao anterior nem explicitamente informada. O motivo operacional
+    fica em ``block_id``/``block_reason`` e na mensagem.
+    """
     state = load_engine_state(root)
+    previous_error_class = state.get("error_class")
     state["status"] = "blocked"
-    state["error_class"] = "gate_failed"
+    state["block_id"] = block_id
+    state["block_reason"] = reason
+    if error_class:
+        state["error_class"] = error_class
+    elif previous_error_class:
+        state["error_class"] = previous_error_class
+    else:
+        state["error_class"] = "gate_failed"
     state["error_message"] = f"Bloqueio {block_id}: {reason}"
     state["history"].append({
         "time": now_iso(),
         "action": "block",
         "block_id": block_id,
-        "reason": reason
+        "reason": reason,
+        "error_class": state.get("error_class"),
     })
     save_engine_state(root, state)
     print(f"[engine] blocked {state['feature']}@{state['stage']} [{block_id}]: {reason}")
@@ -331,6 +391,8 @@ def main() -> int:
     # ack
     ack = sub.add_parser("ack")
     ack.add_argument("--session-id", default=None)
+    ack.add_argument("--real-session-id", default=None)
+    ack.add_argument("--agent", default=None)
 
     # heartbeat
     sub.add_parser("heartbeat")
@@ -365,7 +427,7 @@ def main() -> int:
     if args.command == "dispatch":
         return cmd_dispatch(root, args.feature, args.stage, args.agent, args.session_id)
     elif args.command == "ack":
-        return cmd_ack(root, args.session_id)
+        return cmd_ack(root, args.session_id, args.real_session_id, args.agent)
     elif args.command == "heartbeat":
         return cmd_heartbeat(root)
     elif args.command == "complete":

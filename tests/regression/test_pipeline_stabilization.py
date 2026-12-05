@@ -295,5 +295,50 @@ class TestEngineStateLoad(unittest.TestCase):
         self.assertEqual(state["status"], "running")
 
 
+class TestBlockPreservesErrorAndTransitions(unittest.TestCase):
+    """Bloqueio preserva a causa real; transicoes seguem os 10 estagios."""
+
+    def setUp(self):
+        self.tmp_dir = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp_dir.name)
+        (self.root / "logs" / "auto").mkdir(parents=True, exist_ok=True)
+
+    def tearDown(self):
+        self.tmp_dir.cleanup()
+
+    def test_block_preserves_previous_error_class(self):
+        from pipeline_engine import is_valid_stage_transition, next_stage_name, STAGES
+
+        cmd_dispatch(self.root, "F-300", "testes", "testes", session_id="ses_1")
+        cmd_fail(self.root, "timeout", "estourou", exit_code=1)
+        cmd_block(self.root, "BLO-001", "2 tentativas")
+        state = load_engine_state(self.root)
+        self.assertEqual(state["status"], "blocked")
+        self.assertEqual(state["error_class"], "timeout")
+        self.assertEqual(state["block_id"], "BLO-001")
+        self.assertIn("BLO-001", state["error_message"])
+
+    def test_block_explicit_error_class(self):
+        cmd_dispatch(self.root, "F-301", "auditor", "auditor", session_id="ses_2")
+        cmd_block(self.root, "BLO-002", "motivo", error_class="session_lost")
+        state = load_engine_state(self.root)
+        self.assertEqual(state["error_class"], "session_lost")
+
+    def test_stage_transition_helpers(self):
+        from pipeline_engine import (
+            is_valid_stage_transition, next_stage_name, STAGES,
+        )
+        self.assertEqual(STAGES[0], "gate_zero")
+        self.assertEqual(STAGES[-1], "conclusao")
+        self.assertTrue(is_valid_stage_transition(None, "gate_zero"))
+        self.assertFalse(is_valid_stage_transition(None, "rea"))
+        for i in range(len(STAGES) - 1):
+            self.assertEqual(next_stage_name(STAGES[i]), STAGES[i + 1])
+            self.assertTrue(is_valid_stage_transition(STAGES[i], STAGES[i + 1]))
+            self.assertFalse(is_valid_stage_transition(STAGES[i], STAGES[i]))
+        self.assertIsNone(next_stage_name("conclusao"))
+        self.assertFalse(is_valid_stage_transition("gate_zero", "conclusao"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -14,14 +14,27 @@ Execute o autopiloto REAL via executor central. Não reproduza este documento; n
    - `F-XXX` (ou `f-xxx`) => `--feature F-XXX` (normalizar para maiúsculo)
    - se vier `F-XXX` inexistente no FEATURE_MATRIX.csv: informe claramente que a feature não está cadastrada e pare (não invente spec/evidência/implementação).
 
-2. Rode o executor central (raiz canônica do repo) e mostre a saída real:
-   - A execução real pode passar de 2 minutos. Use a ferramenta bash com
-     `timeout: 1800000` (30 min); o timeout padrão de 120s mata o executor no meio.
-   - `python scripts/auto_pipeline.py <args-normalizados>`
-   - Se o estado estiver `dispatched`/`acknowledged`/`running`, não reexecute:
-     apenas acompanhe com `python scripts/auto_pipeline.py --status`.
+2. Inicie o executor central em background (não bloqueie o bash por 30 min):
+   - `python scripts/auto_pipeline.py <args-normalizados> --detach`
+   - O comando imprime o PID e os caminhos de log. Não inicie um segundo executor;
+     o lock em `logs/auto/executor.lock` recusa execução duplicada.
 
-3. Ao terminar, reporte apenas o estado verdadeiro:
+3. Acompanhe por polling com chamadas curtas (não rode o executor de novo):
+   - `python scripts/auto_pipeline.py --status`
+   - Repita a cada ~30s até o status terminal:
+     `completed` | `blocked` | `needs_reconciliation`.
+   - `failed` é retomável: se o processo morreu em `failed`, use `--resume`.
+   - `blocked` NÃO é retomado automaticamente (exige decisão do orquestrador/
+     proprietário). Se uma feature bloquear no modo `--next`, o executor segue
+     para a próxima feature elegível e registra o bloqueio.
+   - Limite global de acompanhamento: 2 horas (240 ciclos). O timeout de cada
+     estágio (`AGENT_TIMEOUT`) é responsabilidade do executor, não do polling.
+   - Se o PID do `logs/auto/executor.pid` não estiver mais vivo e o status for
+     `pending`/`dispatched`/`acknowledged`/`running`/`failed`/`needs_reconciliation`,
+     rode uma única vez `python scripts/auto_pipeline.py --resume --detach`
+     e volte ao polling. Não inicie outro executor sem esse `--resume`.
+
+4. Ao terminar, reporte apenas o estado verdadeiro:
    - feature/etapa/status/attempt do `python scripts/auto_pipeline.py --status`
    - último gate/rc e motivo de bloqueio (se houver)
    - próximo passo objetivo

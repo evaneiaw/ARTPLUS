@@ -23,10 +23,14 @@ from __future__ import annotations
 import json
 import os
 import queue
+import socket
 import subprocess
 import sys
 import threading
 import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -58,6 +62,11 @@ class OpenCodeAdapter:
         self._stderr_lines: List[str] = []
         self._reader_threads: List[threading.Thread] = []
         self._line_queue: "queue.Queue[str]" = queue.Queue()
+        # Servidor HTTP local do OpenCode para execucao deterministica de
+        # subagentes via POST /session/{id}/message com `agent`.
+        self._api_proc: Optional[subprocess.Popen] = None
+        self._api_base: Optional[str] = None
+        self._api_port: Optional[int] = None
 
     # -----------------------------------------------------------------
     # API de sessao
@@ -331,6 +340,254 @@ class OpenCodeAdapter:
             "stderr": stderr or "",
         }
 
+    # -----------------------------------------------------------------
+    # Execucao via API HTTP local (subagentes sem fallback de modo)
+    # -----------------------------------------------------------------
+
+    def _api_url(self, path: str) -> str:
+        sep = "&" if "?" in path else "?"
+        query = urllib.parse.urlencode({"directory": str(self.root)})
+        return f"{self._api_base}{path}{sep}{query}"
+
+    def _api_request(self, method: str, path: str, payload: Optional[dict] = None,
+                     timeout: int = 60) -> Tuple[int, str]:
+        data = json.dumps(payload).encode("utf-8") if payload is not None else None
+        req = urllib.request.Request(
+            self._api_url(path),
+            data=data,
+            headers={"Content-Type": "application/json"},
+            method=method,
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.status, resp.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as exc:
+            try:
+                body = exc.read().decode("utf-8", "replace")
+            except Exception:
+                body = str(exc)
+            return exc.code, body
+        except Exception as exc:  # timeout, conexao recusada, etc.
+            return 0, str(exc)
+
+    def _api_healthy(self) -> bool:
+        if not self._api_base:
+            return False
+        try:
+            with urllib.request.urlopen(self._api_base + "/global/health", timeout=2) as resp:
+                return resp.status == 200
+        except Exception:
+            return False
+
+    def _stop_api_server(self) -> None:
+        proc = self._api_proc
+        self._api_proc = None
+        self._api_base = None
+        self._api_port = None
+        if proc is None or proc.poll() is not None:
+            return
+        if os.name == "nt":
+            try:
+                subprocess.run(
+                    ["taskkill", "/PID", str(proc.pid), "/T", "/F"],
+                    capture_output=True, timeout=15,
+                )
+            except Exception:
+                pass
+        try:
+            proc.terminate()
+            proc.wait(timeout=5)
+        except Exception:
+            try:
+                proc.kill()
+            except Exception:
+                pass
+
+    def ensure_api_server(self, startup_timeout: int = 40) -> bool:
+        """Garante um `opencode serve` local no diretorio do projeto."""
+        if self._api_healthy():
+            return True
+        self._stop_api_server()
+
+        if not OPENCODE_PS1.is_file():
+            print(f"[opencode_adapter] erro: shim do OpenCode nao encontrado em {OPENCODE_PS1}")
+            return False
+
+        start_port = int(os.environ.get("OPENCODE_API_PORT", "4098"))
+        chosen = None
+        for port in range(start_port, start_port + 30):
+            sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+            try:
+                sock.bind(("127.0.0.1", port))
+                chosen = port
+                break
+            except OSError:
+                continue
+            finally:
+                sock.close()
+        if chosen is None:
+            print("[opencode_adapter] erro: nenhuma porta livre para o servidor OpenCode")
+            return False
+
+        args = [
+            self.powershell, "-NoProfile", "-ExecutionPolicy", "Bypass",
+            "-File", str(OPENCODE_PS1), "serve",
+            "--port", str(chosen), "--hostname", "127.0.0.1",
+        ]
+        try:
+            self._api_proc = subprocess.Popen(
+                args,
+                cwd=str(self.root),
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                stdin=subprocess.DEVNULL,
+                creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+            )
+        except OSError as exc:
+            print(f"[opencode_adapter] erro ao iniciar servidor OpenCode: {exc}")
+            self._api_proc = None
+            return False
+
+        self._api_base = f"http://127.0.0.1:{chosen}"
+        deadline = time.time() + max(5, int(startup_timeout))
+        while time.time() < deadline:
+            if self._api_proc is not None and self._api_proc.poll() is not None:
+                print("[opencode_adapter] erro: servidor OpenCode encerrou durante o startup")
+                self._stop_api_server()
+                return False
+            if self._api_healthy():
+                self._api_port = chosen
+                print(f"[opencode_adapter] servidor API OpenCode pronto em {self._api_base}")
+                return True
+            time.sleep(0.3)
+        print("[opencode_adapter] erro: timeout aguardando o servidor API OpenCode")
+        self._stop_api_server()
+        return False
+
+    def create_dispatcher_session(self, title: str = "auto dispatcher") -> Optional[str]:
+        """Cria a sessao-mae usada como dispatcher das sessoes de etapa."""
+        if not self.ensure_api_server():
+            return None
+        status, body = self._api_request("POST", "/session", {"title": title}, timeout=30)
+        if status != 200:
+            print(f"[opencode_adapter] erro: create session status={status}: {body[:300]}")
+            return None
+        try:
+            data = json.loads(body)
+        except Exception:
+            return None
+        sid = data.get("id")
+        return sid if isinstance(sid, str) and sid.startswith("ses") else None
+
+    def _abort_session(self, session_id: str) -> None:
+        try:
+            self._api_request("POST", f"/session/{session_id}/abort", {}, timeout=10)
+        except Exception:
+            pass
+
+    def run_agent_api(
+        self,
+        agent_name: str,
+        prompt: str,
+        parent_session_id: Optional[str] = None,
+        timeout: Optional[int] = None,
+    ) -> Tuple[bool, Optional[str], Optional[str], Dict[str, Any]]:
+        """Executa um agente (inclusive subagente) via API do servidor.
+
+        Diferente de `opencode run --agent <subagente>` (que faz fallback para o
+        agente primario), o endpoint `POST /session/{id}/message` aceita o campo
+        `agent` e executa o agente solicitado. A sessao e criada como filha de
+        `parent_session_id` quando informado, preservando a hierarquia.
+
+        Retorna (ok, real_session_id, actual_agent, result).
+        """
+        if not self.ensure_api_server():
+            return False, None, None, {
+                "has_error": True, "exit_code": 1, "error": "api_server_unavailable",
+            }
+
+        timeout = int(timeout or self.timeout)
+        title = f"{agent_name}: {agent_name} " + " ".join(prompt.split())[:80]
+        session_payload: Dict[str, Any] = {"title": title}
+        if parent_session_id:
+            session_payload["parentID"] = parent_session_id
+        status, body = self._api_request("POST", "/session", session_payload, timeout=30)
+        if status != 200:
+            return False, None, None, {
+                "has_error": True, "exit_code": 1, "http_status": status,
+                "error": body[:1000],
+            }
+        try:
+            child = json.loads(body).get("id")
+        except Exception:
+            child = None
+        if not isinstance(child, str) or not child.startswith("ses"):
+            return False, None, None, {
+                "has_error": True, "exit_code": 1, "error": "session_create_sem_id",
+            }
+
+        payload = {
+            "agent": agent_name,
+            "parts": [{"type": "text", "text": prompt}],
+        }
+        status, body = self._api_request(
+            "POST", f"/session/{child}/message", payload, timeout=timeout + 30)
+        if status != 200:
+            self._abort_session(child)
+            low = body.lower()
+            timed_out = status == 0 and ("timed out" in low or "timeout" in low)
+            return False, child, None, {
+                "session_id": child, "has_error": True, "exit_code": 1,
+                "timed_out": timed_out, "http_status": status, "error": body[:1000],
+            }
+
+        try:
+            data = json.loads(body)
+        except Exception as exc:
+            return False, child, None, {
+                "session_id": child, "has_error": True, "exit_code": 1,
+                "error": f"resposta json invalida: {exc}",
+            }
+
+        info = data.get("info") or {}
+        parts = data.get("parts") or []
+        texts = [str(p.get("text") or "") for p in parts if p.get("type") == "text"]
+        final_text = "\n".join(texts).strip()
+        actual_agent = info.get("agent")
+        finish = info.get("finish")
+        error_parts = [p for p in parts if str(p.get("type", "")).endswith("error")]
+        # finish=None nunca significa sucesso (regra da missao).
+        # Sucesso somente quando o OpenCode envia finish:"stop" (ou "stop" explícito)
+        # E ha texto final nao vazio (resposta vazia nunca e sucesso).
+        has_error = finish != "stop" or bool(error_parts) or not final_text
+        error_msg = None
+        if actual_agent and actual_agent != agent_name:
+            has_error = True
+            error_msg = f"agent_mismatch: esperado {agent_name}, recebido {actual_agent}"
+        elif error_parts:
+            error_msg = json.dumps(error_parts[0], ensure_ascii=False)[:1000]
+        elif has_error:
+            error_msg = (f"execucao sem conclusao valida "
+                         f"(finish={finish!r}, texto_vazio={not bool(final_text)})")
+
+        result: Dict[str, Any] = {
+            "session_id": child,
+            "agent": actual_agent,
+            "mode": info.get("mode"),
+            "text": "\n".join(texts),
+            "parts": parts,
+            "info": info,
+            "exit_code": 0 if not has_error else 1,
+            "has_error": has_error,
+            "timed_out": False,
+            "error": error_msg,
+            "events": ([{"type": "text", "part": {"text": "\n".join(texts)}}]
+                       if texts else []),
+        }
+        self._last_result = result
+        self._last_exit = result["exit_code"]
+        return (not has_error), child, actual_agent, result
+
     def get_session_info(self) -> Dict[str, Any]:
         """Informacoes da sessao atual (ou ultima)."""
         return {
@@ -362,6 +619,21 @@ class OpenCodeAdapter:
         if result.get("timed_out"):
             return {"class": "timeout", "message": "timeout aguardando conclusao do agente"}
 
+        # Falhas da execucao via API (HTTP / contrato de agente).
+        http_status = result.get("http_status")
+        if http_status not in (None, 200):
+            st = str(http_status)
+            msg = str(result.get("error") or "")
+            low = msg.lower()
+            if st in ("401", "403") or "unauthorized" in low or "user not found" in low:
+                return {"class": "auth_error", "message": msg or f"HTTP {st}"}
+            if "model not found" in low or "providermodelnotfound" in low:
+                return {"class": "model_unavailable", "message": msg}
+            return {"class": "mcp_error", "message": f"HTTP {st}: {msg}".strip()}
+        err_text = str(result.get("error") or "")
+        if "agent_mismatch" in err_text:
+            return {"class": "mcp_error", "message": err_text}
+
         events = result.get("events") or []
         for ev in events:
             if not isinstance(ev, dict) or ev.get("type") != "error":
@@ -390,6 +662,21 @@ class OpenCodeAdapter:
         if exit_code in (None, 0) and not result.get("session_id"):
             return {"class": "session_lost",
                     "message": "sessionID real ausente; sessao OpenCode nao estabelecida"}
+
+        # Resposta vazia nunca e sucesso: sem evento e sem texto final nao ha
+        # evidencia de execucao real do agente.
+        if exit_code in (None, 0) and not events and not str(result.get("text") or "").strip():
+            return {"class": "mcp_error",
+                    "message": "resposta vazia; sem evidencia de execucao do agente"}
+
+        # has_error sem evento estruturado: inclui finish ausente/!= stop.
+        if result.get("has_error"):
+            finish = result.get("finish", "<ausente>")
+            return {"class": "mcp_error",
+                    "message": f"execucao sem conclusao valida (finish={finish!r})"}
+        if "finish" in result and result.get("finish") != "stop":
+            return {"class": "mcp_error",
+                    "message": f"finish diferente de stop ({result.get('finish')!r})"}
 
         # exit code != 0 sem evento de erro estruturado
         if exit_code not in (None, 0):
@@ -426,6 +713,15 @@ class OpenCodeAdapter:
             return True
         # Exit 0 sem sessionID real nao e sucesso: a sessao nunca foi estabelecida.
         if not result.get("session_id"):
+            return True
+        # Resposta vazia nunca e sucesso: exige evidencia de execucao
+        # (ao menos um evento ou texto final nao vazio).
+        events = result.get("events") or []
+        text = str(result.get("text") or "").strip()
+        if not events and not text:
+            return True
+        # finish presente e diferente de "stop" nunca e sucesso.
+        if "finish" in result and result.get("finish") != "stop":
             return True
         return False
 
@@ -520,6 +816,7 @@ class OpenCodeAdapter:
 
     def close(self) -> None:
         self.terminate()
+        self._stop_api_server()
         self._agent = None
         self._session_id = None
         self._resume_real_session_id = None

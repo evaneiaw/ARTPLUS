@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-04T22:35:30-03:00",
+  "feature": "F-021",
+  "test_name": "WarpF021Tests",
+  "command": "C:\\Users\\Evanei\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmake-4.4.4-windows-x86_64\\bin\\ctest.exe --test-dir src/build --output-junit H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-021.xml --output-on-failure -R ^WarpF021Tests$",
+  "exit_code": 0,
+  "xml_path": "H:\\Desktop\\ArtPlus\\docs\\testing\\gates\\F-021.xml",
+  "xml_sha256": "C80B96C434107ED756F3A43F5D12F9869F46F5279E2A806C23BDD9713F6088A0",
+  "log_path": "docs/testing/gates/logs/test-F-021-20261204-223530-298.log",
+  "tests": [
+    {
+      "name": "WarpF021Tests",
+      "status": "passed",
+      "time": 0.108285
+    }
+  ],
+  "failures": 0,
+  "failure_details": []
+}

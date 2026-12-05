@@ -127,5 +127,17 @@ class TestAutoPipelineRunGate(unittest.TestCase):
             self.assertEqual(cmd[stage_idx + 1], "evidence")  # stage ainda é evidence
 
 
+class TestStageTimeouts(unittest.TestCase):
+    def test_implementacao_has_specific_timeout(self):
+        """implementacao usa timeout proprio; demais etapas mantem AGENT_TIMEOUT."""
+        self.assertGreaterEqual(auto_pipeline.stage_timeout("implementacao"), 600)
+        self.assertGreater(auto_pipeline.stage_timeout("implementacao"),
+                           auto_pipeline.AGENT_TIMEOUT)
+        for stage in ("gate_zero", "rea", "ghidra", "comportamento", "documentacao",
+                      "arquitetura", "testes", "auditor", "conclusao"):
+            self.assertEqual(auto_pipeline.stage_timeout(stage),
+                             auto_pipeline.AGENT_TIMEOUT, stage)
+
+
 if __name__ == "__main__":
     unittest.main()

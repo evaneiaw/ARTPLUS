@@ -152,6 +152,53 @@ class TestOpenCodeAdapterClassification(unittest.TestCase):
         self.assertFalse(self.adapter.detect_failure(result))
         self.assertIsNone(OpenCodeAdapter.classify_error(result))
 
+    def test_finish_none_is_failure_even_with_session(self):
+        """finish=None nunca e sucesso, mesmo com sessao real."""
+        result = {
+            "exit_code": 0,
+            "has_error": True,
+            "timed_out": False,
+            "events": [{"type": "text", "part": {"text": "parcial"}}],
+            "session_id": "ses_real_finish_none",
+            "finish": None,
+        }
+        self.assertTrue(self.adapter.detect_failure(result))
+        err = OpenCodeAdapter.classify_error(result)
+        self.assertIsNotNone(err)
+        self.assertEqual(err["class"], "mcp_error")
+        self.assertIn("finish", err["message"])
+
+    def test_empty_response_with_session_is_failure(self):
+        """Resposta vazia nunca e sucesso (sem evento e sem texto)."""
+        result = {
+            "exit_code": 0,
+            "has_error": False,
+            "timed_out": False,
+            "events": [],
+            "session_id": "ses_real_empty",
+            "text": "",
+            "finish": "stop",
+        }
+        self.assertTrue(self.adapter.detect_failure(result))
+        err = OpenCodeAdapter.classify_error(result)
+        self.assertIsNotNone(err)
+        self.assertEqual(err["class"], "mcp_error")
+        self.assertIn("vazia", err["message"])
+
+    def test_finish_not_stop_is_failure(self):
+        result = {
+            "exit_code": 0,
+            "has_error": False,
+            "timed_out": False,
+            "events": [{"type": "text", "part": {"text": "ok"}}],
+            "session_id": "ses_real_2",
+            "finish": "length",
+        }
+        self.assertTrue(self.adapter.detect_failure(result))
+        err = OpenCodeAdapter.classify_error(result)
+        self.assertEqual(err["class"], "mcp_error")
+        self.assertIn("stop", err["message"])
+
 
 if __name__ == "__main__":
     unittest.main()

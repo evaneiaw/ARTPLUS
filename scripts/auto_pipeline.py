@@ -65,6 +65,8 @@ from pipeline_engine import (
     load_engine_state,
     save_engine_state,
     now_iso,
+    is_valid_stage_transition,
+    next_stage_name,
     STATES,
     STAGES,
 )
@@ -74,7 +76,14 @@ from pipeline_engine import (
 # ---------------------------------------------------------------------------
 ADAPTER_TIMEOUT = int(os.environ.get("ADAPTER_TIMEOUT", "1800"))  # 30 min
 AGENT_TIMEOUT = int(os.environ.get("AGENT_TIMEOUT", "300"))  # 5 min por etapa
+# Timeout especifico por etapa. implementacao executa build/compilacao real e
+# consome mais passos do agente; as demais etapas mantem AGENT_TIMEOUT.
+STAGE_TIMEOUTS = {
+    "implementacao": int(os.environ.get("AGENT_TIMEOUT_IMPLEMENTACAO", "900")),
+}
 MAX_ATTEMPTS_PER_STAGE = 2  # tentativa 1 + retry 1; 3ª falha => bloqueio
+# Limite de features percorridas em uma invocacao --next (evita loop infinito).
+MAX_AUTO_FEATURES = int(os.environ.get("AUTO_MAX_FEATURES", "10"))
 
 # Stage -> agente OpenCode correspondente
 STAGE_TO_AGENT = {
@@ -94,6 +103,15 @@ STAGE_TO_AGENT = {
 def stage_to_agent(stage: str) -> str:
     """Retorna o agente OpenCode para uma stage do pipeline."""
     return STAGE_TO_AGENT.get(stage, "orquestrador")
+
+
+def stage_timeout(stage: str) -> int:
+    """Timeout de execucao da etapa (segundos).
+
+    Distinto do limite global de acompanhamento do /auto. implementacao usa
+    AGENT_TIMEOUT_IMPLEMENTACAO (default 900s); demais etapas usam AGENT_TIMEOUT.
+    """
+    return STAGE_TIMEOUTS.get(stage, AGENT_TIMEOUT)
 
 
 def next_stage(current: Optional[str]) -> Optional[str]:
@@ -239,8 +257,11 @@ def _retry_or_block(root: Path, feature: str, stage: str, attempts: int,
     """
     cmd_fail(root, error_class, message, gate_command=gate_command, exit_code=exit_code)
     if attempts >= MAX_ATTEMPTS_PER_STAGE:
+        # Preserva a classificacao real da falha (timeout/session_lost/mcp_error)
+        # em vez de mascara-la como gate_failed.
         cmd_block(root, "BLO-001",
-                  f"Etapa {stage} bloqueada apos {attempts} tentativas: {message}")
+                  f"Etapa {stage} bloqueada apos {attempts} tentativas: {message}",
+                  error_class=error_class)
         return "blocked"
     # Retry: reabre a etapa para novo dispatch (transicao real failed -> pending).
     st = load_engine_state(root)
@@ -254,10 +275,16 @@ def _retry_or_block(root: Path, feature: str, stage: str, attempts: int,
 
 def run(feature: str, root: Path, adapter: OpenCodeAdapter,
         max_steps: int = 80,
-        resume_stage: Optional[str] = None) -> str:
+        resume_stage: Optional[str] = None,
+        resume: bool = False) -> str:
     """
     Loop principal do pipeline para uma feature.
     Retorna estado terminal final (completed/failed/blocked/needs_reconciliation).
+
+    ``resume=True`` retoma a etapa registrada quando o estado anterior nao e
+    bloqueado nem concluido (ex.: processo interrompido em failed/running),
+    preservando o historico. Bloqueio e conclusao NUNCA sao retomados
+    automaticamente; bloqueio exige decisao do proprietario/orquestrador.
     """
     state = load_engine_state(root)
     print(f"[auto_pipeline] iniciando feature={feature} root={root}")
@@ -276,6 +303,7 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
             "status": "pending",
             "agent": None,
             "session_id": None,
+            "dispatcher_session_id": None,
             "attempt": 0,
             "dispatched_at": None,
             "acknowledged_at": None,
@@ -301,6 +329,28 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
             state["status"] = "pending"
         save_engine_state(root, state)
 
+    # Retomada explicita: reabre a etapa registrada se o estado anterior nao for
+    # bloqueio/conclusao. Bloqueio e conclusao NUNCA sao retomados sozinhos.
+    if resume and state.get("feature") == feature:
+        status_now = state.get("status", "pending")
+        if status_now in ("blocked", "completed"):
+            print(f"[auto_pipeline] resume recusado: estado '{status_now}' exige decisao "
+                  f"do orquestrador/proprietario.")
+            return status_now
+        stage_now = state.get("stage") if state.get("stage") in STAGES else resume_stage
+        if stage_now in STAGES:
+            resume_stage = stage_now
+        state["status"] = "pending"
+        state["completed_at"] = None
+        state["error_class"] = None
+        state["error_message"] = None
+        state["block_id"] = None
+        state["block_reason"] = None
+        # O contador de tentativas e preservado para respeitar o limite.
+        save_engine_state(root, state)
+        print(f"[auto_pipeline] resume: retomando {feature}@{stage_now} "
+              f"(tentativas registradas={state.get('attempt', 0)})")
+
     if state.get("feature") == feature and _terminal(state.get("status", "pending")):
         print(f"[auto_pipeline] feature {feature} ja terminal: {state.get('status')}")
         return state.get("status", "pending")
@@ -313,6 +363,10 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
         save_engine_state(root, state)
 
     attempts = int(state.get("attempt", 0))
+    # Execucao via API do servidor (subagentes sem fallback) quando disponivel.
+    use_api = (hasattr(adapter, "create_dispatcher_session")
+               and hasattr(adapter, "run_agent_api"))
+    dispatcher_session_id = state.get("dispatcher_session_id") if use_api else None
 
     for _step in range(max_steps):
         # Recarrega sempre o estado autoritativo do motor.
@@ -340,10 +394,14 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
             rc = cmd_dispatch(root, feature, current_stage, agent, session_id=dispatch_session)
             if rc != 0:
                 print(f"[auto_pipeline] falha no dispatch de {feature}@{current_stage} (rc={rc})")
-                cmd_fail(root, "dispatch_no_ack",
-                         f"Falha ao dispatch {current_stage} para {feature}",
-                         gate_command=f"python scripts/gate.py --feature {feature} --stage {current_stage}")
-                return "failed"
+                attempts += 1
+                decision = _retry_or_block(
+                    root, feature, current_stage, attempts, "dispatch_no_ack",
+                    f"Falha ao dispatch {current_stage} para {feature}",
+                    gate_command=f"python scripts/gate.py --feature {feature} --stage {current_stage}")
+                if decision == "blocked":
+                    return "blocked"
+                continue
             print(f"[auto_pipeline] dispatched {feature}@{current_stage} agent={agent} session={dispatch_session}")
 
         # Sessao/agent da etapa corrente (usa o session_id recem-despachado).
@@ -352,71 +410,119 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
                       or f"ses_{feature}_{current_stage}_{attempts}")
         prompt = task_prompt(current_stage, feature, session_id)
 
-        ok, pipeline_session_id, real_session_id = adapter.start_agent(agent_name, prompt, session_id=session_id)
+        result: Optional[Dict[str, Any]] = None
+        wstatus = "failed"
+        actual_agent = agent_name
+
+        if use_api:
+            # Delega ao subagente via API do servidor (sem fallback de modo).
+            if not dispatcher_session_id:
+                try:
+                    dispatcher_session_id = adapter.create_dispatcher_session(
+                        f"{feature} dispatcher ({current_stage})")
+                except Exception as exc:
+                    dispatcher_session_id = None
+                    print(f"[auto_pipeline] erro ao criar sessao dispatcher: {exc}")
+                if not dispatcher_session_id:
+                    attempts += 1
+                    decision = _retry_or_block(
+                        root, feature, current_stage, attempts, "mcp_error",
+                        f"Falha ao criar sessao dispatcher para {feature}@{current_stage}")
+                    if decision == "blocked":
+                        return "blocked"
+                    continue
+                st = load_engine_state(root)
+                st["dispatcher_session_id"] = dispatcher_session_id
+                save_engine_state(root, st)
+                print(f"[auto_pipeline] sessao dispatcher criada: {dispatcher_session_id}")
+
+            try:
+                ok, real_session_id, actual_agent, result = adapter.run_agent_api(
+                    agent_name, prompt, parent_session_id=dispatcher_session_id,
+                    timeout=stage_timeout(current_stage))
+            except Exception as exc:
+                ok, real_session_id, actual_agent, result = False, None, agent_name, {
+                    "session_id": None, "has_error": True, "exit_code": 1,
+                    "error": f"excecao na API: {exc}",
+                }
+            wstatus = ("completed" if ok else
+                       ("timed_out" if (result or {}).get("timed_out") else "failed"))
+            if ok and actual_agent and actual_agent != agent_name:
+                ok = False
+                result = dict(result or {})
+                result["has_error"] = True
+                result["exit_code"] = 1
+                result["error"] = (
+                    f"agent_mismatch: esperado {agent_name}, recebido {actual_agent}")
+                wstatus = "failed"
+        else:
+            # Compatibilidade com adapters/dubles legados (CLI).
+            ok, pipeline_session_id, real_session_id = adapter.start_agent(
+                agent_name, prompt, session_id=session_id)
+            if ok and not real_session_id:
+                ok = False
+                result = {"session_id": None, "has_error": True, "exit_code": 0}
+            if ok:
+                st = load_engine_state(root)
+                st["real_session_id"] = real_session_id
+                st["real_session_confirmed_at"] = now_iso()
+                st["agent"] = agent_name
+                save_engine_state(root, st)
+                print(f"[auto_pipeline] sessao real OpenCode confirmada no start: {real_session_id}")
+                cmd_ack(root, session_id=session_id,
+                        real_session_id=real_session_id, agent=agent_name)
+                result, wstatus = adapter.wait_completion(timeout=stage_timeout(current_stage))
+
         if not ok:
-            # Tenta classificar erro real (ex.: model unavailable / auth) a partir do resultado capturado.
-            last = getattr(adapter, "_last_result", None)
             classify = getattr(adapter, "classify_error", None)
-            err = classify(last) if (callable(classify) and last is not None) else None
+            err = classify(result) if (callable(classify) and result is not None) else None
+            if not err and isinstance(result, dict) and result.get("error"):
+                err = {"class": "mcp_error", "message": str(result.get("error"))}
             err_class = (err or {}).get("class", "mcp_error")
-            err_msg = (err or {}).get("message", f"Nao foi possivel iniciar o agente {agent_name} para {feature}@{current_stage}")
-            print(f"[auto_pipeline] falha ao iniciar agente {agent_name} para {feature}@{current_stage} (class={err_class}): {err_msg}")
+            err_msg = (err or {}).get(
+                "message",
+                f"Nao foi possivel iniciar/executar o agente {agent_name} "
+                f"para {feature}@{current_stage}")
+            print(f"[auto_pipeline] agente falhou (class={err_class}, wstatus={wstatus}) "
+                  f"para {feature}@{current_stage}: {err_msg}")
+            st_err = load_engine_state(root)
+            st_err["last_result"] = str(err_msg)[:500]
+            save_engine_state(root, st_err)
             attempts += 1
             decision = _retry_or_block(
                 root, feature, current_stage, attempts, err_class,
-                f"Nao foi possivel iniciar o agente {agent_name} para {feature}@{current_stage}: {err_msg}")
+                f"Agente {agent_name} falhou ({err_class}) para {current_stage}: "
+                f"{err_msg} (wstatus={wstatus})")
             if decision == "blocked":
                 return "blocked"
-            continue  # retry
+            continue
 
-        # Sessao real confirmada pelo adapter (evento JSON com sessionID) antes do ACK.
-        # Sem sessionID real NAO ha ACK, NAO ha espera e NAO ha gate: falha real.
-        if not real_session_id:
-            st = load_engine_state(root)
-            st["real_session_id"] = None
-            save_engine_state(root, st)
-            err_class = "session_lost"
-            err_msg = "Sessao real OpenCode nao confirmada no inicio (sem sessionID nos eventos)"
-            print(f"[auto_pipeline] falha: {err_msg} (class={err_class})")
-            attempts += 1
-            decision = _retry_or_block(
-                root, feature, current_stage, attempts, err_class,
-                f"{err_msg} para {agent_name} em {feature}@{current_stage}")
-            if decision == "blocked":
-                return "blocked"
-            continue  # retry sem ACK
-
+        # Sucesso: sessao real confirmada; consolida rastreabilidade.
         st = load_engine_state(root)
         st["real_session_id"] = real_session_id
         st["real_session_confirmed_at"] = now_iso()
+        st["agent"] = actual_agent or agent_name
+        st["last_result"] = str((result or {}).get("text") or "ok")[:500]
+        if dispatcher_session_id:
+            st["dispatcher_session_id"] = dispatcher_session_id
         save_engine_state(root, st)
-        print(f"[auto_pipeline] sessao real OpenCode confirmada no start: {real_session_id}")
+        print(f"[auto_pipeline] agente confirmado: {actual_agent or agent_name} "
+              f"sessao real {real_session_id} (stage {current_stage})")
 
-        # ACK real: SOMENTE apos sessao OpenCode real confirmada.
-        cmd_ack(root, session_id=session_id)
-
-        # Aguarda conclusao do agente.
-        result, wstatus = adapter.wait_completion(timeout=AGENT_TIMEOUT)
-
-        # Consolida session_id real do resultado final (se vier).
-        if result and isinstance(result, dict):
-            result_sid = result.get("session_id")
-            if result_sid:
-                real_session_id = result_sid
+        if use_api:
+            cmd_ack(root, session_id=session_id,
+                    real_session_id=real_session_id,
+                    agent=actual_agent or agent_name)
+            cmd_heartbeat(root)
+        else:
+            # CLI legado: ACK ja ocorreu antes do wait; heartbeat pos-resultado.
+            cmd_heartbeat(root)
+            if result and result.get("session_id"):
+                real_session_id = result["session_id"]
                 st = load_engine_state(root)
                 st["real_session_id"] = real_session_id
                 save_engine_state(root, st)
                 print(f"[auto_pipeline] sessao real OpenCode confirmada no resultado: {real_session_id}")
-        if not real_session_id:
-            st = load_engine_state(root)
-            st["real_session_id"] = None
-            st["error_class"] = "real_session_missing"
-            st["error_message"] = "Sessao real OpenCode nao identificada nos eventos JSON"
-            save_engine_state(root, st)
-            print(f"[auto_pipeline] aviso: sessao real OpenCode nao encontrada (real_session_missing)")
-
-        # Heartbeat real apos retorno do agente.
-        cmd_heartbeat(root)
 
         # Detecta falha do agente (timeout, exit != 0, evento de erro).
         # Exit code 0 NAO e prova de sucesso quando ha has_error/erro de execucao.
@@ -435,6 +541,9 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
             if exit_code == 0:
                 exit_code = 1  # normaliza: erro real apesar de exit 0
             print(f"[auto_pipeline] agente falhou (class={err_class}, wstatus={wstatus}, exit={exit_code}) para {feature}@{current_stage}: {err_msg}")
+            st_err = load_engine_state(root)
+            st_err["last_result"] = str(err_msg)[:500]
+            save_engine_state(root, st_err)
             attempts += 1
             decision = _retry_or_block(
                 root, feature, current_stage, attempts, err_class,
@@ -454,7 +563,17 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
         print(f"[auto_pipeline] gate {feature}@{current_stage} rc={rc_gate}")
 
         if rc_gate == 0:
-            # Gate aprovado -> conclusao real; avanca etapa.
+            # Gate aprovado -> conclusao real; avanca etapa somente se o estado
+            # autoritativo ainda estiver na etapa corrente (nao aceita salto).
+            st_pre = load_engine_state(root)
+            if st_pre.get("stage") != current_stage:
+                st_pre["status"] = "needs_reconciliation"
+                st_pre["error_class"] = "session_lost"
+                st_pre["error_message"] = (
+                    f"Estado divergente: gate de {current_stage} aprovado, "
+                    f"mas etapa persistida e {st_pre.get('stage')!r}")
+                save_engine_state(root, st_pre)
+                return "needs_reconciliation"
             cmd_complete(root, artifacts=[], log_path=None)
             print(f"[auto_pipeline] stage {current_stage} aprovada (gate rc=0).")
             nxt = next_stage(current_stage)
@@ -466,6 +585,14 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
                 save_engine_state(root, st)
                 print(f"[auto_pipeline] feature {feature} CONCLUIDA com sucesso.")
                 return "completed"
+            if not is_valid_stage_transition(current_stage, nxt):
+                st = load_engine_state(root)
+                st["status"] = "needs_reconciliation"
+                st["error_class"] = "unknown_error"
+                st["error_message"] = (
+                    f"Transicao invalida de {current_stage} para {nxt}")
+                save_engine_state(root, st)
+                return "needs_reconciliation"
             current_stage = nxt
             attempts = 0
             state = load_engine_state(root)
@@ -507,12 +634,20 @@ def run(feature: str, root: Path, adapter: OpenCodeAdapter,
     return status
 
 
-def select_next_feature(root: Path, exclude: Optional[str] = None) -> Optional[str]:
+def select_next_feature(root: Path,
+                        exclude: Optional[object] = None) -> Optional[str]:
     """Seleciona proxima feature elegivel (derivada de FEATURE_MATRIX/INVENTORY).
 
     Criterios: nao auditada, nao bloqueada, nao fora-de-escopo.
     Nao usa apenas ordem numerica: respeita o estado comprovado derivado.
+    ``exclude`` aceita um id (str) ou um conjunto/iteravel de ids ja tentados.
     """
+    if exclude is None:
+        exclude_set: set = set()
+    elif isinstance(exclude, str):
+        exclude_set = {exclude}
+    else:
+        exclude_set = set(exclude)
     try:
         from pipeline_status import derive_features
         features = derive_features(root)
@@ -530,12 +665,84 @@ def select_next_feature(root: Path, exclude: Optional[str] = None) -> Optional[s
     skip_states = {"auditado", "bloqueado", "fora-do-escopo-v24"}
     for f in features:
         fid = f.get("id")
-        if not fid or fid == exclude or fid in blocked:
+        if not fid or fid in exclude_set or fid in blocked:
             continue
         if f.get("state") in skip_states:
             continue
         return fid
     return None
+
+
+def executor_lock_path(root: Path) -> Path:
+    return root / "logs" / "auto" / "executor.lock"
+
+
+def _pid_alive(pid: int) -> bool:
+    if pid <= 0:
+        return False
+    if os.name == "nt":
+        try:
+            import ctypes
+            handle = ctypes.windll.kernel32.OpenProcess(0x1000, False, int(pid))
+            if handle:
+                ctypes.windll.kernel32.CloseHandle(handle)
+                return True
+            return False
+        except Exception:
+            return False
+    try:
+        os.kill(pid, 0)
+        return True
+    except OSError:
+        return False
+
+
+def is_executor_active(root: Path) -> bool:
+    p = executor_lock_path(root)
+    if not p.is_file():
+        return False
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    return _pid_alive(int(data.get("pid") or 0))
+
+
+def acquire_executor_lock(root: Path, feature: Optional[str] = None) -> bool:
+    """Impede dois executores simultaneos. Lock stale (PID morto) e substituido."""
+    p = executor_lock_path(root)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    if p.is_file():
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            data = {}
+        pid = int(data.get("pid") or 0)
+        if _pid_alive(pid):
+            print(f"[auto_pipeline] erro: executor ja ativo (pid={pid}); nao iniciando outro.")
+            return False
+        print(f"[auto_pipeline] aviso: lock stale (pid={pid}); removendo.")
+        try:
+            p.unlink()
+        except OSError:
+            pass
+    p.write_text(json.dumps({
+        "pid": os.getpid(),
+        "feature": feature,
+        "started_at": now_iso(),
+    }, ensure_ascii=False), encoding="utf-8", newline="\n")
+    return True
+
+
+def release_executor_lock(root: Path) -> None:
+    p = executor_lock_path(root)
+    try:
+        if p.is_file():
+            data = json.loads(p.read_text(encoding="utf-8"))
+            if int(data.get("pid") or 0) == os.getpid():
+                p.unlink()
+    except Exception:
+        pass
 
 
 def main() -> int:
@@ -555,11 +762,48 @@ def main() -> int:
     parser.add_argument("--halt-check", action="store_true", help="Verificar HALT antes de iniciar.")
     parser.add_argument("--skip-halt-check", action="store_true", help="Pular verificacao de HALT (apenas para debug).")
     parser.add_argument("--root", default=None, type=str, help="Raiz do repitorio a validar (default: autodescoberto).")
+    parser.add_argument("--detach", action="store_true", help="Inicia o executor em background e retorna o PID.")
     args = parser.parse_args()
     if args.max != 80:
         args.max_steps = args.max
 
     root = Path(args.root).resolve() if args.root else Path(__file__).parents[1]
+
+    if args.detach:
+        if is_executor_active(root):
+            print("[auto_pipeline] erro: executor ja ativo; nao iniciando segundo.")
+            return 3
+        raw = [a for a in sys.argv[1:] if a != "--detach"]
+        cleaned = []
+        skip_next = False
+        for a in raw:
+            if skip_next:
+                skip_next = False
+                continue
+            if a == "--root":
+                skip_next = True
+                continue
+            if a.startswith("--root="):
+                continue
+            cleaned.append(a)
+        child_args = [sys.executable, str(Path(__file__).resolve()),
+                      "--root", str(root)] + cleaned
+        log_dir = root / "logs" / "auto"
+        log_dir.mkdir(parents=True, exist_ok=True)
+        stamp = time.strftime("%Y%m%d-%H%M%S")
+        out_path = log_dir / f"executor-{stamp}.out"
+        err_path = log_dir / f"executor-{stamp}.err"
+        with open(out_path, "ab") as out_f, open(err_path, "ab") as err_f:
+            proc = subprocess.Popen(
+                child_args, cwd=str(root), stdout=out_f, stderr=err_f,
+                stdin=subprocess.DEVNULL,
+                creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+            )
+        (log_dir / "executor.pid").write_text(str(proc.pid), encoding="utf-8", newline="\n")
+        print(f"[auto_pipeline] executor em background pid={proc.pid}")
+        print(f"[auto_pipeline] stdout={out_path}")
+        print(f"[auto_pipeline] stderr={err_path}")
+        return 0
 
     if args.status:
         state = load_engine_state(root)
@@ -567,12 +811,14 @@ def main() -> int:
         return 0
 
     # Recuperacao explicita --resume: usa o estado autoritativo antes de exigir feature.
+    # Retomavel: pending/dispatched/acknowledged/running/failed/needs_reconciliation/stale.
+    # NAO retomavel: blocked (exige decisao) e completed (ja concluido).
     if args.resume:
         state = load_engine_state(root)
         status_now = state.get("status")
-        if status_now in ("blocked", "needs_reconciliation", "failed") or _terminal(status_now):
+        if status_now in ("blocked", "completed"):
             print(f"[auto_pipeline] resume abortado: estado atual '{status_now}' nao e retomavel "
-                  f"(bloqueado, reconciliacao, falha ou terminal).")
+                  f"(bloqueio exige decisao; conclusao ja terminou).")
             return 2
         args.feature = state.get("feature") or args.feature
         args.stage = state.get("stage") or args.stage
@@ -580,41 +826,95 @@ def main() -> int:
             print(f"[auto_pipeline] retomando feature {args.feature} no stage {args.stage}.")
 
     feature = args.feature
-    if not feature and args.next:
-        feature = select_next_feature(root)
-        if not feature:
-            print("[auto_pipeline] nenhuma feature elegivel encontrada.")
-            return 2
-        print(f"[auto_pipeline] proxima feature elegivel: {feature}")
+    is_next_mode = bool(args.next and not feature)
+
+    # Modo --next: percorre features elegiveis; se uma for bloqueada, segue
+    # para a proxima (respeitando dependencias/HALT) sem reexecutar a mesma.
+    if is_next_mode:
+        if not acquire_executor_lock(root, None):
+            return 3
+        try:
+            if not args.skip_preflight and not validate_preflight(root):
+                print("[auto_pipeline] preflight falhou; abortando.")
+                return 2
+            adapter = OpenCodeAdapter(root, timeout=ADAPTER_TIMEOUT)
+            tried: set = set()
+            last_result: Optional[str] = None
+            last_feature: Optional[str] = None
+            try:
+                for _ in range(MAX_AUTO_FEATURES):
+                    candidate = select_next_feature(root, exclude=tried)
+                    if not candidate:
+                        break
+                    tried.add(candidate)
+                    last_feature = candidate
+                    if not args.skip_halt_check and not check_halt(root, candidate):
+                        print(f"[auto_pipeline] HALT/bloqueio para {candidate}; "
+                              f"seguindo para a proxima elegivel.")
+                        last_result = "blocked"
+                        continue
+                    print(f"[auto_pipeline] proxima feature elegivel: {candidate}")
+                    last_result = run(candidate, root, adapter,
+                                      max_steps=args.max_steps,
+                                      resume=False)
+                    print(f"[auto_pipeline] resultado {candidate}: {last_result}")
+                    if last_result != "blocked":
+                        # Concluiu/falhou/reconciliacao: para e reporta.
+                        break
+            finally:
+                adapter.close()
+
+            try:
+                from pipeline_status import build_status, write_html, derive_features
+                status = build_status(root)
+                write_html(status, root, derive_features(root))
+                print(f"[auto_pipeline] painel HTML atualizado. "
+                      f"ultimo={last_feature} resultado={last_result}")
+            except Exception as exc:
+                print(f"[auto_pipeline] aviso: nao foi possivel atualizar o painel HTML: {exc}")
+
+            if last_result is None:
+                print("[auto_pipeline] nenhuma feature elegivel encontrada.")
+                return 2
+            return 0 if last_result in ("completed", "blocked") else 1
+        finally:
+            release_executor_lock(root)
+
     if not feature:
         parser.error("informe --feature F-###, use --next/--status ou --resume")
 
-    # Preflight e HALT: padrao ligados; opt-out apenas para debug.
-    if not args.skip_preflight and not validate_preflight(root):
-        print("[auto_pipeline] preflight falhou; abortando.")
-        return 2
-    if not args.skip_halt_check and not check_halt(root, feature):
-        print("[auto_pipeline] HALT ativo; abortando.")
-        return 2
-
-    adapter = OpenCodeAdapter(root, timeout=ADAPTER_TIMEOUT)
+    if not acquire_executor_lock(root, feature):
+        return 3
     try:
-        result = run(feature, root, adapter,
-                     max_steps=args.max_steps,
-                     resume_stage=args.stage)
+        # Preflight e HALT: padrao ligados; opt-out apenas para debug.
+        if not args.skip_preflight and not validate_preflight(root):
+            print("[auto_pipeline] preflight falhou; abortando.")
+            return 2
+        if not args.skip_halt_check and not check_halt(root, feature):
+            print("[auto_pipeline] HALT ativo; abortando.")
+            return 2
+
+        adapter = OpenCodeAdapter(root, timeout=ADAPTER_TIMEOUT)
+        try:
+            result = run(feature, root, adapter,
+                         max_steps=args.max_steps,
+                         resume_stage=args.stage,
+                         resume=args.resume)
+        finally:
+            adapter.close()
+
+        # Atualiza painel HTML com o estado verdadeiro
+        try:
+            from pipeline_status import build_status, write_html, derive_features
+            status = build_status(root)
+            write_html(status, root, derive_features(root))
+            print(f"[auto_pipeline] painel HTML atualizado. Resultado: {result}")
+        except Exception as exc:
+            print(f"[auto_pipeline] aviso: nao foi possivel atualizar o painel HTML: {exc}")
+
+        return 0 if result in ("completed", "blocked") else 1
     finally:
-        adapter.close()
-
-    # Atualiza painel HTML com o estado verdadeiro
-    try:
-        from pipeline_status import build_status, write_html, derive_features
-        status = build_status(root)
-        write_html(status, root, derive_features(root))
-        print(f"[auto_pipeline] painel HTML atualizado. Resultado: {result}")
-    except Exception as exc:
-        print(f"[auto_pipeline] aviso: nao foi possivel atualizar o painel HTML: {exc}")
-
-    return 0 if result in ("completed", "blocked") else 1
+        release_executor_lock(root)
 
 
 if __name__ == "__main__":

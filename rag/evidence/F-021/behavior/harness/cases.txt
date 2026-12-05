@@ -1,0 +1,52 @@
+F-021 R1 grid harness (DocumentWarp.dll v24.03.10017)
+binary sha256: 8E52E6C0413BEE7FC213ADACA42CA8ACC0ED6F7E7DCACB5ED47B2872E657C5C3
+command: f021_grid_harness.exe R rInner baseline angle_rad flag
+case A (TotalWidth=100 -> 2*asin(100/400)):
+params R=200.000000 rInner=100.000000 base=0.500000 angle=0.505360510 flag=0 -> index=0
+SOURCE: rows=7 cols=5 nodes=35
+  node[0] p=(-37.902038274,+200.000000000) flags=0,0,0,0
+  node[4] p=(+37.902038274,+200.000000000) flags=0,0,0,0
+DEST: rows=7 cols=5 nodes=35
+  node[0] p=(-50.000000004,+193.649167309) flags=0,0,1,1
+  node[4] p=(+50.000000004,+193.649167309) flags=1,0,0,1
+case B (Angle=90deg -> pi/2):
+params R=200.000000 rInner=100.000000 base=0.500000 angle=1.570796327 flag=0 -> index=0
+SOURCE: rows=4 cols=5 nodes=20
+  node[0] p=(-117.809724510,+200.000000000) flags=0,0,0,0
+  node[4] p=(+117.809724510,+200.000000000) flags=0,0,0,0
+DEST: rows=4 cols=5 nodes=20
+  node[0] p=(-141.421356237,+141.421356237) flags=0,0,1,1
+  node[4] p=(+141.421356237,+141.421356237) flags=1,0,0,1
+case C (OuterArc=157.08 -> 157.08/200):
+params R=200.000000 rInner=100.000000 base=0.500000 angle=0.785400000 flag=0 -> index=0
+SOURCE: rows=5 cols=5 nodes=25
+  node[0] p=(-58.905000000,+200.000000000) flags=0,0,0,0
+  node[4] p=(+58.905000000,+200.000000000) flags=0,0,0,0
+DEST: rows=5 cols=5 nodes=25
+  node[0] p=(-76.536856153,+184.775836218) flags=0,0,1,1
+  node[4] p=(+76.536856153,+184.775836218) flags=1,0,0,1
+flag=1 (mirror):
+params R=200.000000 rInner=100.000000 base=0.500000 angle=1.396295751 flag=1 -> index=0
+SOURCE: rows=4 cols=5 nodes=20
+  node[0] p=(-104.722181297,-200.000000000) flags=0,0,0,0
+  node[4] p=(+104.722181297,-200.000000000) flags=0,0,0,0
+DEST: rows=4 cols=5 nodes=20
+  node[0] p=(-128.560000000,-153.206809248) flags=0,0,1,1
+  node[4] p=(+128.560000000,-153.206809248) flags=1,0,0,1
+invalid inner radius:
+params R=200.000000 rInner=250.000000 base=0.500000 angle=1.396295751 flag=0 -> index=1
+error code=0
+angle=0 (normalize to 2pi):
+params R=200.000000 rInner=100.000000 base=0.500000 angle=0.000000000 flag=0 -> index=0
+SOURCE: rows=4 cols=13 nodes=52
+  node[0] p=(-471.238898038,+200.000000000) flags=0,0,0,0
+  node[4] p=(-157.079632679,+200.000000000) flags=0,0,0,0
+  node[0] p=(+0.000000000,-200.000000000) flags=0,0,1,1
+  node[4] p=(-173.205080757,+100.000000000) flags=1,0,1,1
+baseline=2.0 (clamp to 0.5):
+params R=200.000000 rInner=100.000000 base=2.000000 angle=1.396295751 flag=0 -> index=0
+SOURCE: rows=4 cols=5 nodes=20
+  node[0] p=(-104.722181297,+200.000000000) flags=0,0,0,0
+  node[4] p=(+104.722181297,+200.000000000) flags=0,0,0,0
+  node[0] p=(-128.560000000,+153.206809248) flags=0,0,1,1
+  node[4] p=(+128.560000000,+153.206809248) flags=1,0,0,1

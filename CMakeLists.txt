@@ -121,6 +121,8 @@ set(PREPRESS_SOURCES
     src/prepress/gravure_exporter.h
     src/prepress/placed_art.cpp
     src/prepress/placed_art.h
+    src/prepress/warp.cpp
+    src/prepress/warp.h
 )
 
 set(AUTOMATION_SOURCES
@@ -430,6 +432,14 @@ target_link_libraries(BarcodeF019Tests PRIVATE Qt6::Core Qt6::Gui Qt6::Test Qt6:
 setup_target_incdirs(BarcodeF019Tests)
 add_test(NAME BarcodeF019Tests COMMAND BarcodeF019Tests)
 set_tests_properties(BarcodeF019Tests PROPERTIES ENVIRONMENT "PATH=C:/Qt/6.8.3/mingw_64/bin\;C:/Windows/System32\;C:/Windows")
+
+# F-021 Warp tests
+add_executable(WarpF021Tests tests/unit/test_warp.cpp src/prepress/warp.cpp)
+target_include_directories(WarpF021Tests PRIVATE ${CMAKE_SOURCE_DIR})
+target_link_libraries(WarpF021Tests PRIVATE Qt6::Core Qt6::Test)
+setup_target_incdirs(WarpF021Tests)
+add_test(NAME WarpF021Tests COMMAND WarpF021Tests)
+set_tests_properties(WarpF021Tests PROPERTIES ENVIRONMENT "PATH=C:/Qt/6.8.3/mingw_64/bin\;C:/Windows/System32\;C:/Windows")
 
 # F-020 Dimensions tests
 # `src/prepress/dimensions.cpp` vem de ${PREPRESS_SOURCES} — não repetir aqui

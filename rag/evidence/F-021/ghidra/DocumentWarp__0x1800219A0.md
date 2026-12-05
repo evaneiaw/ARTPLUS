@@ -64,3 +64,76 @@ CreateGridErrorType>, ou seja, ou as propriedades da grade gerada ou um codigo d
 ## Notas de confianca
 
 Confianca alta: nome recuperado de RTTI/export do proprio binario e comportamento confirmado no pseudocodigo decompilado desta importacao (v24.03.10017).
+
+## Aprofundamento R1 (2026-12-05)
+
+Releitura integral de `0x1800219A0` (8.831 bytes; o arquivo
+`tools/ghidra_analysis/DocumentWarp_v240/decompiled_core/1800219a0_FUN_1800219a0.c`
+tem 1.286 linhas) para o requisito R1.
+
+### Configuração lida de `%APPDATA%/Warp.cfg`
+
+A função monta o caminho com `ExtraBoostFilesystem::UserApplicationDataDirectory()`
++ `"Warp.cfg"` e lê as chaves abaixo por `FUN_180019680`:
+
+| Chave | Tipo | Default inicial observado |
+|---|---|---|
+| `CreateCompoundsForCreateWarpGrid` | bool | `true` (`local_948[0] = 1`) |
+| `DistanceBetweenSamplePoints` | double | — (lida por `FUN_180028740`; se ausente, `local_7d8[0] = 0`) |
+| `UseSmoothenedPaths` | bool | `true` (`local_93e[0] = 1`) |
+| `UseOvershootPaths` | bool | `true` (`local_93f = 1`) |
+| `FitGridOnOriginalPaths` | bool | `false` (`local_940 = 0`) |
+
+Essas chaves **não** são parâmetros do diálogo `Create Warp Grid`; são preferências
+de usuário. A função simples (`0x180028AE0`) não as lê.
+
+### Entrada
+
+`ComplexConicalLabelParameters` (cópia em `0x180010B50`): dois `shared_ptr` de
+subpath em `+0x00`/`+0x10`, vetor de seções em `+0x20`..`+0x30` (elementos de
+`0x40` bytes) e um campo em `+0x38`. A função recebe também
+`ComplexConicalLabelDebugProperties&`.
+
+### Validação e códigos de erro observados
+
+| Código | Condição observada |
+|---|---|
+| `2` | falha de comprimento/ajuste de seção (`local_808[0] == 1`) |
+| `3` | contagem/inicialização das subpaths inválida (`GetSubpaths` ≠ 1 ou path fechado sem `FUN_180023EF0`) e divergência de smoothness entre as duas paths |
+| `4` | interseção/ordem inválida dos pontos (detecção em `local_938`) |
+| `5` | distância entre paths acima do limite (`GetDistance > dVar3`) |
+
+Os erros são devolvidos no `variant` (índice `1`), não por exceção.
+
+### Amostragem e contagem de nós
+
+```
+sampleDist = config(DistanceBetweenSamplePoints)
+samples    = ceil(pathLength / sampleDist)
+samples    = clamp(samples, 5, 500)          # 0x0x5 e 0x1F4 no decompilado
+```
+
+O limite `5..500` foi lido nas linhas 714–732 do decompilado (`local_8d0 = 5`,
+`local_900 = 0x1F4`, com os dois testes de faixa). O passo angular/paramétrico
+correspondente é derivado do comprimento total.
+
+### Construção
+
+- Converte as subpaths em compostos (`YAGL::CreateCompoundFromSubpath`,
+  `CompoundFactory`) quando `CreateCompoundsForCreateWarpGrid` está ligado.
+- `FUN_18001F670` amostra a path; `FUN_180021250`/`FUN_1800215D0` interpolam
+  nós intermediários.
+- `FitGridOnOriginalPaths == false` usa os nós amostrados diretos; `true` combina
+  os nós ajustados com os originais (`FUN_180021250`).
+- Monta a grade e devolve `ComplexConicalWarpGridProperties` (grids/compostos de
+  origem e destino, além dos limites `local_868`/`local_858`).
+
+### Limitações
+
+- Não foi provada a semântica exata de cada campo de
+  `ComplexConicalWarpGridProperties`.
+- O valor numérico real de `DistanceBetweenSamplePoints` depende de
+  `%APPDATA%\Warp.cfg`; não há `Warp.cfg` nesta máquina, então o default efetivo
+  não foi medido em runtime.
+- A correspondência entre as seções (`+0x20`) e as linhas verticais descritas nas
+  mensagens de UI não foi decompilada linha a linha.

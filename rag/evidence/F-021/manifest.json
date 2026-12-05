@@ -25,10 +25,40 @@
     "GHIDRA-DocumentWarp-0x180064A90",
     "GHIDRA-DocumentWarp-0x180054AA0",
     "GHIDRA-DocumentWarp-0x180054DB0",
-    "GHIDRA-DocumentWarp-0x18007A3A0"
+    "GHIDRA-DocumentWarp-0x18007A3A0",
+    "GHIDRA-DocumentWarp-0x180028AE0",
+    "GHIDRA-NDLModelLocal-0x18048F1E0",
+    "GHIDRA-ArtProExe-0x140962170",
+    "GHIDRA-ArtProExe-0x140962E40",
+    "GHIDRA-ArtProExe-0x140B930F0"
   ],
   "comportamental": [
-    "CAP-20261201-09"
+    "CAP-20261201-09",
+    "CAP-20261205-01"
   ],
-  "bloqueios": []
+  "bloqueios": [],
+  "binarios_extra": [
+    {
+      "modulo": "NDLModelLocal.dll",
+      "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\NDLModelLocal.dll",
+      "sha256": "660C726E77661FE465FF9210FD1394E1CB87CB49AA3DDE58A61550C0D57315BD",
+      "tamanho_bytes": 8796592
+    },
+    {
+      "modulo": "ArtProPlusView.strings",
+      "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Resources\\English.lproj\\ArtProPlusView.strings",
+      "sha256": "373675A7D89FB3B4F3C06691BF1FDC54FB291DDF08D7A9D2FA3ADF6C16EFBFC3"
+    },
+    {
+      "modulo": "ArtPro+.exe",
+      "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\ArtPro+.exe",
+      "sha256": "9D33166126305F25C50349BB881F7D9ACDC996F3C0C9181D0BE61295D70B0F03"
+    },
+    {
+      "modulo": "NDLModel.dll",
+      "binario": "C:\\Esko\\bg_prog_artpro+_v240\\ArtPro+.app\\Contents\\Windows\\NDLModel.dll",
+      "sha256": "A7D68D70F503388623FAAA64A8CF1DC4C106EF55635352EFB951C3C439C90453",
+      "tamanho_bytes": 839600
+    }
+  ]
 }
