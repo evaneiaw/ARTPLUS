@@ -51,7 +51,7 @@
 
 ### 2.1 Novos/atualizados
 
-`tests/regression/test_auto_pipeline_comprehensive.py` — 16 testes cobrindo os 12 cenários obrigatórios:
+`tests/regression/test_auto_pipeline_comprehensive.py` — 17 testes cobrindo os 12 cenários obrigatórios (mais a seleção de próxima feature):
 
 1. sessão real criada + agente iniciado;
 2. sessão inexistente;
@@ -64,7 +64,8 @@
 9. bloqueio global, específico e `resume` não desbloqueando;
 10. concorrência/lock (inclusive lock stale);
 11. transições dos 10 estágios (sequência de dispatch == `STAGES`);
-12. recuperação após reinício (estado `running` no disco → novo processo retoma).
+12. recuperação após reinício (estado `running` no disco → novo processo retoma);
+13. seleção de próxima feature elegível (pula bloqueada e já tentadas, sem repetir).
 
 O duble **delega `detect_failure`/`classify_error` para o `OpenCodeAdapter` real**, para não testar uma reimplementação da regra.
 
@@ -77,7 +78,7 @@ Testes adicionados aos arquivos existentes:
 ```powershell
 cd H:\Desktop\ArtPlus
 python tests/regression/test_auto_pipeline_comprehensive.py
-# Ran 16 tests ... OK   EXIT=0
+# Ran 17 tests ... OK   EXIT=0
 
 python tests/regression/test_opencode_adapter_classification.py
 # Ran 16 tests ... OK   EXIT=0
@@ -151,7 +152,15 @@ Nenhuma feature real foi executada; tudo ocorreu em `tempfile.TemporaryDirectory
 
 ---
 
-## 5. Arquivos alterados
+## 5. Nota de estado do repositório
+
+Este agente **não executou** `git commit`, `push`, `reset` ou `clean`. Durante a
+sessão apareceu no repositório o commit `a6960b5` ("chore: publish complete ArtPlus
+project"), que já contém as alterações de `scripts/` e `tests/`; ele foi preservado
+(nenhum histórico foi reescrito). O único arquivo modificado em relação a esse
+commit ao final é este relatório.
+
+## 6. Arquivos alterados
 
 ```
 scripts/opencode_adapter.py
