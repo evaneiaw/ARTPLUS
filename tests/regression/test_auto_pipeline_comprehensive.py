@@ -29,13 +29,14 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 import auto_pipeline
 from auto_pipeline import (
-    run, STAGES, MAX_ATTEMPTS_PER_STAGE,
+    run, STAGES, MAX_ATTEMPTS_PER_STAGE, select_next_feature,
     acquire_executor_lock, release_executor_lock, is_executor_active,
     executor_lock_path,
 )
@@ -344,6 +345,28 @@ class TestAutoPipelineComprehensive(unittest.TestCase):
             if h.get("action") == "dispatch" and h.get("stage") == "documentacao"
         ]
         self.assertGreaterEqual(len(redispatch), 2)
+
+    # 13 --------------------------------------------------------------- #
+    def test_13_proxima_feature_elegivel_pula_bloqueada_e_tentadas(self):
+        """--next deve pular bloqueadas e ids ja tentados, sem repetir."""
+        import pipeline_status
+        features = [
+            {"id": "F-901", "state": "testado"},
+            {"id": "F-902", "state": "testado"},
+            {"id": "F-903", "state": "testado"},
+        ]
+        (self.root / "docs" / "agents").mkdir(parents=True, exist_ok=True)
+        (self.root / "docs" / "agents" / "BLOQUEIOS.md").write_text(
+            "F-901 esta bloqueada por BLO-001\n", encoding="utf-8")
+        with mock.patch.object(pipeline_status, "derive_features",
+                               return_value=features):
+            first = select_next_feature(self.root)
+            self.assertEqual(first, "F-902")
+            second = select_next_feature(self.root, exclude={"F-901", "F-902"})
+            self.assertEqual(second, "F-903")
+            third = select_next_feature(self.root,
+                                        exclude={"F-901", "F-902", "F-903"})
+            self.assertIsNone(third)
 
 
 if __name__ == "__main__":
