@@ -157,8 +157,9 @@ Nenhuma feature real foi executada; tudo ocorreu em `tempfile.TemporaryDirectory
 Este agente **não executou** `git commit`, `push`, `reset` ou `clean`. Durante a
 sessão apareceu no repositório o commit `a6960b5` ("chore: publish complete ArtPlus
 project"), que já contém as alterações de `scripts/` e `tests/`; ele foi preservado
-(nenhum histórico foi reescrito). O único arquivo modificado em relação a esse
-commit ao final é este relatório.
+(nenhum histórico foi reescrito). Também foi observado um arquivo staged por outra
+sessão (`docs/reports/RELATORIO_MISSAO_016_INTEGRACAO_OPENBOT_OPENCODE.md`), que
+**não** foi criado nem alterado por este trabalho. Ambos foram preservados.
 
 ## 6. Arquivos alterados
 
@@ -173,7 +174,7 @@ tests/regression/test_pipeline_stabilization.py
 docs/reports/CORRECAO_AUTO.md
 ```
 
-## 6. Conclusão
+## 7. Conclusão
 
 Os 12 cenários exigidos passam com a lógica de produção (não com regras duplicadas no teste).
 O pipeline integrado de 10 estágios foi exercitado em sandbox, incluindo retomada após falha
